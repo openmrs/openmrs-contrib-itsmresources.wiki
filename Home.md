@@ -40,6 +40,7 @@ _Read [this](How-To-Update-this-wiki) before updating this wiki._
   - [Status page](Cloud-Services-Status)
   - [Monitoring](Cloud-Services-Monitoring)
   - [Chat/IRC-Telegram](Cloud-Services-Chat)
+  - [Social media](Cloud-Services-Social-Media)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
