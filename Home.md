@@ -1,6 +1,7 @@
 #### *OpenMRS Infrastructure and ITSM docs*
 
-_Read [this](How-To-Update-this-wiki) before updating this wiki._
+_Read [this](How-To-Update-this-wiki) before updating this wiki.
+Use [Confluence](https://wiki.openmrs.org/display/ISM/IT+Service+Management+Home) for roadmaps, plans, outage register._
 
 - [Server Inventory](Server Inventory)
 - ITSM How-TOs
