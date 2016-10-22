@@ -1,6 +1,6 @@
 # Location
-  - Staging: dschang
-  - Production: bafoussam
+  - Staging: dschang/XSEDE
+  - Production: bafoussam/XSEDE
 
 # Description of the service
 In-house made software to upload and download Openmrs modules. <https://github.com/openmrs/openmrs-contrib-modulus>
