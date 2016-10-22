@@ -6,9 +6,9 @@
 Offers http level redirections and static resources. 
 
 # How to access it
-  - <redirect.openmrs.org>
-  - <errors.openmrs.org>
-  - <resources.openmrs.org>
+  - <http://redirect.openmrs.org>
+  - <http://errors.openmrs.org>
+  - <http://resources.openmrs.org>
 
 # How to restart it
 `sudo service apache2 restart`
