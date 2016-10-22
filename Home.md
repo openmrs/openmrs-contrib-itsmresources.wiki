@@ -32,6 +32,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
   - [Meeting notes/Etherpad](Service-Etherpad)
+  - [ELK](Service-Elk)
 - Openmrs servers
   - [Demo](Openmrs-demo-server)
   - [Dev, QA, UAT](Openmrs-test-servers)
