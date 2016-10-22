@@ -6,6 +6,8 @@
     - Server: banyo
     - Agents: bafia and bafut (each one has 2 agents services running, each one runnning as separate user (to avoid problems on m2 cache and other user-based caches).
 
+_Note: This service might migrate in the future <https://talk.openmrs.org/t/replacing-bamboo-with-travis-ci/8461/>_
+
 # Description of the service
 Continuous Integration tool. 
 
