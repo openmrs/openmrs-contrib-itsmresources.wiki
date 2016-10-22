@@ -1,9 +1,9 @@
 #### *OpenMRS Infrastructure and ITSM docs*
 
 - Providers
-  - [AWS](Provider-AWS.md)
+  - [AWS](Provider-AWS)
   - [Digital Ocean]
 - Licenses
-  - [IntelliJ (JetBrains)](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/Licenses-IntelliJ-(JetBrains)
-- [Backups strategy](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/Backups-Strategy)
-- [Guidelines for new servers](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/Guidelines-for-new-servers)
+  - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
+- [Backups strategy](Backups-Strategy)
+- [Guidelines for new servers](Guidelines-for-new-servers)
