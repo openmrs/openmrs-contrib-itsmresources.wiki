@@ -2,5 +2,5 @@
 
 
 - Licenses
-  - [IntelliJ (JetBrains)](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/IntelliJ-(JetBrains))
-- [Backups strategy](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/Backups)
+  - [IntelliJ (JetBrains)](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/IntelliJ-Licenses-(JetBrains))
+- [Backups strategy](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/Backups-Strategy)
