@@ -1,4 +1,4 @@
-# Infrastructure and ITSM docs
+*OpenMRS Infrastructure and ITSM docs*
 
 - Licenses
   - [IntelliJ (JetBrains)](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/IntelliJ-(JetBrains))
