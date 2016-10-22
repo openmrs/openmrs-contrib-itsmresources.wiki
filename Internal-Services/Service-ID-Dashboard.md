@@ -1,10 +1,14 @@
 # Location
-  - Staging:
-  - Production: batouri
+  - Staging: dschang/XSEDE
+  - Production: batouri/XSEDE
 
 # Description of the service
+UI for login, logout, and other interfaces with LDAP. 
 
 # How to access it
+  - <https://id.openmrs.org>
+  - <https://id-stg.openmrs.org>
+
 
 # How to restart it
 
