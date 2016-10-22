@@ -1,11 +1,19 @@
 # Location
-  - Staging:
-  - Production:
+  - Staging: dschang
+  - Production: bafoussam
 
 # Description of the service
+In-house made software to upload and download Openmrs modules. <https://github.com/openmrs/openmrs-contrib-modulus>
 
 # How to access it
+  - <https://modules.openmrs.org/>
+  - <https://modules-stg.openmrs.org/>
 
 # How to restart it
+`sudo service tomcat restart`
+
+# How to setup
+<https://wiki.openmrs.org/display/projects/How+to+install+Modulus+and+Modulus+UI>
 
 # Logs location
+?
