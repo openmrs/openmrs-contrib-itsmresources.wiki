@@ -7,6 +7,7 @@ _Read [this](How-To-Update-this-wiki) before updating this wiki._
   - [Allow user to SSH into a VM](Setup-SSH-Access)
   - [Changing "IT on call"](Changing-IT-on-Call)
   - [Scheduling an outage](Scheduling-an-outage)
+  - [Grant access to JIRA and Confluence](Grant-Access-JIRA-Confluence)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
