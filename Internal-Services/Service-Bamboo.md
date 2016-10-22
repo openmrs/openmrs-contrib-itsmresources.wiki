@@ -1,10 +1,10 @@
 # Location
   - Staging:
-    - Server: dimako
+    - Server: dimako/XSEDE
     - Agents: None
   - Production:
-    - Server: banyo
-    - Agents: bafia and bafut (each one has 2 agents services running, each one runnning as separate user (to avoid problems on m2 cache and other user-based caches).
+    - Server: banyo/XSEDE
+    - Agents: bafia/XSEDE and bafut/XSEDE (each one has 2 agents services running, each one runnning as separate user (to avoid problems on m2 cache and other user-based caches).
 
 _Note: This service might migrate in the future <https://talk.openmrs.org/t/replacing-bamboo-with-travis-ci/8461/>_
 
@@ -12,8 +12,8 @@ _Note: This service might migrate in the future <https://talk.openmrs.org/t/repl
 Continuous Integration tool. 
 
 # How to access it
-<http://ci-stg.openmrs.org/>
-<http://ci.openmrs.org/>
+ - <http://ci-stg.openmrs.org/>
+ - <http://ci.openmrs.org/>
 
 # How to restart it
 
