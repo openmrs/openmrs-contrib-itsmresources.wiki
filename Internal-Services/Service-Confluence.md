@@ -7,6 +7,7 @@ Wiki pages.
 
 # How to access it
 <https://wiki.openmrs.org>
+
 <https://wiki-stg.openmrs.org>
 
 # How to restart it
