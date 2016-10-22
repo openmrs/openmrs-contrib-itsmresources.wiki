@@ -4,10 +4,10 @@
 
 # Description of the service
 Displays locations of Openmrs-related servers.
+In-house made product, check <https://github.com/openmrs/?utf8=%E2%9C%93&query=atlas>
 
 # How to access it
 <https://atlas.openmrs.org>
-
 
 # How to restart it
 Using regular [SSH access](SSH Access)
