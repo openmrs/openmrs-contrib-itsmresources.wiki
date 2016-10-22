@@ -3,6 +3,7 @@
   - Production: bafoussam
 
 # Description of the service
+Offers http level redirections and static resources. 
 
 # How to access it
   - redirect.openmrs.org
