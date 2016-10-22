@@ -3,14 +3,16 @@
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
-  - [XSEDE](Provider-XSEDE)
   - [Jetstream](Provider-Jetstream)
+  - [OSUOSL](Provider-OSUOSL)
+  - [XSEDE](Provider-XSEDE)
+- External Services
+  - [Helpdesk](Services-Helpdesk)
+  - [Git](Services-Git)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
 - [Guidelines for new servers](Guidelines-for-new-servers)
-
-
 
 
 ##### How to maintain this documentation

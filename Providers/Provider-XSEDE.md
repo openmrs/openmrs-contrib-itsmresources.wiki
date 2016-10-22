@@ -1,5 +1,6 @@
 ## Usage
-Hosts majority of our VMs/services.
+Hosts majority of our VMs/services: Bamboo (server and agents), nexus,
+confluence, JIRA, 
 
 ## Access
 
