@@ -6,9 +6,33 @@
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
   - [XSEDE](Provider-XSEDE)
-- External Services
-  - [Helpdesk](Services-Helpdesk)
-  - [Git](Services-Git)
+- Internal/on premises Services
+  - [Wiki/Confluence](Service-Confluence)
+  - [Issues/JIRA](Service-JIRA)
+  - [CI/Bamboo](Service-Bamboo)
+  - [Metadata Builder environment/mdsbuilder](Service-mdsbuilder)
+  - [Code quality/Sonar](Service-Sonar)
+  - [Maven repository/Nexus](Service-Nexus)
+  - [Talk/Discourse](Service-Discourse)
+  - [Atlas](Service-Atlas)
+  - [Modulus](Service-Modulus)
+  - [ID Dashboard](Service-ID-dashboard)
+  - [Static assets and redirects]()
+  - [SVN]
+  - [Links Shortener]
+- Openmrs servers
+  - [Demo]
+  - [Dev, QA, UAT]
+- External/Cloud Services
+  - [DNS]()
+  - [SMTP/Email provider]
+  - [Helpdesk](Cloud-Services-Helpdesk)
+  - [Git hosting](Cloud-Services-Git-hosting)
+  - [CI/Travis]
+  - [OpenMRS Website]
+  - [Status page]
+  - [Monitoring]
+  - [Chat/IRC-Telegram]
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
