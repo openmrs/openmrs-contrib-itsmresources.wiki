@@ -29,6 +29,8 @@ _Read [this](How-To-Update-this-wiki) before updating this wiki._
   - [Static assets and redirects](Service-Static-Assets)
   - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
+  - [Chat bots](Service-Chat-bots)
+  - [Meeting notes/Etherpad](Service-Etherpad)
 - Openmrs servers
   - [Demo](Openmrs-demo-server)
   - [Dev, QA, UAT](Openmrs-test-servers)

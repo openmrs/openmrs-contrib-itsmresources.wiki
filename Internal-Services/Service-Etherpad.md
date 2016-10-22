@@ -1,0 +1,18 @@
+# Location
+  - Staging: ?
+  - Production: ?/OSUOSL
+
+# Description of the service
+Meeting notes.
+
+# How to access it
+  - <https://notes.openmrs.org>
+
+# How to restart it
+Email support@osuosl.org to get it restarted.
+
+# How to upgrade it
+?
+
+# Logs location
+?
