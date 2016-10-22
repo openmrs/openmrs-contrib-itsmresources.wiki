@@ -1,11 +1,18 @@
 # Location
-  - Staging:
-  - Production:
+  - Staging: douala
+  - Production: bamenda
+
+_Note: this service might migrate in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/2>_
 
 # Description of the service
+Maven repository to upload maven artefacts; also proxy external maven repositories. 
 
 # How to access it
+ - <http://mavenrepo.openmrs.org/nexus/#welcome>
+ - <http://mavenrepo-stg.openmrs.org/nexus/#welcome> 
 
 # How to restart it
+`sudo su - nexus service nexus restart`
 
 # Logs location
+?
