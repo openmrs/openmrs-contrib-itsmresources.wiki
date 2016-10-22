@@ -10,6 +10,8 @@
 Continuous Integration tool. 
 
 # How to access it
+<http://ci-stg.openmrs.org/>
+<http://ci.openmrs.org/>
 
 # How to restart it
 
