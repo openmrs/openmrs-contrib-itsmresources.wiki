@@ -2,6 +2,7 @@
 
 _Read [this](How-To-Update-this-wiki) before updating this wiki._
 
+- [Server Inventory](Server Inventory)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
