@@ -1,6 +1,6 @@
 # Location
-  - Staging: douala
-  - Production: bamenda
+  - Staging: douala/XSEDE
+  - Production: bamenda/XSEDE
 
 _Note: this service might migrate in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/>_
 
