@@ -1,11 +1,12 @@
 # Location
   - Staging:
-  - Production:
+  - Production: ?/DO
 
 # Description of the service
 Forum/mailing list service.
 
 # How to access it
+  - <https://talk.openmrs.org>
 
 # How to restart it
 `sudo /var/discourse/./launcher restart app`
