@@ -2,7 +2,7 @@
   - Staging: douala
   - Production: bamenda
 
-_Note: this service might migrate in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/2>_
+_Note: this service might migrate in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/>_
 
 # Description of the service
 Maven repository to upload maven artefacts; also proxy external maven repositories. 
