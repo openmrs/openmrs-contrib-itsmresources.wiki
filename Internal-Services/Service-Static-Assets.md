@@ -6,9 +6,9 @@
 Offers http level redirections and static resources. 
 
 # How to access it
-  - redirect.openmrs.org
-  - errors.openmrs.org
-  - resources.openmrs.org
+  - <redirect.openmrs.org>
+  - <errors.openmrs.org>
+  - <resources.openmrs.org>
 
 # How to restart it
 `sudo service apache2 restart`
@@ -16,3 +16,4 @@ Offers http level redirections and static resources.
 _Note: Apache is shared with other applications on the same box. Check the [Server Inventory](Server Inventory)_
 
 # Logs location
+? _/var/log/apache2_
