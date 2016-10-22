@@ -3,11 +3,11 @@ In an effort to reduce spam, we are now requiring new users to request jira/conf
 Group for Confluence: confluence-users
 Groups for JIRA: jira-trunk-developer and jira-users.
 
-To add all you need to do is update formage, our user management system for ID Dashboard. 
 
+To add all you need to do is update formage, our user management system for ID Dashboard.
   - Go to https://id.openmrs.org/panel/model/user  and log in (you will need to do this twice).
   - Enter the user’s OpenMRS ID into the search box
   - Click the “Edit” button
-  - Go down to the Groups list, it is the last set of fields. Click the “Add Item” button 3 times
+  - Go down to the Groups list, it is the last set of fields. Click the “Add Item”, once per group you want to add.
   - Add confluence-users, jira-users, and jira-trunk-developer
   - Finally, click the Save button located at the bottom of the page.
