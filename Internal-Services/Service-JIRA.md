@@ -1,6 +1,6 @@
 # Location
-  - Staging: djoum
-  - Production: batouri
+  - Staging: djoum/XSEDE
+  - Production: batouri/XSEDE
 
 # Description of the service
 Issue tracker.
