@@ -1,5 +1,7 @@
+## Usage
 Used for backups storage (S3/Glacier only).
 
+## Access
 Several different users have full admin access:
   - Burke
   - Chagara
@@ -9,9 +11,12 @@ Several different users have full admin access:
 
 Every admin should have MFA enabled on their account.
 
-
+## Creating resources
 AWS infra should be totally maintaned by [cloudformation](../tree/master/cloudformation)
 (no changes should be done manually on AWS console).
 
 Details about backups can be found in [Backups strategy](Backups-Strategy)
 document.
+
+## Support
+AWS support is available inside AWS console. 
