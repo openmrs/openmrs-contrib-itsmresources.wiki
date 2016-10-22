@@ -12,6 +12,7 @@ Offers http level redirections and static resources.
 
 # How to restart it
 `sudo service apache2 restart`
+
 _Note: Apache is shared with other applications on the same box. Check the [Server Inventory](Server Inventory)_
 
 # Logs location
