@@ -34,7 +34,7 @@ _Read [this](How-To-Update-this-wiki) before updating this wiki._
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
   - [CI/Travis](Cloud-Services-Travis)
-  - [OpenMRS Website](Cloud-Services-Travis)
+  - [OpenMRS Website](Cloud-Services-Website)
   - [Status page](Cloud-Services-Status)
   - [Monitoring](Cloud-Services-Monitoring)
   - [Chat/IRC-Telegram](Cloud-Services-Chat)
