@@ -1,14 +1,15 @@
 # Location
-  - Staging: douala
-  - Production: bamenda
+  - Staging: douala/XSEDE
+  - Production: bamenda/XSEDE
+
+_Note: There are plans of moving it to Jetstream_
 
 # Description of the service
 Wiki pages. 
 
 # How to access it
-<https://wiki.openmrs.org>
-
-<https://wiki-stg.openmrs.org>
+  - <https://wiki.openmrs.org>
+  - <https://wiki-stg.openmrs.org>
 
 # How to restart it
 sudo service confluence restart
