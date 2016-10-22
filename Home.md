@@ -19,22 +19,22 @@ _Read [this](How-To-Update-this-wiki) before updating this wiki._
   - [Atlas](Service-Atlas)
   - [Modulus](Service-Modulus)
   - [ID Dashboard](Service-ID-dashboard)
-  - [Static assets and redirects]()
-  - [SVN]
-  - [Links Shortener]
+  - [Static assets and redirects](Service-Static-Assets)
+  - [SVN](Service-SVN)
+  - [Links Shortener](Service-Links-Shortener)
 - Openmrs servers
-  - [Demo]
-  - [Dev, QA, UAT]
+  - [Demo](Openmrs-demo-server)
+  - [Dev, QA, UAT](Openmrs-test-servers)
 - External/Cloud Services
-  - [DNS]()
-  - [SMTP/Email provider]
+  - [DNS](Cloud-Services-DNS)
+  - [SMTP/Email provider](Cloud-Services-Email)
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
-  - [CI/Travis]
-  - [OpenMRS Website]
-  - [Status page]
-  - [Monitoring]
-  - [Chat/IRC-Telegram]
+  - [CI/Travis](Cloud-Services-Travis)
+  - [OpenMRS Website](Cloud-Services-Website)
+  - [Status page](Cloud-Services-Status)
+  - [Monitoring](Cloud-Services-Monitoring)
+  - [Chat/IRC-Telegram](Cloud-Services-Chat)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
