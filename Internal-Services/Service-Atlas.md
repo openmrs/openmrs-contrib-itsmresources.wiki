@@ -1,13 +1,14 @@
 # Location
-  - Staging: NONE
-  - Production: bafoussam
+  - Staging: dschang/XSEDE
+  - Production: bafoussam/XSEDE
 
 # Description of the service
 Displays locations of Openmrs-related servers.
 In-house made product, check <https://github.com/openmrs/?utf8=%E2%9C%93&query=atlas>
 
 # How to access it
-<https://atlas.openmrs.org>
+  - <https://atlas.openmrs.org>
+  - <https://atlas-stg.openmrs.org>
 
 # How to restart it
 `sudo service apache2 restart`
