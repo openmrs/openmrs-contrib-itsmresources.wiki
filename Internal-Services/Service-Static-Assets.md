@@ -1,6 +1,6 @@
 # Hosts
   - Staging: NONE
-  - Production: bafoussam
+  - Production: bafoussam/XSEDE
 
 # Description of the service
 Offers http level redirections and static resources. 
