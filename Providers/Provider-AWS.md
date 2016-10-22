@@ -5,3 +5,5 @@ Totally maintaned by [cloudformation](../tree/master/cloudformation)
 
 Details about backups can be found in [Backups strategy](Backups-Strategy)
 document.
+
+.
