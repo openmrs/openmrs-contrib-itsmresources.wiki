@@ -1,2 +1,2 @@
 - Licenses
-  - Jetbrains
+  - [IntelliJ](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/IntelliJ-(JetBrains))
