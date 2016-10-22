@@ -5,7 +5,7 @@
 _Note: There are plans of moving it to Jetstream_
 
 # Description of the service
-Wiki pages. 
+Wiki pages.
 
 # How to access it
   - <https://wiki.openmrs.org>
@@ -15,7 +15,18 @@ Wiki pages.
 sudo service confluence restart
 
 # Logs location
-?
+```
+sudo su -
+```
+```
+su - confluence
+```
+```
+tail -f /opt/confluence/logs/catalina.out
+```
+```
+tail -f /opt/confluence-data/logs/atlassian*.log
+```
 
 # Upgrade guidelines
 ## Pre Start of Maintenance
@@ -37,7 +48,7 @@ sudo service confluence restart
 * cp -r /opt/confluence-data to opt/confluence.bak
 * run installer
 * sudo ./atlassian-confluence-*.bin
-* don't backup home data 
+* don't backup home data
 * take note of modified/added files
 * it automatically starts on completion
 * stop confluence when done upgrading
@@ -77,4 +88,3 @@ Added files:
 *     confluence/WEB-INF/lib/xwork-1.0.3.6.jar
 *     confluence/WEB-INF/classes/crowd.properties.orig
 *     bin/config/ehcache.xml
-

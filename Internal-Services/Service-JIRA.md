@@ -14,4 +14,16 @@ Issue tracker.
 `sudo service jira restart`
 
 # Logs location
+```
+sudo su -
+```
+```
+su - jira
+```
+```
+tail -f /opt/jira/logs/catalina.out
+```
+```
+tail -f /opt/jira-data/logs/atlassian*.log
+```
 ?
