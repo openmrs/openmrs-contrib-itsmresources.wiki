@@ -9,7 +9,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Changing "IT on call"](Changing-IT-on-Call)
   - [Scheduling an outage](Scheduling-an-outage)
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
-  - [Grant admin)](Grant-Admin)
+  - [Grant admin](Grant-Admin)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
