@@ -27,7 +27,62 @@ tail -f /opt/jira/logs/catalina.out
 tail -f /opt/jira-data/logs/atlassian*.log
 ```
 
-#Backup Jira using the GUI
+# Setup 
+
+* OS
+  * adduser jira
+  * passwd -l jira
+  * sudo apt-get install postfix
+* Java
+  * sudo apt-get install openjdk-7-jre-headless
+* Apache
+  * sudo apt-get install apache2
+  * Copy over SSL certs from old box to /etc/apache2/ssl.
+  * set up site config in sites-available
+    * sudo mkdir -p /opt/www/issues.openmrs.org
+    * sudo  a2enmod proxy_ajp ssl headers rewrite proxy_http 
+* Mysql
+  * sudo apt-get install mysql-server
+  * run mysql_secure_installation
+  * create database jiradb;
+  * grant all privileges on jiradb.* to ‘jirauser’@’localhost’;
+* UFW
+  * sudo ufw allow 80, 443, 22/tcp
+* Jira (need verbose commands)
+  * Migrate from old box
+    * sync /opt/jirahome and /opt/atlassian-jira to /opt on new box
+      * rename atlassian-jira to jira
+    * dump jiradb and sync to new box
+    * convert mysqldump from myisam to innodb using sed (if needed)
+      * sed -i.bak 's#MyISAM#innodb#g' jiradbdump.sql
+    * import db mysql -u root -p < jiradump.sql
+    * grant jirauser access to db
+    * chown jira:jira /opt/jira*
+    * if testing edit setenv.sh
+      * uncomment notifications
+    * edit opt/jira/bin/permgen.sh
+    * change JAVA_HOME to /opt/jira/jre/
+  * Upgrading Jira
+    * set up 503 redirect
+    * disable voters and watchers plugin
+    * stop jira
+    * dump database
+    * copy jirahome directory
+    * run installer
+      * wait for upgrade to complete 
+    * make note of changed files
+    * modify user.sh
+      * add jira user
+    * modify server.xml
+      * port 8005->8049
+      * port 8080->8040
+      * uncomment ajp line port 8009->8041 redirect port 8443 -> 8444
+    * chown -R jira:jira /opt/jira*
+    * update modules
+
+
+
+# Backup Jira using the GUI
 
 Create a maintenance outage in status.io and announce the outage in talk.
 
