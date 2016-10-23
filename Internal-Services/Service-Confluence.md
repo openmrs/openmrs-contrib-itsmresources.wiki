@@ -28,6 +28,72 @@ tail -f /opt/confluence/logs/catalina.out
 tail -f /opt/confluence-data/logs/atlassian*.log
 ```
 
+# Setup 
+
+* OS
+  * adduser confluence
+  * passwd -d confluence
+* apt-get install postfix
+* Java
+  * (download  jdk-7u15-linux-x64 )
+  * tar -xvf /tmp/jdk-7u15-linux-x64.gz
+  * mkdir /usr/lib/jvm
+  * mv /tmp/jdk1.7.0_15/ /usr/lib/jvm/
+  * sudo update-alternatives --install "/usr/bin/java" "java" "/usr/lib/jvm/jdk1.7.0/bin/java" 1
+  * sudo update-alternatives --install "/usr/bin/javac" "javac" "/usr/lib/jvm/jdk1.7.0/bin/javac" 1
+  * sudo update-alternatives --install "/usr/bin/javaws" "javaws" "/usr/lib/jvm/jdk1.7.0/bin/javaws" 1
+* iptables
+  * iptables -A INPUT -p tcp -d 149.165.228.68 --dport 8050 -j ACCEPT
+  * (temporary transitory for external apache reverse proxy server in to new host)
+  * iptables-save
+* Apache
+  * Copy SSL keys from old host
+  * set up apache site config based on old host
+* Confluence
+  * cd /tmp
+  * wget http://www.atlassian.com/software/confluence/downloads/binary/confluence-3.5.9-std.tar.gz
+  * tar -xvf /tmp/confluence-3.5.9-std.tar.gz
+  * mv /tmp/confluence-3.5.9-std /opt
+  * chown -R confluence.confluence /opt/confluence-3.5.9-std
+  * ln -s /opt/confluence-3.5.9-std/ /opt/confluence
+  * chown -R confluence.confluence /opt/confluence
+  * vi /opt/confluence/bin/setenv.sh
+    * (-) JAVA_OPTS="-Xms256m -Xmx512m -XX:MaxPermSize=256m $JAVA_OPTS -Djava.awt.headless=true "
+    * (+) JAVA_OPTS="-XX:+UseParallelOldGC -Xms1024m -Xmx1024m -XX:MaxPermSize=256m $JAVA_OPTS -Djava.awt.headless=true "
+  * vi /opt/confluence/conf/server.xml
+    * (~) Server port="8052" 
+    * (~) Connector … port="8050"
+    * (+) <Connector port="8051" minSpareThreads="5" maxThreads="256" protocol="AJP/1.3" URIEncoding="UTF-8" />
+  * vi /opt/confluence/confluence/WEB-INF/classes/confluence-init.properties
+  * (~) confluence.home=/opt/confluence-data     
+* On old system:
+  * rsync -r /opt/confluence-data douala.openmrs.org:/tmp/
+* On new system:
+  * mv /tmp/confluence-data /opt 
+  * chown -R confluence.confluence /opt/confluence-data/
+  * vi /opt/confluence-data/confluence.cfg.xml
+    * (+)     <property name="hibernate.connection.isolation">2</property>
+* MySQL
+  * vi /etc/mysql/my.cnf … [mysqld] section
+    * (+) character-set-server=utf8
+    * (+) collation-server=utf8_bin
+    * (~) max_allowed_packet=32M
+  * service mysql restart
+  * CREATE DATABASE confluence CHARACTER SET utf8 COLLATE utf8_bin;
+  * GRANT ALL PRIVILEGES ON confluence.* TO 'confluenceuser'@'localhost' IDENTIFIED BY 'confluencepass';
+  * Export & source db from old to new system
+    * old system: mysqldump confluence -u root -p | ssh yourusername@douala.openmrs.org "cat > /tmp/dbdump.sql"
+    * new system: mysql -p -u root confluence < /tmp/dbdump.sql
+* disable mail for testing purposes
+  * SELECT * FROM BANDANA WHERE BANDANAKEY = 'atlassian.confluence.smtp.mail.accounts';
+  * DELETE FROM BANDANA WHERE BANDANAKEY = 'atlassian.confluence.smtp.mail.accounts';
+  * DELETE FROM BANDANA WHERE BANDANAKEY = 'atlassian.confluence.space.mailaccounts';
+* Start Confluence
+  * /opt/confluence/bin/startup.sh
+  * Pray
+
+
+
 # Upgrade guidelines
 ## Pre Start of Maintenance
 
