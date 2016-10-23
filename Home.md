@@ -53,3 +53,4 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
 - [Guidelines for new servers](Guidelines-for-new-servers)
+- [Obsolete and unused services](Obsolete-Services)
