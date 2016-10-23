@@ -1,5 +1,3 @@
-# Introduction
-
 Conversation about "OpenMRS ID" refers to two major components:
 
  - OpenMRS ID Dashboard—the web application that facilitates creation of new OpenMRS IDs, profile editing, and authentication for other community applications - [ID Dashboard](Service-ID-dashboard)
