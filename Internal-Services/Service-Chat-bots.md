@@ -25,3 +25,9 @@ $ sudo su root -
 # IRC Bot
 The IRC bot runs on OSUOSL infrastructure. Email support@osuosl.org to get it restarted.
 <https://wiki.openmrs.org/x/vAMjAw>
+
+# Scrum Bot
+Managed by darius
+Pascal has access to the box as well
+
+<https://github.com/djazayeri/openmrs-contrib-scrumbot>
