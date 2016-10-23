@@ -10,6 +10,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Scheduling an outage](Scheduling-an-outage)
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
   - [Grant admin](Grant-Admin)
+  - [Move IP](Move-IP)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
