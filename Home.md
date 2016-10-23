@@ -55,6 +55,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Video storage/Youtube](Cloud-Services-Video)
   - [Podcasts Storage/spreaker](Cloud-Services-Podcasts)
   - [Docker Registry/Docker Hub](Cloud-Services-Docker-Registry)
+  - [Binary Storage/Sourceforge](Cloud-Services-Binary-Storage)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
