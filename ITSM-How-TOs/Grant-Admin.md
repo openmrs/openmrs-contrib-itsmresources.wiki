@@ -1,6 +1,11 @@
  - Admin Groups for Dashboard: dashboard-administrators
  - Admin Groups for modulus: Modulus-administrators
  - Admin Groups for Crowd: crowd-administrators
+ - Admin Group for JIRA: jira-administrators
+ - Admin Group for Confluence: confluence-administrator
+
+Bamboo is not connected to OpenmrsID, and rather has local users. 
+
 
 
 To add all you need to do is update [formage](https://id.openmrs.org/panel/model/user/), our user management system for ID Dashboard.
