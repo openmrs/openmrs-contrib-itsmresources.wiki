@@ -17,6 +17,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
   - [XSEDE](Provider-XSEDE)
+  - [MediaTemple](Provider-MediaTemple)
 - Internal/on premises Services
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
