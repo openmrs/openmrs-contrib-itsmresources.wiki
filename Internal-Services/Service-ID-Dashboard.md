@@ -14,7 +14,7 @@ UI for login, logout, and other interfaces with LDAP.
 
 # How to restart it
 
-``
+```
 sudo su - node # login shell
 cd /opt/id/
 pkill -TERM node # kill node if it's running (gracefully)
