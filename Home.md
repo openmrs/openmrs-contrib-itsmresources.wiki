@@ -44,7 +44,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [CI/Travis](Cloud-Services-Travis)
   - [OpenMRS Website](Cloud-Services-Website)
   - [Status page](Cloud-Services-Status)
-  - [Monitoring](Cloud-Services-Monitoring)
+  - [Monitoring/Pingdom](Cloud-Services-Pingdom)
   - [Chat/IRC-Telegram](Cloud-Services-Chat)
   - [Social media](Cloud-Services-Social-Media)
   - [Video Conference/UberConference](Cloud-Services-UberConference)
