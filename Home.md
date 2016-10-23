@@ -49,6 +49,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Social media](Cloud-Services-Social-Media)
   - [Video Conference/UberConference](Cloud-Services-UberConference)
   - [Video storage/Youtube](Cloud-Services-Youtube)
+  - [Podcasts Storage/spreaker](Cloud-Services-Podcasts)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
