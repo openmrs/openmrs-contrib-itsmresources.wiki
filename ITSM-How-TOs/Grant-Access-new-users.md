@@ -1,12 +1,11 @@
 In an effort to reduce spam, we are now requiring new users to request jira/confluence access.
 
 
-Group for Confluence: confluence-users
+- Group for Confluence: confluence-users
+- Groups for JIRA: jira-trunk-developer and jira-users.
 
-Groups for JIRA: jira-trunk-developer and jira-users.
 
-
-To add all you need to do is update formage, our user management system for ID Dashboard.
+To add all you need to do is update [formage](https://id.openmrs.org/panel/model/user/), our user management system for ID Dashboard.
   - Go to https://id.openmrs.org/panel/model/user  and log in (you will need to do this twice).
   - Enter the user’s OpenMRS ID into the search box
   - Click the “Edit” button
@@ -14,4 +13,4 @@ To add all you need to do is update formage, our user management system for ID D
   - Add confluence-users, jira-users, and jira-trunk-developer
   - Finally, click the Save button located at the bottom of the page.
 
-Please use formage (https://id.openmrs.org/panel/model/user/) to make these changes. It has a hook to update LDAP.
+Please use formage (<https://id.openmrs.org/panel/model/user/>) to make these changes. It has a hook to update LDAP. See (Service-ID-Dashboard)[Service-ID-Dashboard] for details. 
