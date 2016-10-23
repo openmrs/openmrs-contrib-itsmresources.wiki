@@ -3,7 +3,7 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 # External
 - Blip tv <http://openmrs.blip.tv>
 - Adobe connect <https://connect.iu.edu/omrsu>: <https://talk.openmrs.org/t/adobe-flash-security-issues-and-openmrs-response/2441/14>
-- Google groups
+- Public Google groups
 - Feed aggregator <http://feed.openmrs.org/>
 - Blog <http://blog.openmrs.org/>
 - Community app <https://wiki.openmrs.org/x/EBEz>
