@@ -10,3 +10,44 @@
 `sudo service tomcat restart`
 
 _Note: tomcat is shared with other services_
+
+# Setup 
+
+* OS
+  * apt-get install unzip
+* Install Tomcat7
+  * apt-get install tomcat7 tomcat7-admin
+  * vi /etc/tomcat7/tomcat-users.xml
+    * (+)  <role rolename="manager-gui"/>
+    * (+) <role rolename="manager-script"/>
+    * (+)  <user username="openmrs" password="(password)" roles="manager-gui,manager-script"/>
+  * service tomcat7 restart
+  * Configure Apache
+    * mkdir /opt/www/demo.openmrs.org
+    * vi /etc/apache2/sites-available/demo.openmrs.org
+    * a2ensite demo-stg.openmrs.org
+    * service apache2 reload
+* Install OpenMRS
+  * cd /tmp 
+  * wget https://wiki.openmrs.org/download/attachments/5047323/demo-1.9.0.sql.zip
+  * unzip /tmp/demo-1.9.0.sql.zip
+  * mv /tmp/demo-1.9.0.sql.zip /opt/scripts
+  * mysql -u root -p
+  * sql> create database openmrs default character set utf8;
+  * sql> use openmrs;
+  * sql> source demo-1.9.0.sql
+  * mkdir /usr/share/tomcat7/.OpenMRS
+  * chown tomcat7.tomcat7 /usr/share/tomcat7/.OpenMRS
+* Deploy war
+  * Run install wizard
+    * vi /usr/share/tomcat7/.OpenMRS/openmrs-runtime.properties
+     * (+) custom.messages=/opt/scripts/demo-messages.properties
+     * (~) auto_update_database=true
+    * vi /opt/scripts/demo-messages.properties
+      * (+) welcome=Welcome to OpenMRS. Demo username: admin - Password: Admin123
+      * (+) require.login=Demo username: admin - Password: Admin123
+* Install modules as listed in release notes. wget to /usr/share/tomcat7/.OpenMRS/modules
+
+* Move/install scripts
+  * mkdir /opt/scripts
+* Move from previous platform
