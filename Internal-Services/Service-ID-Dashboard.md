@@ -4,6 +4,8 @@
 
 # Description of the service
 UI for login, logout, and other interfaces with LDAP. 
+<https://wiki.openmrs.org/x/6YCtBQ>
+<https://wiki.openmrs.org/x/9oXKB>
 
 # How to access it
   - <https://id.openmrs.org>
