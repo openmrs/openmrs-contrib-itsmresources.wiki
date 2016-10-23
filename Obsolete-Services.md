@@ -4,4 +4,6 @@
 - Confluence questions <answers.openmrs.org>
 - FishEye+Crucible <http://source.openmrs.org/>
 - Google groups
+- Feed aggregator <http://feed.openmrs.org/>
+- Blog <http://blog.openmrs.org/>
 
