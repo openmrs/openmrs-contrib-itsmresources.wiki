@@ -4,6 +4,7 @@
 - Google groups
 - Feed aggregator <http://feed.openmrs.org/>
 - Blog <http://blog.openmrs.org/>
+- Community app <https://wiki.openmrs.org/x/EBEz>
 
 
 # Internal
