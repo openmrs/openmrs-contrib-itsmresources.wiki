@@ -1,5 +1,5 @@
 # Hosted by
-<https://something>
+- SMTP provided by <https://mandrillapp.com/>
 
 # Description of the service
 
