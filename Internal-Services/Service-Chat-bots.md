@@ -24,3 +24,4 @@ $ sudo su root -
 
 # IRC Bot
 The IRC bot runs on OSUOSL infrastructure. Email support@osuosl.org to get it restarted.
+<https://wiki.openmrs.org/x/vAMjAw>
