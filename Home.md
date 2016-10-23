@@ -47,7 +47,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Monitoring](Cloud-Services-Monitoring)
   - [Chat/IRC-Telegram](Cloud-Services-Chat)
   - [Social media](Cloud-Services-Social-Media)
-  - [Meeting rooms/Adobe connect](Cloud-Services-Adobe-Connect)
+  - [Video Conference/UberConference](Cloud-Services-UberConference)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
