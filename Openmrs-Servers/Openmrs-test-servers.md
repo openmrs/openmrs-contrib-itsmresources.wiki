@@ -26,3 +26,10 @@ uat-platform.openmrs.org | uat01
 int-refapp.openmrs.org | N/A (devtest01)
 qa-refapp.openmrs.org | devtest02
 uat-refapp.openmrs.org | N/A (uat02)
+
+# Setup 
+
+* apt-get install tomcat7 tomcat7-admin
+* iptables -A INPUT -p tcp -d 149.165.228.159 --dport 8080 -j ACCEPT
+* iptables-save
+
