@@ -27,7 +27,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Atlas](Service-Atlas)
   - [Modulus](Service-Modulus)
   - [ID](Service-ID)
-    - [ID Dashboard](Service-ID-Dashboard)
+    - [ID Dashboard + Formage](Service-ID-Dashboard)
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
   - [Static assets and redirects](Service-Static-Assets)
