@@ -11,3 +11,4 @@
 - Forum <https://forum.openmrs.org>
 - Confluence questions <answers.openmrs.org>
 - FishEye+Crucible <http://source.openmrs.org/>
+- Firefox search plugin <https://wiki.openmrs.org/x/cYBs>
