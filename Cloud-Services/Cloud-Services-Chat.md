@@ -1,5 +1,5 @@
 # Hosted by
-<https://something>
+Telegram and IRC
 
 # Description of the service
 
