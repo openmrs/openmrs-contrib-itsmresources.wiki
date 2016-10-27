@@ -149,20 +149,38 @@
 - **DNS:** 
   - None
 
-### Template
-- **Hostname:** 
-- **IPs:** 
-- **OS:** 
+### qa01? 
+- **Hostname:** gw122
+- **IPs:** 149.165.228.120
+- **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - 
+  - QA Test Environment 1
 - **DNS:** 
-  - 
+  - None
 
-### Template
-- **Hostname:** 
-- **IPs:** 
-- **OS:** 
+### int01
+- **Hostname:** gw92
+- **IPs:** 149.165.228.89 
+- **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - 
+  - Integration Test Environment 1
 - **DNS:** 
-  - 
+  - None
+
+### uat01
+- **Hostname:** gw123
+- **IPs:** 149.165.228.121 
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - User Acceptance Test Environment 1
+- **DNS:** 
+  - None
+
+### devtest00
+- **Hostname:** gw89
+- **IPs:** 149.165.228.86
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - Metadata Builder Environment
+- **DNS:** 
+  - mdsbuilder.openmrs.org
