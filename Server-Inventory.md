@@ -86,5 +86,57 @@
 # Staging
 ## XSEDE
 
+### dschang
+- **Hostname:** gw82
+- **IPs:** 149.165.228.47
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
+  - Openmrs Demo (Tomcat)
+  - Modulus (Tomcat)
+  - Redirects (Apache)
+  - Resources (Apache)
+  - Atlas (Apache)
+- **DNS:**
+  - demo-stg.openmrs.org (149.165.228.73)
+  - modules-stg.openmrs.org (149.165.228.75)
+  - redirect-stg.openmrs.org (149.165.228.77)
+  - resources-stg.openmrs.org (149.165.228.79)
+  - errors-stg.openmrs.org (149.165.228.77) 
+  - atlas-stg.openmrs.org (149.165.228.79)
+
+### douala
+- **Hostname:** gw80
+- **IPs:** 149.165.228.45
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
+  - Confluence
+  - Nexus
+- **DNS:**
+  - wiki-stg.openmrs.org (149.165.228.69)
+  - mavenrepo-stg.openmrs.org (149.165.228.71)
+
+### dimako 
+- **Hostname:** gw78
+- **IPs:** 149.165.228.43
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
+  - Bamboo
+- **DNS:**
+  - ci-stg.openmrs.org (149.165.228.61)
+
+### djoum
+- **Hostname:** gw121
+- **IPs:** 149.165.228.119 
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
+  - JIRA
+  - ID Dashboard
+  - OpenLDAP
+  - Crowd
+- **DNS:**
+  - issues-stg.openmrs.org (149.165.228.65)
+  - id-stg.openmrs.org (149.165.228.67)
+
+
 # Dev
 ## XSEDE
