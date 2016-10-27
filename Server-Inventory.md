@@ -3,26 +3,26 @@
 ## XSEDE
 
 ### bafia
-- Hostname: gw107
-- IPs: 149.165.228.105
-- OS: Ubuntu 14.04 LTS
-- Applications: 
+- **Hostname:** gw107
+- **IPs:** 149.165.228.105
+- **OS:** Ubuntu 14.04 LTS
+- **Applications:** 
   - Bamboo Remote agent #1
-- DNS:
+- **DNS:**
   - None
 
 
 ### bafoussam
-- Hostname: gw83
-- IPs: 149.165.228.48
-- OS: Ubuntu 12.04 LTS
-- Applications:
+- **Hostname:** gw83
+- **IPs:** 149.165.228.48
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
   - Openmrs Demo (Tomcat)
   - Modulus (Tomcat)
   - Redirects (Apache)
   - Resources (Apache)
   - Atlas (Apache)
-- DNS:
+- **DNS:**
   - demo.openmrs.org (149.165.228.72)
   - modules.openmrs.org (149.165.228.74)
   - redirect.openmrs.org (149.165.228.76)
@@ -31,56 +31,56 @@
   - atlas.openmrs.org (149.165.228.48)
 
 ### bafut
-- Hostname: gw108
-- IPs: 149.165.228.106
-- OS: Ubuntu 14.04 LTS
-- Applications: 
+- **Hostname:** gw108
+- **IPs:** 149.165.228.106
+- **OS:** Ubuntu 14.04 LTS
+- **Applications: **
   - Bamboo Remote agent #2
-- DNS:
+- **DNS:**
   - None
 
 ### bamenda
-- Hostname: gw81
-- IPs: 149.165.228.46
-- OS: Ubuntu 12.04 LTS
-- Applications:
+- **Hostname:** gw81
+- **IPs:** 149.165.228.46
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
   - Confluence
   - Nexus
-- DNS:
+- **DNS:**
   - wiki.openmrs.org (149.165.228.68)
   - mavenrepo.openmrs.org (149.165.228.70)
 
 ### banyo 
-- Hostname: gw79
-- IPs: 149.165.228.44
-- OS: Ubuntu 12.04 LTS
-- Applications:
+- **Hostname:** gw79
+- **IPs:** 149.165.228.44
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
   - Bamboo
   - Sonar
-- DNS:
+- **DNS:**
   - ci.openmrs.org (149.165.228.60)
 
 ### batouri
-- Hostname: gw116
-- IPs: 149.165.228.114 
-- OS: Ubuntu 12.04 LTS
-- Applications:
+- **Hostname:** gw116
+- **IPs:** 149.165.228.114 
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:**
   - JIRA
   - ID Dashboard
   - OpenLDAP
   - Crowd
-- DNS:
+- **DNS:**
   - issues.openmrs.org (149.165.228.64)
   - id.openmrs.org (149.165.228.66)
 
 ### Template
-- Hostname:
-- IPs:
-- OS: 
-- Applications:
-  - 1
-- DNS:
-  - 2
+- **Hostname:** 
+- **IPs:** 
+- **OS:** 
+- **Applications:** 
+  - 
+- **DNS:** 
+  - 
 
 
 # Staging
