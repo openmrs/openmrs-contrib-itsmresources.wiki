@@ -6,24 +6,25 @@ Name  |Hostname|IPs|Application(s)|DNS|
 
 ## XSEDE
 
-Name: bafia
-Hostname: gw107
-IPs: 149.165.228.105
-Applications: 
+- Name: bafia
+- Hostname: gw107
+- IPs: 149.165.228.105
+- Applications: 
   - Bamboo Remote agent #1
-DNS:
+- DNS:
+  - NOne
 
 
-Name: bafoussam
-Hostname: gw83
-IPs: 149.165.228.48
-Applications:
+- Name: bafoussam
+- Hostname: gw83
+- IPs: 149.165.228.48
+- Applications:
   - Demo
   - Modulus
   - Redirects
   - Resources
   - Atlas
-DNS:
+- DNS:
   - demo.openmrs.org
   - modules.openmrs.org
   - redirect.openmrs.org
