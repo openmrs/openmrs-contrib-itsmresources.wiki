@@ -23,7 +23,6 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
   - [CI/Bamboo](Service-Bamboo)
-  - [Metadata Builder environment/mdsbuilder](Service-mdsbuilder)
   - [Code quality/Sonar](Service-Sonar)
   - [Maven repository/Nexus](Service-Nexus)
   - [Talk/Discourse](Service-Discourse)
@@ -42,6 +41,7 @@ Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans,
 - Openmrs servers
   - [Demo](Openmrs-demo-server)
   - [Dev, QA, UAT](Openmrs-test-servers)
+  - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
 - External/Cloud Services
   - [DNS](Cloud-Services-DNS)
   - [SMTP/Email provider](Cloud-Services-Email)
