@@ -27,7 +27,13 @@
   - resources.openmrs.org
   - atlas.openmrs.org
 
+### bafut
 
+### bamenda
+
+### banyo 
+
+### batouri
 
 ### Template
 - Hostname:
