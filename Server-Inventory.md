@@ -1,21 +1,17 @@
 # Production
-Name  |Hostname|IPs|Application(s)|DNS|
-------|--------|---|--------------|----
-|||Bamboo Remote Agent #1|-
-||||
 
 ## XSEDE
 
-- Name: bafia
+### bafia
 - Hostname: gw107
 - IPs: 149.165.228.105
 - Applications: 
   - Bamboo Remote agent #1
 - DNS:
-  - NOne
+  - None
 
 
-- Name: bafoussam
+### bafoussam
 - Hostname: gw83
 - IPs: 149.165.228.48
 - Applications:
@@ -33,12 +29,13 @@ Name  |Hostname|IPs|Application(s)|DNS|
 
 
 
-
-Name: 
-Hostname:
-IPs:
-Applications:
-DNS:
+### Template
+- Hostname:
+- IPs:
+- Applications:
+  - 1
+- DNS:
+  - 2
 
 
 
