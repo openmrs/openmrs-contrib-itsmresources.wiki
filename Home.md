@@ -1,6 +1,7 @@
 #### *OpenMRS Infrastructure and ITSM docs*
 
 _Read [this](How-To-Update-this-wiki) before updating this wiki.
+Documentation here is private, and should be used for docs we need if our systems are offline, or documentation which could be considered a security risk if available publicly. 
 Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans, outage register and any public documentation._
 
 - [Server Inventory](Server Inventory)
