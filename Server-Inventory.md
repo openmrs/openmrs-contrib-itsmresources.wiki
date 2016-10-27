@@ -10,6 +10,11 @@
   - Bamboo Remote agent #1
 - **DNS:**
   - None
+- **Specifications**:
+  - **CPU**: 4 
+  - **Memory**: 4 GB
+  - **Storage**: 64 GB
+  - **Cost 1y DO**: 480
 
 
 ### bafoussam.openmrs.org
@@ -29,6 +34,11 @@
   - resources.openmrs.org (149.165.228.78)
   - errors.openmrs.org (149.165.228.76) 
   - atlas.openmrs.org (149.165.228.48)
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 8GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**:
 
 ### bafut.openmrs.org
 - **Hostname:** gw108.iu.xsede.org
@@ -38,6 +48,11 @@
   - Bamboo Remote agent #2
 - **DNS:**
   - None
+- **Specifications**:
+  - **CPU**: 4
+  - **Memory**: 4GB
+  - **Storage**: 64GB
+  - **Cost 1y DO**: 480
 
 ### bamenda.openmrs.org
 - **Hostname:** gw81.iu.xsede.org
@@ -49,6 +64,11 @@
 - **DNS:**
   - wiki.openmrs.org (149.165.228.68)
   - mavenrepo.openmrs.org (149.165.228.70)
+- **Specifications**:
+  - **CPU**: 4
+  - **Memory**: 12GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 1920
 
 ### banyo.openmrs.org
 - **Hostname:** gw79.iu.xsede.org
@@ -59,6 +79,11 @@
   - Sonar
 - **DNS:**
   - ci.openmrs.org (149.165.228.60)
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 8GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 960
 
 ### batouri.openmrs.org
 - **Hostname:** gw116.iu.xsede.org
@@ -72,6 +97,11 @@
 - **DNS:**
   - issues.openmrs.org (149.165.228.64)
   - id.openmrs.org (149.165.228.66)
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
 
 # Staging
 ## XSEDE
@@ -93,6 +123,11 @@
   - resources-stg.openmrs.org (149.165.228.79)
   - errors-stg.openmrs.org (149.165.228.77) 
   - atlas-stg.openmrs.org (149.165.228.79)
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
 
 ### douala.openmrs.org
 - **Hostname:** gw80.iu.xsede.org
@@ -104,6 +139,11 @@
 - **DNS:**
   - wiki-stg.openmrs.org (149.165.228.69)
   - mavenrepo-stg.openmrs.org (149.165.228.71)
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
 
 ### dimako.openmrs.org
 - **Hostname:** gw78.iu.xsede.org
@@ -113,6 +153,12 @@
   - Bamboo
 - **DNS:**
   - ci-stg.openmrs.org (149.165.228.61)
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
 
 ### djoum.openmrs.org
 - **Hostname:** gw121.iu.xsede.org
@@ -126,6 +172,11 @@
 - **DNS:**
   - issues-stg.openmrs.org (149.165.228.65)
   - id-stg.openmrs.org (149.165.228.67)
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
 
 
 # Development
@@ -139,6 +190,12 @@
   - OpenMRS Integration Test Environment 1
 - **DNS:** 
   - None
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
 
 ### int02.openmrs.org
 - **Hostname:** gw65.iu.xsede.org
@@ -148,6 +205,12 @@
   - OpenMRS RefApp Integration Test
 - **DNS:** 
   - int-refapp.openmrs.org
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
 
 ### qa01.openmrs.org
 - **Hostname:** gw25.iu.xsede.org
@@ -157,6 +220,12 @@
   - OpenMRS RefApp QA system
 - **DNS:** 
   - None
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
 
 ### qa02.openmrs.org
 - **Hostname:** gw122.iu.xsede.org
@@ -166,6 +235,12 @@
   - OpenMRS QA Test Environment 1
 - **DNS:** 
   - None
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
 
 ### uat01.openmrs.org
 - **Hostname:** gw123.iu.xsede.org
@@ -175,6 +250,12 @@
   - OpenMRS User Acceptance Test Environment 1
 - **DNS:** 
   - None
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
 
 ### devtest00.openmrs.org
 - **Hostname:** gw89.iu.xsede.org
@@ -184,3 +265,8 @@
   - OpenMRS - Metadata Builder Environment
 - **DNS:** 
   - mdsbuilder.openmrs.org
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
