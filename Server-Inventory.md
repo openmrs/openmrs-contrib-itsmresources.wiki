@@ -73,16 +73,6 @@
   - issues.openmrs.org (149.165.228.64)
   - id.openmrs.org (149.165.228.66)
 
-### Template
-- **Hostname:** 
-- **IPs:** 
-- **OS:** 
-- **Applications:** 
-  - 
-- **DNS:** 
-  - 
-
-
 # Staging
 ## XSEDE
 
@@ -138,5 +128,41 @@
   - id-stg.openmrs.org (149.165.228.67)
 
 
-# Dev
+# Development
 ## XSEDE
+
+### int02
+- **Hostname:** gw65
+- **IPs:** 149.165.228.159
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS RefApp Integration Test
+- **DNS:** 
+  - int-refapp.openmrs.org
+
+### qa01
+- **Hostname:** gw25
+- **IPs:** 149.165.228.217
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - RefApp QA system
+- **DNS:** 
+  - None
+
+### Template
+- **Hostname:** 
+- **IPs:** 
+- **OS:** 
+- **Applications:** 
+  - 
+- **DNS:** 
+  - 
+
+### Template
+- **Hostname:** 
+- **IPs:** 
+- **OS:** 
+- **Applications:** 
+  - 
+- **DNS:** 
+  - 
