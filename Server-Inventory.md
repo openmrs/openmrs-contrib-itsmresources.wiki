@@ -145,7 +145,7 @@
 - **IPs:** 149.165.228.217
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - RefApp QA system
+  - OpenMRS RefApp QA system
 - **DNS:** 
   - None
 
@@ -154,7 +154,7 @@
 - **IPs:** 149.165.228.120
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - QA Test Environment 1
+  - OpenMRS QA Test Environment 1
 - **DNS:** 
   - None
 
@@ -163,7 +163,7 @@
 - **IPs:** 149.165.228.89 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - Integration Test Environment 1
+  - OpenMRS Integration Test Environment 1
 - **DNS:** 
   - None
 
@@ -172,7 +172,7 @@
 - **IPs:** 149.165.228.121 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - User Acceptance Test Environment 1
+  - OpenMRS User Acceptance Test Environment 1
 - **DNS:** 
   - None
 
@@ -181,6 +181,6 @@
 - **IPs:** 149.165.228.86
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - Metadata Builder Environment
+  - OpenMRS - Metadata Builder Environment
 - **DNS:** 
   - mdsbuilder.openmrs.org
