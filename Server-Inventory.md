@@ -2,8 +2,8 @@
 
 ## XSEDE
 
-### bafia
-- **Hostname:** gw107
+### bafia.openmrs.org
+- **Hostname:** gw107.iu.xsede.org
 - **IPs:** 149.165.228.105
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:** 
@@ -12,8 +12,8 @@
   - None
 
 
-### bafoussam
-- **Hostname:** gw83
+### bafoussam.openmrs.org
+- **Hostname:** gw83.iu.xsede.org
 - **IPs:** 149.165.228.48
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -30,8 +30,8 @@
   - errors.openmrs.org (149.165.228.76) 
   - atlas.openmrs.org (149.165.228.48)
 
-### bafut
-- **Hostname:** gw108
+### bafut.openmrs.org
+- **Hostname:** gw108.iu.xsede.org
 - **IPs:** 149.165.228.106
 - **OS:** Ubuntu 14.04 LTS
 - **Applications: **
@@ -39,8 +39,8 @@
 - **DNS:**
   - None
 
-### bamenda
-- **Hostname:** gw81
+### bamenda.openmrs.org
+- **Hostname:** gw81.iu.xsede.org
 - **IPs:** 149.165.228.46
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -50,8 +50,8 @@
   - wiki.openmrs.org (149.165.228.68)
   - mavenrepo.openmrs.org (149.165.228.70)
 
-### banyo 
-- **Hostname:** gw79
+### banyo.openmrs.org
+- **Hostname:** gw79.iu.xsede.org
 - **IPs:** 149.165.228.44
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -60,8 +60,8 @@
 - **DNS:**
   - ci.openmrs.org (149.165.228.60)
 
-### batouri
-- **Hostname:** gw116
+### batouri.openmrs.org
+- **Hostname:** gw116.iu.xsede.org
 - **IPs:** 149.165.228.114 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -76,8 +76,8 @@
 # Staging
 ## XSEDE
 
-### dschang
-- **Hostname:** gw82
+### dschang.openmrs.org
+- **Hostname:** gw82.iu.xsede.org
 - **IPs:** 149.165.228.47
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -94,8 +94,8 @@
   - errors-stg.openmrs.org (149.165.228.77) 
   - atlas-stg.openmrs.org (149.165.228.79)
 
-### douala
-- **Hostname:** gw80
+### douala.openmrs.org
+- **Hostname:** gw80.iu.xsede.org
 - **IPs:** 149.165.228.45
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -105,8 +105,8 @@
   - wiki-stg.openmrs.org (149.165.228.69)
   - mavenrepo-stg.openmrs.org (149.165.228.71)
 
-### dimako 
-- **Hostname:** gw78
+### dimako.openmrs.org
+- **Hostname:** gw78.iu.xsede.org
 - **IPs:** 149.165.228.43
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -114,8 +114,8 @@
 - **DNS:**
   - ci-stg.openmrs.org (149.165.228.61)
 
-### djoum
-- **Hostname:** gw121
+### djoum.openmrs.org
+- **Hostname:** gw121.iu.xsede.org
 - **IPs:** 149.165.228.119 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
@@ -131,35 +131,8 @@
 # Development
 ## XSEDE
 
-### int02
-- **Hostname:** gw65
-- **IPs:** 149.165.228.159
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS RefApp Integration Test
-- **DNS:** 
-  - int-refapp.openmrs.org
-
-### qa01
-- **Hostname:** gw25
-- **IPs:** 149.165.228.217
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS RefApp QA system
-- **DNS:** 
-  - None
-
-### qa01? 
-- **Hostname:** gw122
-- **IPs:** 149.165.228.120
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS QA Test Environment 1
-- **DNS:** 
-  - None
-
-### int01
-- **Hostname:** gw92
+### int01.openmrs.org
+- **Hostname:** gw92.iu.xsede.org
 - **IPs:** 149.165.228.89 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
@@ -167,8 +140,35 @@
 - **DNS:** 
   - None
 
-### uat01
-- **Hostname:** gw123
+### int02.openmrs.org
+- **Hostname:** gw65.iu.xsede.org
+- **IPs:** 149.165.228.159
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS RefApp Integration Test
+- **DNS:** 
+  - int-refapp.openmrs.org
+
+### qa01.openmrs.org
+- **Hostname:** gw25.iu.xsede.org
+- **IPs:** 149.165.228.217
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS RefApp QA system
+- **DNS:** 
+  - None
+
+### qa02.openmrs.org
+- **Hostname:** gw122.iu.xsede.org
+- **IPs:** 149.165.228.120
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS QA Test Environment 1
+- **DNS:** 
+  - None
+
+### uat01.openmrs.org
+- **Hostname:** gw123.iu.xsede.org
 - **IPs:** 149.165.228.121 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
@@ -176,8 +176,8 @@
 - **DNS:** 
   - None
 
-### devtest00
-- **Hostname:** gw89
+### devtest00.openmrs.org
+- **Hostname:** gw89.iu.xsede.org
 - **IPs:** 149.165.228.86
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
