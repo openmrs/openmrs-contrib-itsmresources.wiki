@@ -40,7 +40,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Chat bots](Service-Chat-bots)
   - [Meeting notes/Etherpad](Service-Etherpad)
   - [ELK](Service-Elk)
-- Openmrs servers
+- OpenMRS servers
   - [Demo](Openmrs-demo-server)
   - [Dev, QA, UAT](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
