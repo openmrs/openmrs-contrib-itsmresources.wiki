@@ -9,7 +9,7 @@ dev03||OpenMRS development Testing|Darius
 dev04||OpenMRS development Testing|Rafal
 
 
-## Request new environments
+## Requested new machines
 Name|Alias|Purpose|Owner
 -----------|-------------|------|------
 qa02|qa-platform.openmrs.org |OpenMRS Platform Manual QA Testing|
