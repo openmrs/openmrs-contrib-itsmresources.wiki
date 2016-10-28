@@ -162,7 +162,7 @@
   - **Storage**: 40GB
   - **Cost 1y DO**: 240
 
-### Jetstream
+## Jetstream
 
 ### bungoma.openmrs.org
 - **Hostname:** ?
