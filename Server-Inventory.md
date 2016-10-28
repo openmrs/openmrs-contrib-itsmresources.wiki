@@ -272,17 +272,17 @@
 ## XSEDE
 
 ### int01.openmrs.org
-- **Hostname:** gw92.iu.xsede.org
-- **IPs:** 149.165.228.89 
+- **Hostname:** gw145.iu.xsede.org
+- **IPs:** 149.165.228.158 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS Integration Test Environment 1
+  - OpenMRS Platform Integration Testing 
 - **DNS:** 
-  - None
+  - int-platform.openmrs.org
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
+  - **CPU**: 2
+  - **Memory**: 12GB
+  - **Storage**: 64GB
   - **Cost 1y DO**:
 
 
@@ -291,45 +291,56 @@
 - **IPs:** 149.165.228.159
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS RefApp Integration Test
+  - OpenMRS RefApp Integration Test (RefApp Integration Testing)
 - **DNS:** 
-  - int-refapp.openmrs.org
+  - int-refapp.openmrs.org 
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
-
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 50GB
+  - **Cost 1y DO**: 480
 
 ### qa01.openmrs.org
 - **Hostname:** gw25.iu.xsede.org
 - **IPs:** 149.165.228.217
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS RefApp QA system
+  - OpenMRS RefApp QA Testing
 - **DNS:** 
-  - None
+  - qa-refapp.openmrs.org
 - **Specifications**:
   - **CPU**:
   - **Memory**:
   - **Storage**:
   - **Cost 1y DO**:
-
 
 ### uat01.openmrs.org
-- **Hostname:** gw123.iu.xsede.org
-- **IPs:** 149.165.228.121 
+- **Hostname:** gw152.iu.xsede.org
+- **IPs:** 149.165.228.149
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS User Acceptance Test Environment 1
+  - Platform Release Testing
 - **DNS:** 
-  - None
+  - uat-platform.openmrs.org
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 64GB
+  - **Cost 1y DO**: 480
 
+### uat02.openmrs.org
+- **Hostname:** gw122.iu.xsede.org
+- **IPs:** 149.165.228.120
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS RefApp Release Testing
+- **DNS:** 
+  - uat-refapp.openmrs.org
+- **Specifications**:
+  - **CPU**: 4
+  - **Memory**: 4GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 480
 
 ### devtest00.openmrs.org
 - **Hostname:** gw89.iu.xsede.org
@@ -346,43 +357,29 @@
   - **Cost 1y DO**:
 
 ### devtest03.openmrs.org
-- **Hostname:** gw.iu.xsede.org
-- **IPs:** 149.165.228.
-- **OS:** Ubuntu 12.04 LTS
+- **Hostname:** gw92.iu.xsede.org
+- **IPs:** 149.165.228.89
+- **OS:** Ubuntu 14.04 LTS
 - **Applications:** 
-  - OpenMRS - 
+  - OpenMRS - Dedicated dev test Servers
 - **DNS:** 
   - None
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 50GB
+  - **Cost 1y DO**: 480
 
 ### devtest04.openmrs.org
-- **Hostname:** gw.iu.xsede.org
-- **IPs:** 149.165.228.
-- **OS:** Ubuntu 12.04 LTS
+- **Hostname:** gw123.iu.xsede.org
+- **IPs:** 149.165.228.121
+- **OS:** Ubuntu 14.04 LTS
 - **Applications:** 
-  - OpenMRS - 
+  - OpenMRS - Dedicated dev test Servers
 - **DNS:** 
   - None
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
-
-### devtest05.openmrs.org
-- **Hostname:** gw122.iu.xsede.org
-- **IPs:** 149.165.228.120
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS QA Test Environment 1
-- **DNS:** 
-  - None
-- **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 50GB
+  - **Cost 1y DO**: 480
