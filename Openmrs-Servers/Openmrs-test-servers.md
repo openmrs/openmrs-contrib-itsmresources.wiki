@@ -1,16 +1,14 @@
-Name   |Owner|Purpose|Location
--------|-----|-------|------
-devtest01|Darius Jazayeri|Ref-app Automated functional tests|XSEDE
-devtest02(aka qa-refapp)|Darius Jazayeri|Ref-app manual functional tests|XSEDE
-devtest03|Darius Jazayeri|Ebola response development|XSEDE
-devtest04|Rafal Korytkowski|2.x testing + Android Client|XSEDE
-devtest05|Suranga Nath Kasthurirathne|FHIR module testing|XSEDE
-qa01|N/A|?|XSEDE
-int01(aka int-platform)|Wyclif Luyima|Platform integration testing|XSEDE
-uat01(aka uat-platform)|Maurya Kummamuru|OpenMRS 2.2 testing|XSEDE
+Name   |Owner|Purpose
+-------|-----|-------
+devtest01|Darius Jazayeri|Ref-app Automated functional tests
+devtest02(aka qa-refapp)|Darius Jazayeri|Ref-app manual functional tests
+devtest03|Darius Jazayeri|Ebola response development
+devtest04|Rafal Korytkowski|2.x testing + Android Client
+devtest05|Suranga Nath Kasthurirathne|FHIR module testing
+qa01|N/A|?
+int01(aka int-platform)|Wyclif Luyima|Platform integration testing
+uat01(aka uat-platform)|Maurya Kummamuru|OpenMRS 2.2 testing
 
-
-???  Metadata Builder Environment
 
 
 
