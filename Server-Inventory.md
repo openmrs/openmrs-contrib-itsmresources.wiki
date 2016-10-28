@@ -44,7 +44,7 @@
 - **Hostname:** gw108.iu.xsede.org
 - **IPs:** 149.165.228.106
 - **OS:** Ubuntu 14.04 LTS
-- **Applications: **
+- **Applications:**
   - Bamboo Remote agent #2
 - **DNS:**
   - None
@@ -339,6 +339,54 @@
   - OpenMRS - Metadata Builder Environment
 - **DNS:** 
   - mdsbuilder.openmrs.org
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
+
+### devtest03.openmrs.org
+- **Hostname:** gw.iu.xsede.org
+- **IPs:** 149.165.228.
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS - 
+- **DNS:** 
+  - None
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
+
+
+### devtest04.openmrs.org
+- **Hostname:** gw.iu.xsede.org
+- **IPs:** 149.165.228.
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS - 
+- **DNS:** 
+  - None
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
+
+
+
+### devtest05.openmrs.org
+- **Hostname:** gw.iu.xsede.org
+- **IPs:** 149.165.228.
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS - 
+- **DNS:** 
+  - None
 - **Specifications**:
   - **CPU**:
   - **Memory**:
