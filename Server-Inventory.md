@@ -316,21 +316,6 @@
   - **Cost 1y DO**:
 
 
-### qa02.openmrs.org
-- **Hostname:** gw122.iu.xsede.org
-- **IPs:** 149.165.228.120
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS QA Test Environment 1
-- **DNS:** 
-  - None
-- **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
-
-
 ### uat01.openmrs.org
 - **Hostname:** gw123.iu.xsede.org
 - **IPs:** 149.165.228.121 
@@ -351,7 +336,7 @@
 - **IPs:** 149.165.228.86
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS - Metadata Builder Environment
+  - OpenMRS - Metadata Builder Environment (mdsbuilder)
 - **DNS:** 
   - mdsbuilder.openmrs.org
 - **Specifications**:
@@ -359,7 +344,6 @@
   - **Memory**:
   - **Storage**:
   - **Cost 1y DO**:
-
 
 ### devtest03.openmrs.org
 - **Hostname:** gw.iu.xsede.org
@@ -375,8 +359,6 @@
   - **Storage**:
   - **Cost 1y DO**:
 
-
-
 ### devtest04.openmrs.org
 - **Hostname:** gw.iu.xsede.org
 - **IPs:** 149.165.228.
@@ -391,15 +373,12 @@
   - **Storage**:
   - **Cost 1y DO**:
 
-
-
-
 ### devtest05.openmrs.org
-- **Hostname:** gw.iu.xsede.org
-- **IPs:** 149.165.228.
+- **Hostname:** gw122.iu.xsede.org
+- **IPs:** 149.165.228.120
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS - 
+  - OpenMRS QA Test Environment 1
 - **DNS:** 
   - None
 - **Specifications**:
