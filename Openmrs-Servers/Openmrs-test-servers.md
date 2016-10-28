@@ -1,29 +1,17 @@
-Name   |Owner|Purpose
--------|-----|-------
-devtest01|Darius Jazayeri|Ref-app Automated functional tests
-devtest02(aka qa-refapp)|Darius Jazayeri|Ref-app manual functional tests
-devtest03|Darius Jazayeri|Ebola response development
-devtest04|Rafal Korytkowski|2.x testing + Android Client
-devtest05|Suranga Nath Kasthurirathne|FHIR module testing
-qa01|N/A|?
-int01(aka int-platform)|Wyclif Luyima|Platform integration testing
-uat01(aka uat-platform)|Maurya Kummamuru|OpenMRS 2.2 testing
-
-
+Name|Alias|Purpose|Owner
+-----------|-------------|------|------
+int01|int-platform.openmrs.org|OpenMRS Platform Automated Integration Tests|
+int02|int-refapp.openmrs.org|OpenMRS RefApp Automated Integration Tests|
+qa01|qa-refapp.openmrs.org |OpenMRS RefApp Manual QA Testing|
+uat01|uat-platform.openmrs.org | OpenMRS Platform Release Testing|
+uat02|uat-refapp.openmrs.org | OpenMRS RefApp Release Testing|
+dev03||OpenMRS development Testing|Darius
+dev04||OpenMRS development Testing|Rafal
 
 
 Request new environments
 Details: <https://talk.openmrs.org/t/shifting-to-using-the-correct-environments-for-testing/2070/3>
 
-
-Web address|Interim Alias (requested Alias)
------------|-------------
-int-platform.openmrs.org | int01
-qa-platform.openmrs.org | N/A (qa02)
-uat-platform.openmrs.org | uat01
-int-refapp.openmrs.org | N/A (devtest01)
-qa-refapp.openmrs.org | devtest02
-uat-refapp.openmrs.org | N/A (uat02)
 
 # Setup 
 
