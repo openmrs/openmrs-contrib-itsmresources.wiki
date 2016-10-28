@@ -98,10 +98,84 @@
   - issues.openmrs.org (149.165.228.64)
   - id.openmrs.org (149.165.228.66)
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 4
+  - **Memory**: 8GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 960
+
+## Digital Ocean
+
+### elk.openmrs.org
+- **Hostname:** ?
+- **IPs:** 104.236.5.112 
+- **OS:** Ubuntu 14.04 LTS
+- **Applications:**
+  - ELK stack
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 2GB
+  - **Storage**: 40GB
+  - **Cost 1y DO**: 240
+
+### ndu.openmrs.org
+- **Hostname:** ?
+- **IPs:** 188.166.38.57 
+- **OS:** Ubuntu 14.04 LTS
+- **Applications:**
+  - Chat Bots
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 1
+  - **Memory**: 0.5GB
+  - **Storage**: 20GB
+  - **Cost 1y DO**: 60
+
+### talk.openmrs.org
+- **Hostname:** ?
+- **IPs:** 188.226.173.54 
+- **OS:** Ubuntu 14.04 LTS
+- **Applications:**
+  - Discourse
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 2GB
+  - **Storage**: 40GB
+  - **Cost 1y DO**: 240
+
+### Jetstream
+
+### bungoma.openmrs.org
+- **Hostname:** ?
+- **IPs:** 149.165.168.39 
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - Confluence (Soon)
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 6
+  - **Memory**: 16GB
+  - **Storage**: 60GB
+  - **Cost 1y DO**: 1920
+
+### garissa.openmrs.org
+- **Hostname:** ?
+- **IPs:** 149.165.172.11 
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - JIRA (Soon)
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 6
+  - **Memory**: 16GB
+  - **Storage**: 60GB
+  - **Cost 1y DO**: 1920
 
 # Staging
 ## XSEDE
@@ -124,10 +198,10 @@
   - errors-stg.openmrs.org (149.165.228.77) 
   - atlas-stg.openmrs.org (149.165.228.79)
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 2
+  - **Memory**: 8GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 960
 
 ### douala.openmrs.org
 - **Hostname:** gw80.iu.xsede.org
@@ -140,10 +214,10 @@
   - wiki-stg.openmrs.org (149.165.228.69)
   - mavenrepo-stg.openmrs.org (149.165.228.71)
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 480
 
 ### dimako.openmrs.org
 - **Hostname:** gw78.iu.xsede.org
@@ -154,10 +228,10 @@
 - **DNS:**
   - ci-stg.openmrs.org (149.165.228.61)
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 480
 
 
 ### djoum.openmrs.org
@@ -173,10 +247,10 @@
   - issues-stg.openmrs.org (149.165.228.65)
   - id-stg.openmrs.org (149.165.228.67)
 - **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
+  - **CPU**: 4
+  - **Memory**: 4GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 480
 
 
 # Development
