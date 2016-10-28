@@ -9,7 +9,11 @@ dev03||OpenMRS development Testing|Darius
 dev04||OpenMRS development Testing|Rafal
 
 
-Request new environments
+## Request new environments
+Name|Alias|Purpose|Owner
+-----------|-------------|------|------
+qa02|qa-platform.openmrs.org |OpenMRS Platform Manual QA Testing|
+
 Details: <https://talk.openmrs.org/t/shifting-to-using-the-correct-environments-for-testing/2070/3>
 
 
