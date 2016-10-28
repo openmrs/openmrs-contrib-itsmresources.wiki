@@ -21,7 +21,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
   - [XSEDE](Provider-XSEDE)
-  - [MediaTemple](Provider-MediaTemple)
 - Internal/on premises Services
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
@@ -62,6 +61,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Docker Registry/Docker Hub](Cloud-Services-Docker-Registry)
   - [Binary Storage/Sourceforge](Cloud-Services-Binary-Storage)
   - [Translations/Transifex](Cloud-Services-Translations)
+  - [Web Hosting/MediaTemple](Cloud-Services-Web-Hosting)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
