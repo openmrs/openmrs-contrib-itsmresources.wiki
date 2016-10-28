@@ -192,6 +192,29 @@
   - **Storage**: 60GB
   - **Cost 1y DO**: 1920
 
+## osuosl
+
+### openmrs.osuosl.org
+_Note: We don't have SSH access to that machine_
+- **Hostname:** ?
+- **IPs:** 140.211.167.208 
+- **OS:** ?
+- **Applications:**
+  - SVN
+  - IRC bots
+- **DNS:**
+  - svn.openmrs.org
+
+### etherpad-lite.osuosl.org
+_Note: We don't have SSH access to that machine, and it's shared_
+- **Hostname:** ?
+- **IPs:** 140.211.15.8
+- **OS:** ?
+- **Applications:**
+  - Etherpad
+- **DNS:**
+  - notes.openmrs.org
+
 # Staging
 ## XSEDE
 
