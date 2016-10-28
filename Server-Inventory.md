@@ -276,7 +276,7 @@
 - **IPs:** 149.165.228.158 
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS Platform Integration Testing 
+  - OpenMRS - Test Environment
 - **DNS:** 
   - int-platform.openmrs.org
 - **Specifications**:
@@ -291,7 +291,7 @@
 - **IPs:** 149.165.228.159
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS RefApp Integration Test (RefApp Integration Testing)
+  - OpenMRS - Test Environment
 - **DNS:** 
   - int-refapp.openmrs.org 
 - **Specifications**:
@@ -305,7 +305,7 @@
 - **IPs:** 149.165.228.217
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS RefApp QA Testing
+  - OpenMRS - Test Environment
 - **DNS:** 
   - qa-refapp.openmrs.org
 - **Specifications**:
@@ -319,7 +319,7 @@
 - **IPs:** 149.165.228.149
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - Platform Release Testing
+  - OpenMRS - Test Environment
 - **DNS:** 
   - uat-platform.openmrs.org
 - **Specifications**:
@@ -333,7 +333,7 @@
 - **IPs:** 149.165.228.120
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
-  - OpenMRS RefApp Release Testing
+  - OpenMRS - Test Environment
 - **DNS:** 
   - uat-refapp.openmrs.org
 - **Specifications**:
@@ -361,7 +361,7 @@
 - **IPs:** 149.165.228.89
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:** 
-  - OpenMRS - Dedicated dev test Servers
+  - OpenMRS - Test Environment
 - **DNS:** 
   - None
 - **Specifications**:
@@ -375,7 +375,7 @@
 - **IPs:** 149.165.228.121
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:** 
-  - OpenMRS - Dedicated dev test Servers
+  - OpenMRS - Test Environment
 - **DNS:** 
   - None
 - **Specifications**:
