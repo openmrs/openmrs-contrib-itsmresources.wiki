@@ -103,6 +103,21 @@
   - **Storage**: 128GB
   - **Cost 1y DO**: 960
 
+
+### yaounde.openmrs.org
+- **Hostname:** ?
+- **IPs:** 149.165.228.180
+- **OS:** Ubuntu 14.04 LTS
+- **Applications:**
+  - Rundeck (Soon)
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 128GB
+  - **Cost 1y DO**: 480
+
 ## Digital Ocean
 
 ### elk.openmrs.org
