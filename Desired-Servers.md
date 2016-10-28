@@ -1,5 +1,5 @@
-Service	CPU(s)|Memory (GB)|Storage (GB)|Cost (1y DO)|Notes
---------------|-----------|------------|------------|------
+Service	| CPU(s)|Memory (GB)|Storage (GB)|Cost (1y DO)|Notes
+--------|------|-----------|------------|------------|------
 Confluence|4|12|60|1920|https://confluence.atlassian.com/doc/server-hardware-requirements-guide-30736403.html	
 JIRA|4|12|60|1920|		
 Bamboo|8|8|60|960|	
