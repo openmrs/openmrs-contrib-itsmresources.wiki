@@ -194,9 +194,9 @@
 
 ## osuosl
 
-### openmrs.osuosl.org
+### tiko.openmrs.org
 _Note: We don't have SSH access to that machine_
-- **Hostname:** ?
+- **Hostname:** openmrs.osuosl.org
 - **IPs:** 140.211.167.208 
 - **OS:** ?
 - **Applications:**
@@ -205,15 +205,25 @@ _Note: We don't have SSH access to that machine_
 - **DNS:**
   - svn.openmrs.org
 
-### etherpad-lite.osuosl.org
+### tubah.openmrs.org
+_Note: We don't have SSH access to that machine_
+- **Hostname:** openmrs-java.osuosl.org
+- **IPs:** 140.211.167.209
+- **OS:** ?
+- **Applications:**
+  - ??????
+- **DNS:**
+  - ??????
+
+### notes.openmrs.org
 _Note: We don't have SSH access to that machine, and it's shared_
-- **Hostname:** ?
+- **Hostname:** etherpad-lite.osuosl.org
 - **IPs:** 140.211.15.8
 - **OS:** ?
 - **Applications:**
   - Etherpad
 - **DNS:**
-  - notes.openmrs.org
+  - None
 
 # Staging
 ## XSEDE
