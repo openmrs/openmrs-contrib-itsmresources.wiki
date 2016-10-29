@@ -12,8 +12,10 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 
 # Internal
 - Openmrs labs <https://wiki.openmrs.org/x/rxIz>
-- Forum <https://forum.openmrs.org>
+- Forum/PhPBB <https://forum.openmrs.org>
+- ListServer (email listing)
 - Confluence questions <answers.openmrs.org>
+- OSQA <answers.openmrs.org>
 - FishEye+Crucible <http://source.openmrs.org/>
 - Firefox search plugin <https://wiki.openmrs.org/x/cYBs>
 - DTE in osuosl <https://wiki.openmrs.org/x/wgw3AQ> 
