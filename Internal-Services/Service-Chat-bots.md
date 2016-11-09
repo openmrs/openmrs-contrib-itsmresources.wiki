@@ -28,6 +28,7 @@ The IRC bot runs on OSUOSL infrastructure. Email support@osuosl.org to get it re
 
 # Scrum Bot
 Managed by darius
+
 Pascal has access to the box as well
 
 <https://github.com/djazayeri/openmrs-contrib-scrumbot>
