@@ -16,3 +16,5 @@ Cron task to upload all files in _/opt/backups_ to _s3://openmrs-backups/<hostna
 
 
 Exception is talk/discourse. Discourse is configured to upload its backups straight to S3, bucket openmrs-talk-backups.
+
+For all manually uploaded backups, use S3 bucket _openmrs-manual-backup_.
