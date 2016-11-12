@@ -2,6 +2,8 @@
 Used for backups storage (S3/Glacier only).
 
 ## Access
+Go to <https://openmrs.signin.aws.amazon.com/console> to access AWS Console. 
+
 Several different users have full admin access:
   - Burke
   - Chagara
