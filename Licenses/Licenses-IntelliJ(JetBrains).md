@@ -47,7 +47,7 @@ Send the response.
 ## Obtaining Additional Licenses from IntelliJ
 When existing licenses are due to expire, we need to request more licenses from JetBrains. It is best that this be done by someone like a community management lead, infrastructure lead, or development lead. Regardless of who is making the request, it should come from one of the current JetBrains Account administrators and it should be coordinated with the group (to avoid making duplicate requests).
 
-(OpenSource License Request Form)[https://www.jetbrains.com/shop/eform/opensource?returned=true&product=ALL]
+[OpenSource License Request Form](https://www.jetbrains.com/shop/eform/opensource?returned=true&product=ALL)
 
 
 ## IntelliJ Licenses for OpenMRS
