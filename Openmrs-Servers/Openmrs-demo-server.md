@@ -9,7 +9,7 @@
 # Builds
   - [Bamboo Deployment to Staging](https://ci.openmrs.org/deploy/viewEnvironment.action?id=78839810)
   - [Bamboo Deployment to Production](https://ci.openmrs.org/deploy/viewEnvironment.action?id=45056002)
-  - [Daily database reset](https://ci.openmrs.org/browse/DEMO-DEMODB)
+  - [Twice-a-day database reset](https://ci.openmrs.org/browse/DEMO-DEMODB)
 
 # Restarting service
 `sudo service tomcat restart`
