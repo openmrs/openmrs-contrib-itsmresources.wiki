@@ -5,8 +5,8 @@ int02|int-refapp.openmrs.org|OpenMRS RefApp Automated Integration Tests|
 qa01|qa-refapp.openmrs.org |OpenMRS RefApp Manual QA Testing|
 uat01|uat-platform.openmrs.org | OpenMRS Platform Release Testing|
 uat02|uat-refapp.openmrs.org | OpenMRS RefApp Release Testing|
-dev03||OpenMRS development Testing|Darius
-dev04||OpenMRS development Testing|Rafal
+dev03||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=46235651)|Darius
+dev04||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=56721409)|Rafal
 
 
 ## Requested new machines
