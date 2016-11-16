@@ -6,6 +6,7 @@ _Documentation here is private, and should be used for docs we need if our syste
 
 _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans, outage register and any public documentation._
 
+- [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - [Server Inventory](Server Inventory)
   - [Desired Servers](Desired-Servers)
 - ITSM How-TOs
