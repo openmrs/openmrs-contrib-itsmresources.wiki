@@ -31,6 +31,12 @@ $ sudo su - bamboo-agent-2
 $ ./bamboo-agent/bin/bamboo-agent.sh restart
 ```
 
+To see the logs:
+```
+$ tail -f ~/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
+$ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
+```
+
 Always use 'su -' instead of 'su', otherwise npm based builds will start failing due to https://github.com/npm/npm/issues/7563
 
 # Machine setup
