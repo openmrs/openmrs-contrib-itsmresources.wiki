@@ -20,6 +20,9 @@ _Note: tomcat is shared with other services_
 
 * OS
   * apt-get install unzip
+  * add-apt-repository ppa:openjdk-r/ppa
+  * apt-get update
+  * apt-get install openjdk-8-jre-headless
 * Install Tomcat7
   * apt-get install tomcat7 tomcat7-admin
   * vi /etc/tomcat7/tomcat-users.xml
