@@ -26,6 +26,7 @@ _Note: tomcat is shared with other services_
   * apt-get update
   * apt-get install openjdk-8-jre-headless
   * update-alternatives --config javac # pick java 8
+  * confirm `vim /etc/default/tomcat7` has the right java path
 * Install Tomcat7
   * apt-get install tomcat7 tomcat7-admin
   * vi /etc/tomcat7/tomcat-users.xml
