@@ -364,7 +364,7 @@ _Note: We don't have SSH access to that machine, and it's shared_
 ### uat02.openmrs.org
 - **Hostname:** gw122.iu.xsede.org
 - **IPs:** 149.165.228.120
-- **OS:** Ubuntu 12.04 LTS
+- **OS:** Ubuntu 14.04 LTS
 - **Applications:** 
   - OpenMRS - Test Environment
 - **DNS:** 
