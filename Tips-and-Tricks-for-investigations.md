@@ -8,4 +8,4 @@
 
 ## Close a hung SSH connection
 
-<enter>~.
+`\n~.` as in `\<enter\> tilde dot`
