@@ -8,7 +8,7 @@ uat02|uat-refapp.openmrs.org| OpenMRS RefApp Release Testing - [Bamboo Deploy](h
 dev03||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=46235651)|Darius
 dev04||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=56721409)|Rafal
 
-
+Related to <https://talk.openmrs.org/t/why-uat-platform-is-being-deployed-from-refappdistro-in-bamboo/8708/3>
 ## Requested new machines
 Name|Alias|Purpose|Owner
 -----------|-------------|------|------
