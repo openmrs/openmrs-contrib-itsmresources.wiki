@@ -12,7 +12,7 @@
   - [Twice-a-day database reset](https://ci.openmrs.org/browse/DEMO-DEMODB)
 
 # Restarting service
-`sudo service tomcat restart`
+`sudo service tomcat7 restart`
 
 Logs in `/var/log/tomcat7/catalina.out`
 
