@@ -14,6 +14,8 @@
 # Restarting service
 `sudo service tomcat restart`
 
+Logs in `/var/log/tomcat7/catalina.out`
+
 _Note: tomcat is shared with other services_
 
 # Setup 
