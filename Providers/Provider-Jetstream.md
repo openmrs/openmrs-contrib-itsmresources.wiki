@@ -6,7 +6,7 @@ Still not in use. Soon to host Confluence and JIRA.
   - Slated to supplement and/or replace our XSEDE infrastructure. Launching March 2016.
   - Led by Indiana University Pervasive Technology Institute (IU-PTI)
   - <http://jetstream-cloud.org/>
-  - We don't use the Jetstream UI. For persistent servers, we use their API.
+  - We don't use the Jetstream UI. For persistent servers, we use their API. <https://github.com/bmamlin/jetstream-api-cli>
 
 
 ## Access
