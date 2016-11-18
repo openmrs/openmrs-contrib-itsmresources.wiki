@@ -4,7 +4,7 @@
     - Agents: None
   - Production:
     - Server: banyo/XSEDE
-    - Agents: bafia/XSEDE and bafut/XSEDE (each one has 2 agents services running, each one runnning as separate user (to avoid problems on m2 cache and other user-based caches).
+    - Agents: bafia/XSEDE and bafut/XSEDE (each one has 2 agents services running, each one runnning as separate user (to avoid problems on m2 cache and other user-based caches). _Agents are completely automated, using ansible and puppet_
 
 _Note: This service might migrate in the future <https://talk.openmrs.org/t/replacing-bamboo-with-travis-ci/8461/>_
 
