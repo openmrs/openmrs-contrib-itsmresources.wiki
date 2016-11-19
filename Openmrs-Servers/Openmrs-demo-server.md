@@ -6,6 +6,8 @@
   - <http://demo.openmrs.org>
   - <https://demo-stg.openmrs.org>
 
+_Note: Production server needs to be rebuilt. Cintia did copy some tomcat 7.0.73 jars into an apt-get installed tomcat to get demo working<https://talk.openmrs.org/t/process-to-update-the-demo-server/8692/>, and that can never be reproduced_
+
 # Builds
   - [Bamboo Deployment to Staging](https://ci.openmrs.org/deploy/viewEnvironment.action?id=78839810)
   - [Bamboo Deployment to Production](https://ci.openmrs.org/deploy/viewEnvironment.action?id=45056002)
