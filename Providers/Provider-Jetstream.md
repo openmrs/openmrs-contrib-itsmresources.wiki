@@ -109,6 +109,7 @@ $ git clone https://github.com/bmamlin/jetstream-api-cli.git
 $ cd jetstream-api-cli
 $ cp jetstream.env.sample jetstream.env ;# edit jetstream.env settings
 $ ./cli.sh
+```
 
 Before you can successfully use the API, you will need to configure
 the settings in a `jetstream.env` file. The parts you will need to 
