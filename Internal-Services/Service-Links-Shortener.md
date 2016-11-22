@@ -1,6 +1,6 @@
 # Location
   - Staging:
-  - Production: 
+  - Production: bafoussam.openmrs.org
 
 # Description of the service
 Link shortener (yourls software)
