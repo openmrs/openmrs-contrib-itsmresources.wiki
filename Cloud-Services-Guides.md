@@ -1,11 +1,12 @@
 # Hosted by
-Transifex. 
+Floss. 
 
 # Description of the service
-Community translations. 
+Guides. 
 
 # How to access it
-<https://www.transifex.com/openmrs/public/>
 
-Translations are downloaded and committed from <https://ci.openmrs.org/browse/TRAN>, and Transifex account is configured with a GitHub hook. 
+Maybe it will be migrated to Gitbook. 
+<https://talk.openmrs.org/t/update-to-flossmanuels-net-developer-guide/8698/>
+<https://talk.openmrs.org/t/what-happened-to-go-openmrs-org-guide/8608>
 
