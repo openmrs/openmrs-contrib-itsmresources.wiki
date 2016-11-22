@@ -31,6 +31,7 @@
   - demo.openmrs.org (149.165.228.72)
   - modules.openmrs.org (149.165.228.74)
   - redirect.openmrs.org (149.165.228.76)
+  - om.rs (149.165.228.76)
   - resources.openmrs.org (149.165.228.78)
   - errors.openmrs.org (149.165.228.76) 
   - atlas.openmrs.org (149.165.228.48)
