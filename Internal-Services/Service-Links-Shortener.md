@@ -3,10 +3,10 @@
   - Production: 
 
 # Description of the service
-Link shortener
+Link shortener (yourls software)
 
 # How to access it
-<http://om.rs/admin/>
+<http://om.rs/admin/> 
 
 # How to restart it
 
