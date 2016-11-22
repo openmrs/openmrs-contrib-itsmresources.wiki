@@ -63,6 +63,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Docker Registry/Docker Hub](Cloud-Services-Docker-Registry)
   - [Binary Storage/Sourceforge](Cloud-Services-Binary-Storage)
   - [Translations/Transifex](Cloud-Services-Translations)
+  - [Guides/Floss](Cloud-Services-Guides)
 - Software Licenses
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
