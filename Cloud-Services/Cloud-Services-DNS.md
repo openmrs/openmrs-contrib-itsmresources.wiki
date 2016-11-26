@@ -1,7 +1,9 @@
 # Hosted by
-Currently in Fastmail, we are going to move to DNS Made Easy. 
-Spreadsheet in Google drive with all the DNS entries which should be migrated. 
+Currently in DNS Made Easy, previously from FastMail <https://issues.openmrs.org/browse/ITSM-3955>. 
+Some DNS are known to not be relevant anymore: <https://issues.openmrs.org/browse/ITSM-3957>
 
 # Description of the service
+DNS. 
 
 # How to access it
+Credentials in LP. 
