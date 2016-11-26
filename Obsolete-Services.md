@@ -7,7 +7,7 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 - Feed aggregator <http://feed.openmrs.org/>
 - Blog <http://blog.openmrs.org/>
 - Community app <https://wiki.openmrs.org/x/EBEz>
-- bitly.com (Link shortener)
+- bitly.com (Link shortener) and google shortener
 
 
 # Internal
