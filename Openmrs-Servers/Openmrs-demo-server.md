@@ -13,6 +13,8 @@ _Note: Production server needs to be rebuilt. Cintia did copy some tomcat 7.0.73
   - [Bamboo Deployment to Production](https://ci.openmrs.org/deploy/viewEnvironment.action?id=45056002)
   - [Twice-a-day database reset](https://ci.openmrs.org/browse/DEMO-DEMODB)
 
+Demo data appears to be <https://wiki.openmrs.org/display/RES/Demo+Data>
+
 # Restarting service
 `sudo service tomcat7 restart`
 
