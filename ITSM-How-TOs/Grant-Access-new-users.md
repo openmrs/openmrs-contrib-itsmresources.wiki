@@ -13,4 +13,4 @@ To add all you need to do is update [formage](https://id.openmrs.org/panel/model
   - Add confluence-users, jira-users, and jira-trunk-developer
   - Finally, click the Save button located at the bottom of the page.
 
-Please use formage (<https://id.openmrs.org/panel/model/user/>) to make these changes. It has a hook to update LDAP. See (Service-ID-Dashboard)[Service-ID-Dashboard] for details. 
+Please use formage (<https://id.openmrs.org/panel/model/user/>) to make these changes. It has a hook to update LDAP. See [Service-ID-Dashboard](Service-ID-Dashboard) for details. 
