@@ -8,7 +8,7 @@ In an effort to reduce spam, we are now requiring new users to request jira/conf
 To add all you need to do is update [formage](https://id.openmrs.org/panel/model/user/), our user management system for ID Dashboard.
   - Go to https://id.openmrs.org/panel/model/user  and log in (you will need to do this twice).
   - Enter the user’s OpenMRS ID into the search box
-![Search User](http://i.imgur.com/kwEFAAQ.png)
+![Imgur](http://i.imgur.com/kwEFAAQ.png?1)
   - Click the “Edit” button
 ![Imgur](http://i.imgur.com/Tnz0xy8.png)
   - Go down to the Groups list, it is the last set of fields. Click the “Add Item”, once per group you want to add.
