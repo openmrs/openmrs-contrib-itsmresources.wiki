@@ -1,5 +1,5 @@
 # Location
-  - Staging: dschang/XSEDE
+  - Staging: djoum/XSEDE
   - Production: batouri/XSEDE
 
 # Description of the service
