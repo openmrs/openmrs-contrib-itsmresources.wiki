@@ -1,3 +1,7 @@
+# Location
+  - Staging: djoum/XSEDE
+  - Production: batouri/XSEDE
+
 ```
 sudo su -
 sh /opt/scripts/whitelist.sh
