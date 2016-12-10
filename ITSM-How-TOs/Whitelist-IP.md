@@ -14,7 +14,9 @@ You can perform the steps of the script above manually using the following comma
 ```bash
 $ mysql -u root -p
 mysql> use id_dashboard;
-mysql> INSERT INTO id_dashboard.IPWhitelists (address, createdAt, updatedAt) VALUES ('0.0.0.0', NOW(), NOW());
+mysql> INSERT INTO IPWhitelists (address, createdAt, updatedAt)
+   --> VALUES ('0.0.0.0', NOW(), NOW());
+Query OK, 1 row affected (0.21 sec)
 ```
 
 See LP folder for ID Dashboard MySQL root password.
