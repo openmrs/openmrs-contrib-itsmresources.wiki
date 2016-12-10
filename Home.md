@@ -36,6 +36,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [ID Dashboard + Formage](Service-ID-Dashboard)
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
+    - [Whitelisting IP addresses](Whitelist-IP)
   - [Static assets and redirects](Service-Static-Assets)
   - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
