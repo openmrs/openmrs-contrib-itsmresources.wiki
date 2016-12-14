@@ -182,6 +182,8 @@ Large   |  10  |  30 GB | 120 GB
 XLarge  |  24  |  60 GB | 240 GB
 XXLarge |  44  | 120 GB | 480 GB
 
+When creating new servers, default to Small size unless there are specific requirements for a different size.
+
 ## Resources
 
 * [Jetstream Wiki](https://iujetstream.atlassian.net/wiki/display/JWT/Jetstream+Public+Wiki)
