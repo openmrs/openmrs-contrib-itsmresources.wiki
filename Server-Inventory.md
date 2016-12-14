@@ -193,6 +193,19 @@
   - **Storage**: 60GB
   - **Cost 1y DO**: 1920
 
+### lamu.openmrs.org
+- **Hostname:** ?
+- **IPS:** 129.114.18.89
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - Demo (Soon to replace demo at XSEDE)
+- **DNS:**
+  - None
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
+
 ## osuosl
 
 ### tiko.openmrs.org
