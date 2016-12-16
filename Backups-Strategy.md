@@ -21,7 +21,7 @@ Exception is talk/discourse. Discourse is configured to upload its backups strai
 
 For all manually uploaded backups, use S3 bucket _openmrs-manual-backup_.
 
-  - On [AWS console](Provider-AWS), create a new key pair for your user. Go to [IAM Users](https://console.aws.amazon.com/iam/home#/users) -> <Your User> -> Security Credentials -> Create access key. Download the csv file, and keep it safe!
+  - On [AWS console](Provider-AWS), create a new key pair for your user. Go to [IAM Users](https://console.aws.amazon.com/iam/home#/users) -> {Your User} -> Security Credentials -> Create access key. Download the csv file, and keep it safe!
   - On AWS console, go to S3 -> 'openmrs-manual-backup'. Verify there's a folder for the product you are uploading the backups. Otherwise, create a folder now. 
   - Install aws cli on a machine with the backups
   `pip install awscli` 
