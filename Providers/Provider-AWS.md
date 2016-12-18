@@ -11,7 +11,15 @@ Several different users have full admin access:
   - Pascal
   - Paul (also has access to the root account)
 
-Every admin should have MFA enabled on their account.
+### AWS users and security policies
+On [AWS IAM](https://openmrs.signin.aws.amazon.com/console), you can every AWS user. 
+
+There are two types of users:
+  - Humans: It can login to the AWS console, should have a strong key and MFA enabled. As these users are super powerful, make sure to _only_ generate disposable access key pairs (generate one key pair when needed, and deactivate it just after using it). Do not keep access keys for a long period, and do not leave it on servers. And, of course, never commit them to git.
+  - Bots: Every machine which will upload backups automatically to S3 should have a user here. They are pretty restricted keys (each key can only do a couple of operations to a very specific subfolder of a bucket), so their access keys can be long lived and deployed to the server via ansible or puppet. 
+
+
+Make sure to either rotate the keys frequently OR keep the user restricted at all types. There should be never a long-lived super powerful key pair around. 
 
 
 ## Creating resources
