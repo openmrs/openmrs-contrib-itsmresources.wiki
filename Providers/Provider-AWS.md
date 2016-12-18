@@ -11,6 +11,8 @@ Several different users have full admin access:
   - Pascal
   - Paul (also has access to the root account)
 
+Other users can be included to execute S3 operations (like Rafal's user). 
+
 ### AWS users and security policies
 On [AWS IAM](https://openmrs.signin.aws.amazon.com/console), you can every AWS user. 
 
