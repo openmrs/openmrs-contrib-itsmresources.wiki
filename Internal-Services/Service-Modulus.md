@@ -12,6 +12,11 @@ In-house made software to upload and download Openmrs modules. <https://github.c
 # How to restart it
 `sudo service tomcat restart`
 
+# How to upgrade it
+Via bamboo deployments:
+  - for Modulus Core: https://ci.openmrs.org/deploy/viewDeploymentProjectEnvironments.action?id=28344321
+  - for Modulus UI: https://ci.openmrs.org/deploy/viewDeploymentProjectEnvironments.action?id=29655041
+
 # How to setup
 <https://wiki.openmrs.org/display/projects/How+to+install+Modulus+and+Modulus+UI>
 
