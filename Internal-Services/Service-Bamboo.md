@@ -17,6 +17,8 @@ Continuous Integration tool.
  - <http://ci-stg.openmrs.org/>
  - <http://ci.openmrs.org/>
 
+(Agents are not accessible from any screen. The can be seen connected to Bamboo on <https://ci.openmrs.org/admin/agent/configureAgents!default.action>). 
+
 # How to restart it
 
 ## Server
@@ -41,6 +43,9 @@ $ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
 
 # Machine setup
+
+The server was setup manually. 
+The agents are a mix of ansible and puppet from <https://github.com/openmrs/openmrs-contrib-bambooagent>
 
 ## Server
 ```
