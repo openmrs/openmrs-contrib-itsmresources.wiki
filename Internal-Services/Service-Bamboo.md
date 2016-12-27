@@ -8,7 +8,7 @@
 
 _Note: This service might migrate in the future <https://talk.openmrs.org/t/replacing-bamboo-with-travis-ci/8461/>_
 
-_Note 2: Users are managed in Bamboo, with no integration whatoever with OpenMRS_
+_Note 2: Users are managed in [Bamboo](https://ci.openmrs.org/admin/user/viewUsers.action), with no integration whatoever with OpenMRS_
 
 # Description of the service
 Continuous Integration tool. 
