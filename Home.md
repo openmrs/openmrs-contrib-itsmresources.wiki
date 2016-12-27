@@ -16,6 +16,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
   - [Grant admin](Grant-Admin)
   - [Move IP](Move-IP)
+  - [/dev/x stages for developers](Dev-stages-for-developers)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
