@@ -5,7 +5,7 @@
   - Included in itsm group in github (access to ITSM and bamboo-agent repositories)
   - Deploy their SSH key to relevant servers
   - Add their user to AWS
-  - Add the following groups in formage (and LDAP by consequence)
+  - Add the following groups in formage (and LDAP by consequence) in [formage](https://id.openmrs.org/panel/model/user) -- **DO NOT DO IT IN CROWD!!!**
     - dashboard-administrators
     - crowd-administrators
     - jira-administrators
