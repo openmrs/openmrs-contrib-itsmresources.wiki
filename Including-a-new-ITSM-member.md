@@ -1,4 +1,6 @@
   - Ask them to join telegram chat <https://om.rs/infra>
+  - Include their email on relevant mailing lists
+    - infrastructure
   - Grant access to helpdesk
   - Grant access to Lastpass creds
   - Access to wordpress
