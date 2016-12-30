@@ -1,4 +1,12 @@
   - Ask them to join telegram chat <https://om.rs/infra>
+  - Grant access to helpdesk
   - Grant access to Lastpass creds
   - Access to wordpress
   - Included in itsm group in github (access to ITSM and bamboo-agent repositories)
+  - Deploy their SSH key to relevant servers
+  - Add their user to AWS
+  - Add the following groups in formage (and LDAP by consequence)
+    - dashboard-administrators
+    - crowd-administrators
+    - jira-administrators
+    - confluence-administrators
