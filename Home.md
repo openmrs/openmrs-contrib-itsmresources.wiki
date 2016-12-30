@@ -17,6 +17,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Grant admin](Grant-Admin)
   - [Move IP](Move-IP)
   - [/dev/x stages for developers](Dev-stages-for-developers)
+  - [New ITSM member](Including-a-new-ITSM-member)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
