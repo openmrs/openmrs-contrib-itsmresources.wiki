@@ -1,4 +1,6 @@
   - Ask them to join telegram chat <https://om.rs/infra>
+  - Ask them to register on XSEDE portal 
+    - Include in project?
   - Include their email on relevant mailing lists
     - infrastructure
   - Grant access to helpdesk
