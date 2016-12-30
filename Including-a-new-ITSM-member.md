@@ -1,0 +1,4 @@
+  - Ask them to join telegram chat <https://om.rs/infra>
+  - Grant access to Lastpass creds
+  - Access to wordpress
+  - Included in itsm group in github (access to ITSM and bamboo-agent repositories)
