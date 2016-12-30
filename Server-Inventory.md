@@ -225,7 +225,7 @@
 ## osuosl
 
 ### tiko.openmrs.org
-_Note: We don't have SSH access to that machine_
+_Note: We don't have SSH access to that machine <https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html>_
 - **Hostname:** openmrs.osuosl.org
 - **IPs:** 140.211.167.208 
 - **OS:** ?
@@ -236,7 +236,7 @@ _Note: We don't have SSH access to that machine_
   - svn.openmrs.org
 
 ### tubah.openmrs.org
-_Note: We don't have SSH access to that machine_
+_Note: We don't have SSH access to that machine <https://munin.osuosl.org/osuosl.org/openmrs-java.osuosl.org/index.html>_
 - **Hostname:** openmrs-java.osuosl.org
 - **IPs:** 140.211.167.209
 - **OS:** ?
