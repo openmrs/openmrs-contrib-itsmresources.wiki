@@ -51,6 +51,8 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
 - External/Cloud Services
   - [DNS](Cloud-Services-DNS)
+  - [Domain registrar](Cloud-Domains)
+  - [SSL certs](Cloud-SSL-Certs)
   - [SMTP/Email provider](Cloud-Services-Email)
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
