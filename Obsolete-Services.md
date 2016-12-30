@@ -8,6 +8,7 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 - Blog <http://blog.openmrs.org/>
 - Community app <https://wiki.openmrs.org/x/EBEz>
 - bitly.com (Link shortener) and google shortener
+- Floss (replaced by gitbuooks)
 
 
 # Internal
