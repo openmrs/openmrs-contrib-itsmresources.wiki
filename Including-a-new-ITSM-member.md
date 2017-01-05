@@ -14,3 +14,4 @@
     - crowd-administrators
     - jira-administrators
     - confluence-administrators
+    - modulus-administrators
