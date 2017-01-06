@@ -5,3 +5,8 @@ When someone is assigned to a dev stage in Talk, badges are automatically update
 <https://wiki.openmrs.org/x/uYS-B>
 
 <https://wiki.openmrs.org/x/goMgBQ>
+
+# dev/null -> /dev/1
+Once I discovered the surveys were being graded manually, I created a Zapier zap to transfer entries into a Google sheet and then created a quiz grader to grade entries, notify respondents, and grant the Smart Developer badge. I took some time to test it this week and will work to get it in production this weekend. At last, we can reach the dream of a fully automated path from /dev/null → /dev/1
+
+<https://talk.openmrs.org/t/tired-of-feeling-so-null-become-a-dev-1/3369/18>
