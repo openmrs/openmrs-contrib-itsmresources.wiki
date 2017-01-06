@@ -1,6 +1,9 @@
 ## Usage
 Used for backups storage (S3/Glacier only).
 
+## Costs
+We pay full price for the services used. 
+
 ## Access
 Go to <https://openmrs.signin.aws.amazon.com/console> to access AWS Console. 
 
