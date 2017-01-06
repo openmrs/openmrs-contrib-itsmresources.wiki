@@ -2,8 +2,11 @@
   - Staging: NONE
   - Production: bafoussam/XSEDE
 
+# License
+No license.
+
 # Description of the service
-Offers http level redirections and static resources. 
+Offers http level redirections and static resources.
 SCRAP tool for automatic errors is available there too, from <https://github.com/openmrs/openmrs-contrib-scrap>
 
 # How to access it

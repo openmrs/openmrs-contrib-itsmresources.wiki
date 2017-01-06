@@ -4,6 +4,9 @@ JetBrains (jetbrains.com), creator of the popular Java development environment [
 
 The number of licenses available is limited.
 
+## Costs
+No costs. 
+
 ## JetBrains Account Administrators
 - Pascal Brandt
 - Burke Mamlin

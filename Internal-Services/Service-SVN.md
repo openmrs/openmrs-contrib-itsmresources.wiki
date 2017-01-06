@@ -2,6 +2,9 @@
   - Staging:
   - Production:
 
+# License
+No license.
+
 # Description of the service
 
 # How to access it

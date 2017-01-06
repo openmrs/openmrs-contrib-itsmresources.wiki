@@ -10,14 +10,17 @@ _Note: This service might migrate in the future <https://talk.openmrs.org/t/repl
 
 _Note 2: Users are managed in [Bamboo](https://ci.openmrs.org/admin/user/viewUsers.action), with no integration whatoever with OpenMRS_
 
+# License
+Free license renewed every year.
+
 # Description of the service
-Continuous Integration tool. 
+Continuous Integration tool.
 
 # How to access it
  - <http://ci-stg.openmrs.org/>
  - <http://ci.openmrs.org/>
 
-(Agents are not accessible from any screen. The can be seen connected to Bamboo on <https://ci.openmrs.org/admin/agent/configureAgents!default.action>). 
+(Agents are not accessible from any screen. The can be seen connected to Bamboo on <https://ci.openmrs.org/admin/agent/configureAgents!default.action>).
 
 # How to restart it
 
@@ -44,7 +47,7 @@ $ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 
 # Machine setup
 
-The server was setup manually. 
+The server was setup manually.
 The agents are a mix of ansible and puppet from <https://github.com/openmrs/openmrs-contrib-bambooagent>
 
 ## Server
@@ -95,5 +98,3 @@ _/opt/atlassian-bamboo-5.7.2/logs_
 ## Agents
 _/home/bamboo-agent-1/bamboo-agent/logs_
 _/home/bamboo-agent-2/bamboo-agent/logs_
-
-

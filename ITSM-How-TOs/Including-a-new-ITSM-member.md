@@ -1,8 +1,10 @@
   - Ask them to join telegram chat <https://om.rs/infra>
-  - Ask them to register on XSEDE portal 
+  - Ask them to register on XSEDE portal
     - Include in project?
+    - Include in Jetstream
   - Include their email on relevant mailing lists
     - infrastructure
+  - Make their GApps (as super admin)
   - Grant access to helpdesk
   - Grant access to Lastpass creds
   - Access to wordpress
@@ -16,3 +18,4 @@
     - jira-administrators
     - confluence-administrators
     - modulus-administrators
+  - Add them to Jetbrains

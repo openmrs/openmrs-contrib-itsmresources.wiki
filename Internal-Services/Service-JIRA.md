@@ -2,6 +2,9 @@
   - Staging: djoum/XSEDE
   - Production: batouri/XSEDE
 
+# License
+Free license renewed every year.
+
 # Description of the service
 Issue tracker. <https://wiki.openmrs.org/x/5wARAQ>
 
@@ -27,7 +30,7 @@ tail -f /opt/jira/logs/catalina.out
 tail -f /opt/jira-data/logs/atlassian*.log
 ```
 
-# Setup 
+# Setup
 
 * OS
   * adduser jira
@@ -40,7 +43,7 @@ tail -f /opt/jira-data/logs/atlassian*.log
   * Copy over SSL certs from old box to /etc/apache2/ssl.
   * set up site config in sites-available
     * sudo mkdir -p /opt/www/issues.openmrs.org
-    * sudo  a2enmod proxy_ajp ssl headers rewrite proxy_http 
+    * sudo  a2enmod proxy_ajp ssl headers rewrite proxy_http
 * Mysql
   * sudo apt-get install mysql-server
   * run mysql_secure_installation
@@ -69,7 +72,7 @@ tail -f /opt/jira-data/logs/atlassian*.log
     * dump database
     * copy jirahome directory
     * run installer
-      * wait for upgrade to complete 
+      * wait for upgrade to complete
     * make note of changed files
     * modify user.sh
       * add jira user

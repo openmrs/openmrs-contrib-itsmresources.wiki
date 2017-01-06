@@ -2,6 +2,9 @@
 
 [Jetstream](http://jetstream-cloud.org) is an [NSF-funded grant](https://itnews.iu.edu/articles/2014/nsf-awards-iu-6.6-million-to-build-jetstream,-a-cloud-for-science-and-engineering-research-.php) providing cloud-based computing using [OpenStack](https://www.openstack.org) that is led by [Indiana University’s Pervasive Technology Institute](https://pti.iu.edu). Cloud services are hosted at IU (Indiana University in Indianapolis, Indiana USA) and TACC (Texas Advanced Computing Center in Austin, Texas USA).
 
+## Costs
+No costs.
+
 ## Usage
 
 OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the Jetstream team. We are in the process of migrating OpenMRS services from IU XSEDE and other sites into Jetstream.
@@ -15,7 +18,7 @@ OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the
 Access requires that you have an IU XSEDE account, have been added to the OpenMRS Jetstream project through that portal (by Burke), and you have established working credentials at the TACC Portal. See below for details on these steps.
 
 * Burke (Principal Investigator for Jetstream account)
-* Pascal 
+* Pascal
 * Cintia
 * Mayank
 * Cha'gara
@@ -62,7 +65,7 @@ The following assume you have the CLI client properly configured and you have in
 ### Delete a server
 
 > Use this delete command with extreme caution. There is no
-> confirmation and it is not reversible! Once you hit the 
+> confirmation and it is not reversible! Once you hit the
 > enter key, the server will be gone for good.
 
 ```bash
@@ -76,7 +79,7 @@ The Jetstream team provides 24/7 support of cloud services. E-mail help@xsede.or
 ## Enrolling in Jetstream
 
 If you have spoken with the infra team and we have agreed that you need Jetstream access, begin by signing up for an XSEDE User Portal account. In order to be granted Jetstream access (the ability to spin up VMs), you need to have one of these accounts. Browse to the [XSEDE User Portal account creation page](https://www.xsede.org/web/xup/my-xsede?p_p_id=58&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_58_struts_action=%2Flogin%2Fcreate_account), enter your information (tips for specific fields below), and submit.
- 
+
 * Organization: **OpenMRS**
 * Department: **<ignore>**
 * Degree field of study: **<ignore>**
@@ -112,7 +115,7 @@ $ ./cli.sh
 ```
 
 Before you can successfully use the API, you will need to configure
-the settings in a `jetstream.env` file. The parts you will need to 
+the settings in a `jetstream.env` file. The parts you will need to
 provide are:
 
 * project-name = **TG-ASC160035**
@@ -122,11 +125,11 @@ provide are:
 * auth-url for TACC = you'll need to get this from someone on the infra team who already has access
 * default-auth-url = set this to the auth-url for IU
 
-> The Jetstream team has asked that the Auth URLs for the Jetstream 
-> APIs not be shared publicly, so they should not be posted in public 
-> chats (IRC or Telegram) or put into any website contact out of 
-> respect for their request. Sharing amongst our team is no problem. 
-> You can get these API urls from anyone on the infra team who has 
+> The Jetstream team has asked that the Auth URLs for the Jetstream
+> APIs not be shared publicly, so they should not be posted in public
+> chats (IRC or Telegram) or put into any website contact out of
+> respect for their request. Sharing amongst our team is no problem.
+> You can get these API urls from anyone on the infra team who has
 > them.
 
 If you have the APIs properly configured, you can confirm it by listing the servers at each site:
@@ -157,7 +160,7 @@ Most of this comes from the Jetstream Wiki's [OpenStack command line](https://iu
 * Within Jetstream, **all server names should be in the form `${OS_PROJECT_NAME}-servername`** by Jetstream convention. For OpenMRS, we have used city names from Cameroon and Kenya for most of our server names.
 * All OpenStack **commands work against _either_ IU or TACC, depending on which API is selected**. Burke's CLI tool provides convenient aliases, so you can switch between APIs by simply typing `iu` or `tacc` at the command line. When you issue API commands, you will only see and affect resources within that site.
 
-> Burke has already created security groups, networks, subnets, 
+> Burke has already created security groups, networks, subnets,
 > and routers at both IU and TACC for OpenMRS.
 
 #### Adding your Public Key

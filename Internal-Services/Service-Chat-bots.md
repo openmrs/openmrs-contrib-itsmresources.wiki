@@ -1,6 +1,9 @@
+# License
+No license.
+
 # Telegram Bot
 
-The Telegram bot runs on Digital Ocean. The steps taken to create and configure this bot are in /root/README. From these instructions:
+The Telegram bot runs on Digital Ocean (ndu). The steps taken to create and configure this bot are in /root/README. From these instructions:
 
 ```
 # cd /opt

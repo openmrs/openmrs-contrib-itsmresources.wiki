@@ -2,6 +2,9 @@
   - Staging: ?
   - Production: ?/OSUOSL
 
+# License
+No license.
+
 # Description of the service
 Meeting notes.
 
@@ -9,7 +12,7 @@ Meeting notes.
   - <https://notes.openmrs.org>
 
 # How to restart it
-Email support@osuosl.org to get it restarted. It's a shared machine. 
+Email support@osuosl.org to get it restarted. It's a shared machine.
 
 # How to upgrade it
 ?

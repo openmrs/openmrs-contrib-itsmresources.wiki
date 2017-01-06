@@ -69,8 +69,10 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Binary Storage/Sourceforge](Cloud-Services-Binary-Storage)
   - [Translations/Transifex](Cloud-Services-Translations)
   - [Guides/Floss](Cloud-Services-Guides)
-- Software Licenses
+  - [Password Manager/LastPass](Cloud-Services-Password-manager)
+- Software Licenses for developers
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Backups strategy](Backups-Strategy)
 - [Guidelines for new servers](Guidelines-for-new-servers)
+- [Licensed/paid software](Licensed-software)
 - [Obsolete and unused services](Obsolete-Services)

@@ -2,9 +2,12 @@
   - Staging: djoum/XSEDE
   - Production: batouri/XSEDE
 
+# License
+No license.
+
 # Description of the service
-ID Dashboard is the glue that holds the community together. 
-Currently we have to straddle two systems if users have issues registering, Atlassian Crowd (OpenLDAP) and Formage (MongoDB). We aim with this project to eliminate both and combine the solutions so we can see at a glance when users are in MongoDB, OpenLDAP or in both. 
+ID Dashboard is the glue that holds the community together.
+Currently we have to straddle two systems if users have issues registering, Atlassian Crowd (OpenLDAP) and Formage (MongoDB). We aim with this project to eliminate both and combine the solutions so we can see at a glance when users are in MongoDB, OpenLDAP or in both.
 
 <https://wiki.openmrs.org/x/6YCtBQ>
 

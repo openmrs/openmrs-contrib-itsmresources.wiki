@@ -2,6 +2,9 @@
   - Staging:
   - Production: batouri/XSEDE
 
+# License
+Free license renewed every year.
+
 # Description of the service
 Interface between OpenLDAP and Atlassian products.
 

@@ -2,6 +2,9 @@
   - Staging: dschang/XSEDE
   - Production: bafoussam/XSEDE
 
+# License
+No license (in-house).
+
 # Description of the service
 Displays locations of Openmrs-related servers.
 In-house made product, check <https://github.com/openmrs/?utf8=%E2%9C%93&query=atlas>

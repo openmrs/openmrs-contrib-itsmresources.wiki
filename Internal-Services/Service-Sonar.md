@@ -2,12 +2,15 @@
   - Staging: None
   - Production: banyo
 
+# License
+No license.
+
 # Description of the service
-Code quality reports. The data comes from Bamboo builds. 
+Code quality reports. The data comes from Bamboo builds.
 
 # How to access it
 <https://ci.openmrs.org/sonar/>
-There's an admin user in our shared credentials, and Rafal has an admin user too. 
+There's an admin user in our shared credentials, and Rafal has an admin user too.
 
 # How to restart it
 `sudo service sonar restart`
@@ -15,7 +18,7 @@ There's an admin user in our shared credentials, and Rafal has an admin user too
 # Logs location
 ?
 
-# Setup 
+# Setup
 ```
 Install 3.x puppet from apt.puppetlabs.com if on 12.04
 # dpkg-i puppet*.deb
@@ -36,7 +39,7 @@ Set up SSL support for proxy
 vim /etc/apache2/sites-available/ci.openmrs.org
 RequestHeader set X_FORWARDED_PROTO 'https'
 Modify maven settings.xml for agents (This was changed in the puppet module)
-Set up mysql to bind to 0.0.0.0 
+Set up mysql to bind to 0.0.0.0
 also grant sonar @ % access to sonar db
 ```
 

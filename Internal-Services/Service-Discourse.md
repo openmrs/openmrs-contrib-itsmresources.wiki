@@ -1,6 +1,9 @@
 # Location
   - Staging:
-  - Production: ?/DO
+  - Production: talk/DO
+
+# License
+No license.
 
 # Description of the service
 Forum/mailing list service.

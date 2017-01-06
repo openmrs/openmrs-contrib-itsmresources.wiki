@@ -4,6 +4,9 @@
 
 _Note: There are plans of moving it to Jetstream_
 
+# License
+Free license renewed every year.
+
 # Description of the service
 Wiki pages.
 
@@ -28,7 +31,7 @@ tail -f /opt/confluence/logs/catalina.out
 tail -f /opt/confluence-data/logs/atlassian*.log
 ```
 
-# Setup 
+# Setup
 
 * OS
   * adduser confluence
@@ -61,7 +64,7 @@ tail -f /opt/confluence-data/logs/atlassian*.log
     * (-) JAVA_OPTS="-Xms256m -Xmx512m -XX:MaxPermSize=256m $JAVA_OPTS -Djava.awt.headless=true "
     * (+) JAVA_OPTS="-XX:+UseParallelOldGC -Xms1024m -Xmx1024m -XX:MaxPermSize=256m $JAVA_OPTS -Djava.awt.headless=true "
   * vi /opt/confluence/conf/server.xml
-    * (~) Server port="8052" 
+    * (~) Server port="8052"
     * (~) Connector … port="8050"
     * (+) <Connector port="8051" minSpareThreads="5" maxThreads="256" protocol="AJP/1.3" URIEncoding="UTF-8" />
   * vi /opt/confluence/confluence/WEB-INF/classes/confluence-init.properties
@@ -69,7 +72,7 @@ tail -f /opt/confluence-data/logs/atlassian*.log
 * On old system:
   * rsync -r /opt/confluence-data douala.openmrs.org:/tmp/
 * On new system:
-  * mv /tmp/confluence-data /opt 
+  * mv /tmp/confluence-data /opt
   * chown -R confluence.confluence /opt/confluence-data/
   * vi /opt/confluence-data/confluence.cfg.xml
     * (+)     <property name="hibernate.connection.isolation">2</property>

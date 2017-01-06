@@ -2,6 +2,9 @@
   - Staging: dschang/XSEDE
   - Production: bafoussam/XSEDE
 
+# License
+No license (in-house).
+
 # Description of the service
 In-house made software to upload and download Openmrs modules. <https://github.com/openmrs/openmrs-contrib-modulus>
 
