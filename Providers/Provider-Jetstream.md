@@ -54,6 +54,14 @@ $ nova floating-ip-create public
 $ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
 ```
 
+### Opening HTTP access
+
+All ports are blocked by default in Jetstream. The `global-ssh` secgroup opens port 22 and is included in the server creation command above. In order for the server to be accessible on the web (ports 80 and 443), you must add secgroup `global-web` to the new server.
+
+```bash
+$ nova add-secgroup ${OS_PROJECT_NAME}-severname global-web
+```
+
 ### Server management
 
 ```bash
