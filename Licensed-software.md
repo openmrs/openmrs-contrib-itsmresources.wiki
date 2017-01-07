@@ -3,19 +3,16 @@
   - [Issues/JIRA](Service-JIRA): renewed yearly with Atlassian
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
   - [Crowd](Service-ID-Crowd): renewed yearly with Atlassian
-
+  - [Podcasts Storage/spreaker](Cloud-Services-Podcasts)
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 
 # Paid
-  - [Helpdesk](Cloud-Services-Helpdesk)
-  - [Password Manager/LastPass](Cloud-Services-Password-manager)
-
-# Not sure
-  - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
-  - [SSL certs](Cloud-SSL-Certs)
-  - [SMTP/Email provider](Cloud-Services-Email)
-  - [Status page](Cloud-Services-Status)
+  - [DNS](Cloud-Services-DNS)
+  - [Helpdesk](Cloud-Services-Helpdesk)
   - [Monitoring/Pingdom](Cloud-Services-Alerting)
+  - [Password Manager/LastPass](Cloud-Services-Password-manager)
+  - [SMTP/Email provider](Cloud-Services-Email)
+  - [SSL certs](Cloud-SSL-Certs) (we should be migrating to LetsEncrypt with everything we touch)
+  - [Status page](Cloud-Services-Status)
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
-  - [Podcasts Storage/spreaker](Cloud-Services-Podcasts)
