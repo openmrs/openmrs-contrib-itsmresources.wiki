@@ -182,13 +182,11 @@
 ## Jetstream
 
 ### bungoma.openmrs.org
-- **Hostname:** ?
+- **Hostname:** TG-ASC160035-bungoma
 - **IPs:** 149.165.168.39 
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Confluence (Soon)
-- **DNS:**
-  - None
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -196,13 +194,11 @@
   - **Cost 1y DO**: 1920
 
 ### garissa.openmrs.org
-- **Hostname:** ?
+- **Hostname:** TG-ASC160035-garissa
 - **IPs:** 149.165.172.11 
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - JIRA (Soon)
-- **DNS:**
-  - None
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -210,13 +206,22 @@
   - **Cost 1y DO**: 1920
 
 ### lamu.openmrs.org
-- **Hostname:** ?
+- **Hostname:** TG-ASC160035-lamu
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Demo (Soon to replace demo at XSEDE)
-- **DNS:**
-  - None
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
+
+### thika.openmrs.org
+- **Hostname:** TG-ASC160035-thika
+- **IPS:** 129.114.17.59
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - Quiz Grader
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 4GB
