@@ -31,15 +31,15 @@ The following assume you have the CLI client properly configured and you have in
 ### Listing Servers
 
 ```bash
-# iu ;# type "iu" or "tacc" first to specify the site to use
-# nova list
+$ iu ;# type "iu" or "tacc" first to specify the site to use
+$ nova list
 ```
 
 ### Creating a New Server
 
 ```bash
-# iu ;# type "iu" or "tacc" first to specify which site to use
-# nova boot ${OS_PROJECT_NAME}-servername \
+$ iu ;# type "iu" or "tacc" first to specify which site to use
+$ nova boot ${OS_PROJECT_NAME}-servername \
     --flavor m1.small \
     --image 87e08a17-eae2-4ce4-9051-c561d9a54bde \
     --key-name your-username \
@@ -50,16 +50,16 @@ The following assume you have the CLI client properly configured and you have in
 ### Assigning an IP address
 
 ```bash
-# nova floating-ip-create public
-# nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
+nova floating-ip-create public
+nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
 ```
 
 ### Server management
 
 ```bash
-# nova reboot ${OS_PROJECT_NAME}-servername
-# nova suspend ${OS_PROJECT_NAME}-servername
-# nova stop ${OS_PROJECT_NAME}-servername
+$ nova reboot ${OS_PROJECT_NAME}-servername
+$ nova suspend ${OS_PROJECT_NAME}-servername
+$ nova stop ${OS_PROJECT_NAME}-servername
 ```
 
 ### Delete a server
@@ -69,7 +69,7 @@ The following assume you have the CLI client properly configured and you have in
 > enter key, the server will be gone for good.
 
 ```bash
-# nova delete ${OS_PROJECT_NAME}-servername
+$ nova delete ${OS_PROJECT_NAME}-servername
 ```
 
 ## Support
@@ -99,7 +99,7 @@ Once you have TACC credentials, you can use Jetstream's OpenStack API. Refer to 
 While you're free to set up an OpenStack client natively, Burke has created a Docker-based tool that allows you to skip that step. Start by confirming that recent versions of git, docker, and docker-compose are installed on your machine:
 
 ```bash
-git --version && docker --version && docker-compose --version
+$ git --version && docker --version && docker-compose --version
 git version 2.9.3 (Apple Git-75)
 Docker version 1.12.3, build 6b644ec
 docker-compose version 1.8.1, build 878cff1
@@ -135,16 +135,16 @@ provide are:
 If you have the APIs properly configured, you can confirm it by listing the servers at each site:
 
 ```bash
-# iu
+$ iu
 OpenStack pointing to IU
-# nova list
+$ nova list
 +-----------------------...
 | List of servers at IU ...
 +-----------------------...
 
-# tacc
+$ tacc
 OpenStack pointing to TACC
-# nova list
+$ nova list
 +-------------------------...
 | List of servers at TACC ...
 +-------------------------...
@@ -169,7 +169,7 @@ The easiest way to add your public key is to start up the CLI manually (instead 
 
 ```bash
 $ docker run --rm -it -v ~/.ssh:/root/.ssh:ro jetstreamapicli_cli bash
-# nova keypair-add --pub-key /root/.ssh/id_rsa.pub your-username
+$ nova keypair-add --pub-key /root/.ssh/id_rsa.pub your-username
 ```
 
 ## VM Sizes
