@@ -2,7 +2,7 @@
   - Staging: douala/XSEDE
   - Production: bamenda/XSEDE
 
-_Note: this service might migrate in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/>_
+_Note: this service might migrate in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/> and <https://issues.openmrs.org/browse/ITSM-3974>_
 
 # License
 No license.
