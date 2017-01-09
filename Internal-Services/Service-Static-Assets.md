@@ -20,4 +20,7 @@ SCRAP tool for automatic errors is available there too, from <https://github.com
 _Note: Apache is shared with other applications on the same box. Check the [Server Inventory](Server Inventory)_
 
 # Logs location
-? _/var/log/apache2_
+_/var/log/apache2_
+
+# Configuration files
+_/etc/apache2/sites-available_
