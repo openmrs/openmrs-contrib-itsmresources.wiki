@@ -20,6 +20,8 @@ Demo data appears to be <https://wiki.openmrs.org/display/RES/Demo+Data>
 
 Logs in `/var/log/tomcat7/catalina.out`
 
+DB reset is called from `/opt/scripts/dbreset/demo_db_reload.sh`. Use `/opt/scripts/dbreset/backup-openmrs.sh` to dump the database to `openmrs.sql` file. 
+
 _Note: tomcat is shared with other services_
 
 # Setup 
