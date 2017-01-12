@@ -16,6 +16,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
   - [Grant admin](Grant-Admin)
   - [Move IP](Move-IP)
+  - [Reset password of a user](Reset-User's-password)
   - [/dev/x stages for developers](Dev-stages-for-developers)
   - [New ITSM member](Including-a-new-ITSM-member)
 - Infrastructure Providers
