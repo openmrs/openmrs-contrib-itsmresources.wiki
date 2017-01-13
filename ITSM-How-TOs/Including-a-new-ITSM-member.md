@@ -2,6 +2,7 @@
   - Ask them to register on XSEDE portal
     - Include in project?
     - Include in Jetstream
+  - Invite them to mediatemple
   - Include their email on relevant mailing lists
     - infrastructure
   - Make their GApps (as super admin)
