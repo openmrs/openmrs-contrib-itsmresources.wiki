@@ -1,5 +1,6 @@
 # Hosted by
 Wordpress, on [Media Temple](Provider-MediaTemple). Not maintained by ansible. 
+More info can be found in <https://ac.mediatemple.net/services/guide/gs/index.mt?id=611108>
 
 # Description of the service
 It's the public website. 
