@@ -2,7 +2,7 @@
 Website (<http://openmrs.org>)
 
 ## Costs
-Free??
+Paid. Check <https://ac.mediatemple.net/services/guide/gs/billing.mt?id=611108>
 
 ## Access
 <https://www.mediatemple.net/>
