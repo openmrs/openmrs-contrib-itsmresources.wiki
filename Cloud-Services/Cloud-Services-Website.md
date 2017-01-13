@@ -1,5 +1,5 @@
 # Hosted by
-Wordpress, on Media Temple
+Wordpress, on [Media Temple](Provider-MediaTemple). Not maintained by ansible. 
 
 # Description of the service
 It's the public website. 
