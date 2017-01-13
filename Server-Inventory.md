@@ -260,6 +260,32 @@ _Note: We don't have SSH access to that machine, and it's shared_
 - **DNS:**
   - None
 
+## Media Temple
+
+### openmrs.org
+- **Hostname:** n15.c09.mtsvc.net
+- **IPS:** 
+- **OS:** 
+- **Applications:**
+  - Wordpress (website)
+- **Specifications**:
+  - **CPU**: 
+  - **Memory**: 
+  - **Storage**: 
+
+
+### blogs.openmrs.org
+- **Hostname:** 
+- **IPS:** 
+- **OS:** 
+- **Applications:**
+  - 
+- **Specifications**:
+  - **CPU**: 
+  - **Memory**: 
+  - **Storage**: 
+
+
 # Staging
 ## XSEDE
 
