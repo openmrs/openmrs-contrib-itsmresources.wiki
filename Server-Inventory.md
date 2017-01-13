@@ -261,6 +261,7 @@ _Note: We don't have SSH access to that machine, and it's shared_
   - None
 
 ## Media Temple
+_Note: Not controlled by ansible. SSH users defined in [media temple console](Provider-MediaTemple)_
 
 ### openmrs.org
 - **Hostname:** n15.c09.mtsvc.net
