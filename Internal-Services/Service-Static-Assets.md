@@ -1,5 +1,5 @@
 # Hosts
-  - Staging: NONE
+  - Staging: dschang/XSEDE
   - Production: bafoussam/XSEDE
 
 # License
