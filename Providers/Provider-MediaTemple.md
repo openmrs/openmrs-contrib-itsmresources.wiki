@@ -18,4 +18,4 @@ There's FTP available, but no user can sudo into root. Patches and backups are a
 Control panel inside mediatemple website (apparently). 
 
 ## Support
-On mediatemple website, apparently. 
+On mediatemple website. 
