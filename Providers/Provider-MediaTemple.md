@@ -12,6 +12,8 @@ From the control panel, you can create SSH username and password.
 
 To SSH a machine, use the full username. For example, if you created a SSH user in media temple 'user@openmrs.org', you can SSH the machine using ```ssh -l user@openmrs.org openmrs.org```
 
+There's FTP available, but no user can sudo into root. Patches and backups are automatically taken by mediatemple. 
+
 ## Creating resources
 Control panel inside mediatemple website (apparently). 
 
