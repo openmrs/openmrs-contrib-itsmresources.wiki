@@ -9,6 +9,9 @@ dev03||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/depl
 dev04||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=56721409)|Rafal
 
 Related to <https://talk.openmrs.org/t/why-uat-platform-is-being-deployed-from-refappdistro-in-bamboo/8708/3>
+int-refapp.openmrs.org not used anymore? <https://talk.openmrs.org/t/we-have-a-qa-refapp-server-lets-use-it-for-manual-testing/9652/4>
+
+
 ## Requested new machines
 Name|Alias|Purpose|Owner
 -----------|-------------|------|------
