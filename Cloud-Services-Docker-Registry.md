@@ -1,0 +1,1 @@
+This is an organisation, and it doesn't have shared credentials. 
