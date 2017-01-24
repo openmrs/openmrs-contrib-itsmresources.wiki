@@ -1,10 +1,10 @@
 Name|Alias|Purpose|Owner
 -----------|-------------|------|------
 int01|int-platform.openmrs.org|OpenMRS Platform Automated Integration Tests - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=26083332)|
-int02|int-refapp.openmrs.org|OpenMRS RefApp Automated Integration Tests - [Deploy to Automated Functional Test Server ](https://ci.openmrs.org/browse/REFAPP-OMODDISTRO)
 qa01|qa-refapp.openmrs.org |OpenMRS RefApp Manual QA Testing - [Deploy to Manual Test Server](https://ci.openmrs.org/browse/REFAPP-OMODDISTRO)|
 uat01|uat-platform.openmrs.org| OpenMRS Platform Release Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=64126977)|
 uat02|uat-refapp.openmrs.org| OpenMRS RefApp Release Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=82313217)|
+dev02||Old qa-refapp
 dev03||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=46235651)|Darius
 dev04||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=56721409)|Rafal
 
