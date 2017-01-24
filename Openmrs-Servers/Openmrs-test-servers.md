@@ -10,7 +10,7 @@ dev04||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/depl
 
 Related to <https://talk.openmrs.org/t/why-uat-platform-is-being-deployed-from-refappdistro-in-bamboo/8708/3>
 int-refapp.openmrs.org not used anymore? <https://talk.openmrs.org/t/we-have-a-qa-refapp-server-lets-use-it-for-manual-testing/9652/4>
-
+<https://issues.openmrs.org/browse/ITSM-3976> 
 
 ## Requested new machines
 Name|Alias|Purpose|Owner
