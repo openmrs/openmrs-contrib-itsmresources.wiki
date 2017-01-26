@@ -7,4 +7,5 @@
     - Add the docker compose 
     - Add nginx frontend
     - Make sure the firewall (internal and external) of the machine is allowing connections to the right port. 
+  - Get DNS set up
   - Run ansible and profit!
