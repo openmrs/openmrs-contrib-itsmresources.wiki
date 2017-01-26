@@ -1,1 +1,9 @@
-Something
+  - Create a CI build deploying the docker image to <https://hub.docker.com/u/openmrs/>. You should make sure to have a tag which will be updated. 
+  - Create a pull request to add the docker compose file to <https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files>. Make sure that you have a README file and healthchecks. The docker-compose file should work as is. 
+  - Create a CI build to execute the `docker-compose pull` and restart docker compose, like <https://ci.openmrs.org/browse/DEMO-RD> 
+  - {{magic happens here with credentials}}
+  - Edit the host file where it's going to be deployed: <https://github.com/openmrs/openmrs-contrib-itsmresources/blob/master/ansible/host_vars/lamu.openmrs.org>
+    - Add the bamboo user
+    - Add the docker compose 
+    - Add nginx frontend
+    - Make sure the firewall (internal and external) of the machine is allowing connections to the right port. 
