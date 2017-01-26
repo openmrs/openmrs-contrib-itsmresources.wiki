@@ -8,7 +8,7 @@
   - Choose a machine with docker and web groups. 
   - Get DNS name configured for it
   - {{magic happens here with credentials}}
-  - Edit the host file where it's going to be deployed: <https://github.com/openmrs/openmrs-contrib-itsmresources/blob/master/ansible/host_vars/lamu.openmrs.org>
+  - Edit the host file where it's going to be deployed: <https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org>
     - Add the bamboo user
     - Add the docker compose folder
     - Add nginx frontend
