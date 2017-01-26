@@ -2,7 +2,7 @@
 
   - Create a CI build deploying the docker image to <https://hub.docker.com/u/openmrs/>. You should make sure to have a tag which will be updated. 
   - Create a pull request to add the docker compose file to <https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files>. Make sure that you have a README file and healthchecks. The docker-compose file should work, should be able to override credentials. 
-  - Create a CI build to execute the `sudo deploy-compose <your-compose>` (pull new images and restart compose), like <https://ci.openmrs.org/browse/DEMO-RD> 
+  - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>` (pull new images and restart compose), like <https://ci.openmrs.org/browse/DEMO-RD> 
 
 ## Infra team
   - {{magic happens here with credentials}}
