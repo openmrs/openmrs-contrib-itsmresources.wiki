@@ -1,6 +1,6 @@
 ## Developers
 
-  - Create a CI build deploying the docker image to <https://hub.docker.com/u/openmrs/>. You should make sure to have a tag which will be updated. 
+  - Create a CI build or dockerhub hooks deploying the docker image to <https://hub.docker.com/u/openmrs/>. You should make sure to have a tag which will be updated on every commit or as a deployment is required. 
   - Create a pull request to add the docker compose file and dependencies as a subfolder in <https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files>. Make sure that you have a README file and healthchecks. The docker-compose file should work, and it should allow all credentials to be overridden by environment variables. Make sure to expose a port. 
   - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>` (pull new images and restart compose), like <https://ci.openmrs.org/browse/DEMO-RD> . Make sure to configure the job triggers as desired. 
 
