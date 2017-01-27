@@ -6,11 +6,11 @@
 ## Infra team
   - Approve and merge pull request
   - Choose a machine with docker and web groups. 
+    - Make sure the firewall (internal and external) of the machine is allowing connections to 80 and 443.
   - Get DNS name configured for it
   - {{magic happens here with credentials}}
   - Edit the host file where it's going to be deployed: <https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org>
     - Add the bamboo user
-    - Add the docker compose folder
-    - Add nginx frontend
-    - Make sure the firewall (internal and external) of the machine is allowing connections to the right port. 
+    - Add the docker compose folder name
+    - Add nginx proxy configuration
   - Run ansible and profit!
