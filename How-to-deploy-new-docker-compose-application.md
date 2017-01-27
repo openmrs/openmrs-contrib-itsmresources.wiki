@@ -9,7 +9,7 @@
     - Make sure the firewall (internal and external) of the machine is allowing connections to 80 and 443.
   - Get DNS name configured for it
   - {{magic happens here with credentials}}
-  - Edit the host file where it's going to be deployed: <https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org>
+  - Edit the [host file](https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org) where it's going to be deployed:
     - Add the bamboo user
     - Add the docker compose folder name
     - Add nginx proxy configuration
