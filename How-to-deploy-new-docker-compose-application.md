@@ -1,11 +1,17 @@
 ## Developers
-
   - Follow <https://github.com/openmrs/openmrs-contrib-ansible-docker-compose>
-  - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>` (pull new images and restart compose), like <https://ci.openmrs.org/browse/DEMO-RD> . Make sure to configure the job triggers as desired (can we make it a webhook from dockerhub???? <https://blog.docker.com/2014/08/automagical-deploys-from-docker-hub/>). 
 
 ## Infra team
+
   - Approve and merge pull request
   - Using ansible vault, create a `.env` file overriding every necessary credentials. Use randomly generated strings with at least 30 chars. 
+
+
+  - Deployment of new images can be done in two different ways:
+    - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>`, like <https://ci.openmrs.org/browse/DEMO-RD> . 
+    - Configure a webhook in Dockerhub. 
+
+
   - Choose a machine with docker and web groups. 
     - Make sure the firewall (internal and external) of the machine is allowing connections to 80 and 443.
   - Get DNS name configured for it
