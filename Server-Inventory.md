@@ -5,7 +5,7 @@
 ### bafia.openmrs.org
 - **Hostname:** gw107.iu.xsede.org
 - **IPs:** 149.165.228.105
-- **OS:** Ubuntu 14.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:** 
   - Bamboo Remote agent #1
 - **DNS:**
