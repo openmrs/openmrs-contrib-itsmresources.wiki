@@ -14,9 +14,6 @@
     - Verify there's no other service on the port exposed by the docker-compose app. If so, change it to something else. 
 
 
-Missing:
-  - Monitoring
-  - Volumes backups
   - Configure a CNAME DNS name in our DNS provider. 
 
   - On the [host_vars file](https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org):
@@ -29,3 +26,9 @@ Missing:
     - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>`, like <https://ci.openmrs.org/browse/DEMO-RD> . 
     - Configure autodeploy using a webhook in Dockerhub, like <https://hub.docker.com/r/openmrs/openmrs-reference-application-distro/~/settings/webhooks/>. The last part of the string will be the token, which can be retrieved in `/root/docker/dockerhub-webhook/.env` on the destination machine. 
    - To restart it (as a one-off) you can use `deploy-compose <your-compose>` whenever desired. 
+
+
+
+Missing:
+  - Monitoring
+  - Volumes backups
