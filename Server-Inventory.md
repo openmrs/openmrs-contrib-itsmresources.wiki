@@ -206,11 +206,13 @@
   - **Cost 1y DO**: 1920
 
 ### lamu.openmrs.org
-- **Hostname:** TG-ASC160035-lamu
+_Note: This is a docker host, and it's completely created by ansible_ 
+- **Hostname:** lamu
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Demo (Soon to replace demo at XSEDE)
+  - Addons-stg (soon to replace modulus)
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 4GB
