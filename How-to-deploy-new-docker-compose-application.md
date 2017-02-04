@@ -28,7 +28,7 @@
    - To restart it (as a one-off) you can use `deploy-compose <your-compose>` whenever desired. 
 
 
+  - Add the servers to pingdom
 
 Missing:
-  - Monitoring
   - Volumes backups
