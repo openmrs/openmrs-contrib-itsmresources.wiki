@@ -13,6 +13,10 @@
     - If deploying using docker autodeploy, make sure the machine have `docker-deployer` group. Autodeploy should be available in nginx.  
     - Verify there's no other service on the port exposed by the docker-compose app. If so, change it to something else. 
 
+
+Missing:
+  - Monitoring
+  - Volumes backups
   - Configure a CNAME DNS name in our DNS provider. 
 
   - On the [host_vars file](https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org):
