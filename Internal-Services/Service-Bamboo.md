@@ -39,11 +39,20 @@ $ ./bamboo-agent/bin/bamboo-agent.sh restart
 ```
 Always use 'su -' instead of 'su', otherwise npm based builds will start failing due to https://github.com/npm/npm/issues/7563
 
+To check which agents are running:
+```
+$ ps aux | fgrep bamboo.home
+```
+There should be two java processes, one using bamboo_agent_1 and another one using bamboo_agent_2. 
+
+
 To see the logs:
 ```
 $ tail -f ~/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
 $ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
+
+In certain circumstances, the agents will require re-authentication in Bamboo UI (they do show up as 127.0.0.1, nothing to worry). 
 
 # Machine setup
 
