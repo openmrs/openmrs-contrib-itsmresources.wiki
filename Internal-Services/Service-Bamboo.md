@@ -26,18 +26,12 @@ Continuous Integration tool.
 
 ## Server
 `$ sudo service bamboo start`
+
+Apache is in front of Bamboo Server, so it might take a while to see the change in your browser.
+
 If Bamboo Server is down for more than one hour, the agents need to be restarted as well.
-Apache is in front of Bamboo Server, so it might take a while to change state.
 
 ## Agents
-```
-$ sudo su - bamboo-agent-1
-$ ./bamboo-agent/bin/bamboo-agent.sh restart
-
-$ sudo su - bamboo-agent-2
-$ ./bamboo-agent/bin/bamboo-agent.sh restart
-```
-Always use 'su -' instead of 'su', otherwise npm based builds will start failing due to https://github.com/npm/npm/issues/7563
 
 To check which agents are running:
 ```
@@ -53,6 +47,16 @@ $ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
 
 In certain circumstances, the agents will require re-authentication in Bamboo UI (they do show up as 127.0.0.1, nothing to worry). 
+
+```
+$ sudo su - bamboo-agent-1
+$ ./bamboo-agent/bin/bamboo-agent.sh restart
+
+$ sudo su - bamboo-agent-2
+$ ./bamboo-agent/bin/bamboo-agent.sh restart
+```
+Always use 'su -' instead of 'su', otherwise npm based builds will start failing due to https://github.com/npm/npm/issues/7563
+
 
 # Machine setup
 
