@@ -20,6 +20,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
   - [New ITSM member](Including-a-new-ITSM-member)
+  - [Notify new OpenMRS release](New-OpenMRS-release)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
