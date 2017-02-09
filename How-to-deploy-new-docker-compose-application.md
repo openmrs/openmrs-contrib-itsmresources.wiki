@@ -18,9 +18,9 @@
 
   - On the [host_vars file](https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org):
     - Add the docker compose folder name
-    - Add nginx proxy configuration
-
-  - Run ansible and profit!
+    - Add nginx proxy configuration. 
+  - Run ansible (site.yml playbook) and profit!
+  - If you are adding a new DNS to an existing machine, make sure to run recreate-certs.yml playbook too. 
 
   - Automatic deployment of new images can be done in two different ways:
     - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>`, like <https://ci.openmrs.org/browse/DEMO-RD> . 
