@@ -19,7 +19,7 @@
   - On the [host_vars file](https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org):
     - Add the docker compose folder name
     - Add nginx proxy configuration. 
-  - If you are adding a new DNS to an existing machine, make sure to run delete-certs.yml playbook too, to delete old certificate. 
+  - If you are adding a new DNS to an existing machine, make sure to run delete-certs.yml playbook, to delete old certificate. 
   - Run ansible (site.yml playbook) and profit!
 
 
