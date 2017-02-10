@@ -22,3 +22,13 @@ lrwxrwxrwx 1 root root 42 Feb 10 03:39 issues.openmrs.org.conf -> ../sites-avail
 ```
 $ apachectl -M
 ```
+
+  - Change the path to rotatelogs in sites-available config:
+```
+CustomLog "|/usr/bin/rotatelogs /opt/www/logs/id.openmrs.org-access.log 86400" common
+```
+
+  - Check for updated files in apache config, and check for inconsistences:
+```
+$ find /etc/apache2/ -name "*.back"
+```
