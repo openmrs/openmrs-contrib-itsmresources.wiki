@@ -22,4 +22,3 @@ lrwxrwxrwx 1 root root 42 Feb 10 03:39 issues.openmrs.org.conf -> ../sites-avail
 ```
 $ apachectl -M
 ```
-
