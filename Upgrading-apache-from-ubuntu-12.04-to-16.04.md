@@ -23,6 +23,8 @@ lrwxrwxrwx 1 root root 42 Feb 10 03:39 issues.openmrs.org.conf -> ../sites-avail
 $ apachectl -M
 ```
 
+  - Confirm that all files in conf-enabled and mod-enabled are symlinks. 
+
   - Change the path to rotatelogs in sites-available config from `/usr/sbin/` to `/usr/bin`:
 ```
 CustomLog "|/usr/bin/rotatelogs /opt/www/logs/id.openmrs.org-access.log 86400" common
