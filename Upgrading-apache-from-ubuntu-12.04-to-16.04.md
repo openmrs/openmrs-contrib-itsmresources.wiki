@@ -32,3 +32,9 @@ CustomLog "|/usr/bin/rotatelogs /opt/www/logs/id.openmrs.org-access.log 86400" c
 ```
 $ find /etc/apache2/ -name "*.back"
 ```
+
+Error logs can be found in:
+```
+$ journalctl -u apache2
+$ cat /var/log/apache2/error.log
+```
