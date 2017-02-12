@@ -15,3 +15,6 @@ _Note: This service used to be in bafoussam, manually setup (you can still acces
 
 # Restarting service
 `sudo deploy-compose demo`
+
+When a new image is deployed, the server should be automatically deployed using the autodeploy and dockerhub webhook. The autodeploy logs will be in `/root/docker/demo/deploy.log`
+
