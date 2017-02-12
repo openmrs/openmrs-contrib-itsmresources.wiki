@@ -1,3 +1,14 @@
+Upgrading the OS is a pretty dangerous operation. 
+
+  - Open the port 1022 on ufw
+  - Enable the extra SSH port on 1022 when offered on the installer. 
+  - Do this upgrade first in staging. Make sure _all_ the services are correctly working. 
+  - Make sure there's someone on call to help you in case things go wrong. 
+  - Do a manual backup of any required data. 
+
+
+# Apache
+
   - Sites-available should have only *.conf files
 
 ```
@@ -40,3 +51,13 @@ Error logs can be found in:
 $ journalctl -u apache2
 $ cat /var/log/apache2/error.log
 ```
+
+# Java
+OpenJDK 6 and 7 were removed. JDK 7 is still available in PPA. 
+
+```
+$ apt-get install software-properties-common
+$ add-apt-repository ppa:openjdk-r/ppa
+``` 
+
+So, before uploading any machine, verify if there's any process using the system java, and verify if they can be upgraded to JDK 8, or at least JDK 7. 
