@@ -5,6 +5,7 @@ Upgrading the OS is a pretty dangerous operation.
   - Do this upgrade first in staging. Make sure _all_ the services are correctly working. 
   - Make sure there's someone on call to help you in case things go wrong. 
   - Do a manual backup of any required data. 
+  - Try to not do upgrades on Fridays or over the weekend
 
 
 # Apache
