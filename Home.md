@@ -8,7 +8,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 
 - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - [Backups strategy](Backups-Strategy)
-- [Monitoring and alertin goverview](Monitoring-and-alerting-overview)
+- [Monitoring and alerting overview](Monitoring-and-alerting-overview)
 - [Guidelines for new servers](Guidelines-for-new-servers)
 - [Licensed/paid software](Licensed-software)
 - [Server Inventory](Server Inventory)
