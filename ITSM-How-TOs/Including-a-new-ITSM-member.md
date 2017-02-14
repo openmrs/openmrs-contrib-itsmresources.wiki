@@ -22,3 +22,4 @@
   - Add them to Jetbrains
   - Add them to dockerhub org
   - Add them to bintray org
+  - Add to pageduty
