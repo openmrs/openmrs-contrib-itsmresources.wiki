@@ -13,6 +13,7 @@ After making sure you have the requirements above, please go to status.io and lo
   - Put the outage in the ITSM Calendar in Confluence.
 
 
+# Atlassian suite
 Will have to experiment more but, blocking off the main page when there is an outage so now one can access it can be followed here : <https://confluence.atlassian.com/adminjiraserver071/preventing-users-from-accessing-jira-applications-during-backups-802592976.html>
 
 Then after taking it down you might be able to get in using ssh -L 8080:localhost:8080 servername.openmrs.org
