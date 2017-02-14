@@ -1,9 +1,9 @@
 Please sure you have the following before you plan anything:
-An account and sudo rights to the servers you will do maintenance on.
-You will need a openmrs.org email.
-An account in status.io to schedule an outage. Request the infra team to send you an invite.
-You have access to create tickets in Jira.
-You have access to confluence to put in the calendar.
+
+  - An account and sudo rights to the servers you will do maintenance on.
+  - An account in status.io to schedule an outage. 
+  - You have access to create tickets in Jira.
+  - You have access to confluence to put in the calendar.
 
 
 After making sure you have the requirements above, please go to status.io and log-in.
@@ -14,7 +14,7 @@ Mention in Telegram chat about the outage.
 Put the outage in the ITSM Calendar in Confluence.
 
 
-Will have to experiment more but, blocking off the main page when there is an outage so now one can access it can be followed here : https://confluence.atlassian.com/adminjiraserver071/preventing-users-from-accessing-jira-applications-during-backups-802592976.html
+Will have to experiment more but, blocking off the main page when there is an outage so now one can access it can be followed here : <https://confluence.atlassian.com/adminjiraserver071/preventing-users-from-accessing-jira-applications-during-backups-802592976.html>
 
 Then after taking it down you might be able to get in using ssh -L 8080:localhost:8080 servername.openmrs.org
 
