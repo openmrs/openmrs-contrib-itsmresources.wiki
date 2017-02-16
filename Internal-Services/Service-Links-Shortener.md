@@ -12,7 +12,8 @@ OpenMRS uses om.rs for short links. These are handled by [YOURLS](https://yourls
 This is a replacement for <http://go.openmrs.org> google shortener.
 
 # How to access it
-<http://om.rs/admin/>
+  - <http://om.rs/admin/>
+  - <http://redirect.openmrs.org>
 
 # How to restart it
 
