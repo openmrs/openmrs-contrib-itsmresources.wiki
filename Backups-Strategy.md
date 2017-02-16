@@ -25,7 +25,7 @@ For all manually uploaded backups, use S3 bucket _openmrs-manual-backup_.
   - On AWS console, go to S3 -> 'openmrs-manual-backup'. Verify there's a folder for the product you are uploading the backups. Otherwise, create a folder now. 
   - Install aws cli on a machine with the backups
   `pip install awscli` 
-  - Run 'aws configure' locally. Add the access key created before, and region 'us-west-2'. 
+  - Run 'aws configure' on the machine containing the file(s) to be backed up. Add the access key created before, and region 'us-west-2'. 
   - Run aws cli to upload files to the s3 bucket. For example:
   `aws s3 cp backup-2016-09-03.tgz s3://openmrs-manual-backup/nexus/backup-2016-09-03.tgz` to upload a file to the folder nexus. 
   - After the uploads, please deactivate the access key from the amazon console. You should always activate an access key every time there's a desire to upload something and deactivate it afterwards.
