@@ -26,3 +26,6 @@ _/var/log/apache2_
 
 # Configuration files
 _/etc/apache2/sites-available_
+
+# Manual backups
+_s3://openmrs-manual-backup/YOURLS/redirect.openmrs.org-YYYY-MM-DD.tgz_
