@@ -10,7 +10,7 @@ No license.
 ## Static resources
 Static resources, including javadoc API documentation, are hosted at [resources.openmrs.org](http://resources.openmrs.org).
 
-## Redirects using [YOURLS](https://yourls.org/)
+## Redirects using YOURLS
 OpenMRS uses om.rs for short links. These are handled by [YOURLS](https://yourls.org/), a PHP app for URL shortening.
 
 ## Error reporting
