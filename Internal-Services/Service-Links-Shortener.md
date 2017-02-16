@@ -1,6 +1,7 @@
 # Location
-  - Staging:
-  - Production: bafoussam.openmrs.org/XSEDE
+  - Staging: dschang/XSEDE
+  - Production: bafoussam/XSEDE
+
 
 # License
 No license.
