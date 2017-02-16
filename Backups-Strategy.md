@@ -5,7 +5,7 @@ archive to Glacier after 30 days, and delete after 6 months
 Each server will have a separate access key pair, which only allows writes
 into a specific folder of the S3 bucket.
 All AWS resources are being created by cloudformation
-(i.e., nothing is done manually on AWS console). Stack can be seen on [AWS console](https://us-west-2.console.aws.amazon.com/cloudformation/home?region=us-west-2]).
+(i.e., nothing is done manually on AWS console). Stack can be seen on [AWS console](https://openmrs.signin.aws.amazon.com/console).
 The credentials per machine are on the output of that stack.
 
 So, on each server, there should be:
