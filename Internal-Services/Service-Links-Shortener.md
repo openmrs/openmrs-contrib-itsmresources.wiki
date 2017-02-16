@@ -1,6 +1,6 @@
 # Location
   - Staging:
-  - Production: bafoussam.openmrs.org
+  - Production: bafoussam.openmrs.org/XSEDE
 
 # License
 No license.
@@ -16,5 +16,12 @@ This is a replacement for <http://go.openmrs.org> google shortener.
   - <http://redirect.openmrs.org>
 
 # How to restart it
+`sudo service apache2 restart`
+
+_Note: Apache is shared with multiple applications on the same box. Check the [Server Inventory](Server Inventory)_
 
 # Logs location
+_/var/log/apache2_
+
+# Configuration files
+_/etc/apache2/sites-available_
