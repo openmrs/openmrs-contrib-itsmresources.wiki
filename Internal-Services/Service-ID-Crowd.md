@@ -26,3 +26,4 @@ set home dir in /opt/crowd/crowd-webapps
 create db and import
 
 # Logs location
+_/opt/crowd/apache-tomcat/logs/_
