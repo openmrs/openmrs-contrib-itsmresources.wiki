@@ -128,13 +128,6 @@ Verify the service is listening by examining the tail of the log:
 $ tail app/logs/quizgrader.log
 ```
 
-To restart if it stopped:
-```
-$ ssh ndu.openmrs.org
-$ sudo su root -
-# docker start teleirc
-```
-
 ## Troubleshooting
 
 Burke Mamlin (@burke) created the quiz grader, which will explain 
