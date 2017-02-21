@@ -23,4 +23,4 @@ User management is not integrated with OpenMRS ID and must be done manually on t
 5. There are 2 groups of regular users. First is _Modules_, who can deploy SNAPSHOTs and modules and the second is _Anything_, who can deploy any type of artifacts.
 
 # Bintray integration
-Artifactory is integrated with our Bintray account so that any modules deployed to Artifactory should be automatically published to Bintray under the omod repository.
+Artifactory is integrated with our Bintray account so that any modules deployed to Artifactory are automatically published to Bintray under the omod repository.
