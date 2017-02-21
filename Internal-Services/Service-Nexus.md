@@ -1,8 +1,8 @@
+_Note: this service has been migrated to [Artifactory](Cloud-Services-Artifactory) and will be taken down_
+
 # Location
   - Staging: douala/XSEDE
   - Production: bamenda/XSEDE
-
-_Note: this service will be migrated in the future: <https://talk.openmrs.org/t/strategy-for-maven-repo-and-software-distribution-in-general/8460/> and <https://issues.openmrs.org/browse/ITSM-3974>_
 
 # License
 No license.

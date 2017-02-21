@@ -59,6 +59,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Dev, QA, UAT](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
 - External/Cloud Services
+  - [Artifactory](Cloud-Services-Artifactory)
   - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
   - [SSL certs](Cloud-SSL-Certs)
