@@ -3,6 +3,7 @@ Maven repository for all OpenMRS artifacts including modules, wars, standalones.
 
 # How to access it
 The service should not be accessed by clients directly rather than through redirects (in case we switch a provider in the future). There are a couple of redirects configured for clients:
+
 1. Artifactory UI: <https://mavenrepo.openmrs.org/> -> <https://openmrs.jfrog.io>
 Redirects, which can be utilized by maven:
 2. Fetching any artifacts: <http://mavenrepo.openmrs.org/nexus/content/repositories/public> -> <https://openmrs.jfrog.io/openmrs/public>
@@ -14,6 +15,7 @@ Redirects, which can be utilized by maven:
 
 # User management
 User management is not integrated with OpenMRS ID and must be done manually on the Artifactory. Here are some guidelines:
+
 1. Users can request an account via helpdesk after getting some thumbs up votes on a thread talk.
 2. Users can be added by admins from <https://mavenrepo.openmrs.org/openmrs/webapp/#/admin/security/users>
 3. User names should match OpenMRS IDs.
