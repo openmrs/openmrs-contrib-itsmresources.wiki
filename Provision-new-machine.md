@@ -6,3 +6,4 @@
 - Run ansible-playbook -i inventories/production -l <machine>.openmrs.org update.yml
 - Run ansible-playbook -i inventories/production -l <machine>.openmrs.org site.yaml
 - Add monitoring in pingdom
+- Add machine to [Server inventory](Server Inventory)
