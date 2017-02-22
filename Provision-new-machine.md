@@ -4,5 +4,5 @@
 - Fix DNS (/etc/resolv.conf)
 - Add vars file in ansible
 - Run ansible-playbook -i inventories/production -l <machine>.openmrs.org update.yml
-- Run site.yaml
+- Run ansible-playbook -i inventories/production -l <machine>.openmrs.org site.yaml
 - Add monitoring in pingdom
