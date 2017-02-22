@@ -22,7 +22,7 @@
 - **IPs:** 149.165.228.48
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
-  - Openmrs Demo (Tomcat)
+  - Openmrs Demo (Tomcat) - obsolete
   - Modulus (Tomcat)
   - Redirects (Apache)
   - Resources (Apache)
@@ -181,17 +181,6 @@
 
 ## Jetstream
 
-### bungoma.openmrs.org
-- **Hostname:** TG-ASC160035-bungoma
-- **IPs:** 149.165.168.39 
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - Confluence (Soon)
-- **Specifications**:
-  - **CPU**: 6
-  - **Memory**: 16GB
-  - **Storage**: 60GB
-  - **Cost 1y DO**: 1920
 
 ### garissa.openmrs.org
 - **Hostname:** TG-ASC160035-garissa
@@ -211,7 +200,7 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - Demo (Soon to replace demo at XSEDE)
+  - Demo 
   - Addons-stg (soon to replace modulus)
 - **Specifications**:
   - **CPU**: 2
