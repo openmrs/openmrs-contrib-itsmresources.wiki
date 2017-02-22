@@ -89,7 +89,7 @@
 ### batouri.openmrs.org
 - **Hostname:** gw116.iu.xsede.org
 - **IPs:** 149.165.228.114 
-- **OS:** Ubuntu 12.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - JIRA
   - ID Dashboard
@@ -349,7 +349,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 ### djoum.openmrs.org
 - **Hostname:** gw121.iu.xsede.org
 - **IPs:** 149.165.228.119 
-- **OS:** Ubuntu 12.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - JIRA
   - ID Dashboard
