@@ -199,6 +199,9 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
 - **Hostname:** lamu
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
+- **DNS:**
+  - demo.openmrs.org
+  - addons-stg.openmrs.org
 - **Applications:**
   - Demo 
   - Addons-stg (soon to replace modulus)
@@ -286,7 +289,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 - **IPs:** 149.165.228.47
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
-  - Openmrs Demo (Tomcat)
+  - Openmrs Demo (Tomcat) - obsolete
   - Modulus (Tomcat)
   - Redirects (Apache)
   - Resources (Apache)
