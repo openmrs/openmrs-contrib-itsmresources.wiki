@@ -44,7 +44,7 @@
 ### bafut.openmrs.org
 - **Hostname:** gw108.iu.xsede.org
 - **IPs:** 149.165.228.106
-- **OS:** Ubuntu 14.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Bamboo Remote agent #2
 - **DNS:**
