@@ -1,3 +1,9 @@
+From <https://talk.openmrs.org/t/outages-notifications-scheduling/10043>, you should aim to schedule outages:
+  - Preferably on weekends
+  - For longer outages, give 2-3 days notice
+  - Make sure to add it clearly to talk <https://talk.openmrs.org/c/community/infra>
+
+
 Please sure you have the following before you plan anything:
 
   - An account and sudo rights to the servers you will do maintenance on.
