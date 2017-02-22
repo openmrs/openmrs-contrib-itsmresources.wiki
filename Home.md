@@ -14,6 +14,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 - [Server Inventory](Server Inventory)
   - [Desired Servers](Desired-Servers)
 - ITSM How-TOs
+  - [Provision new machine](Provision-new-machine)
   - [Allow user to SSH into a VM](Setup-SSH-Access)
   - [Changing On-call](Changing-on-call)
   - [Scheduling an outage](Scheduling-an-outage)
