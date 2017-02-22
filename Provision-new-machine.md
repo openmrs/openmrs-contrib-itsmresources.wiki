@@ -1,0 +1,5 @@
+- Provision in JetStream
+- Add a new user/sudoers access
+- Fix DNS (/etc/resolv.conf)
+- Run ansible-playbook -i inventories/production -l <machine>.openmrs.org update.yml
+- Run 
