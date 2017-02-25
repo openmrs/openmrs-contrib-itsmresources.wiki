@@ -47,11 +47,26 @@ CustomLog "|/usr/bin/rotatelogs /opt/www/logs/id.openmrs.org-access.log 86400" c
 $ find /etc/apache2/ -name "*.back"
 ```
 
+  - Verify that 
+```
+Order deny,allow
+Deny from all
+```
+is now:
+```
+Require all granted
+```
+<https://httpd.apache.org/docs/2.4/upgrading.html>
+
+- Verify that ServerName is the first item on every configuration file
+- Verify that NameServer is not available anymore
+
 Error logs can be found in:
 ```
 $ journalctl -u apache2
 $ cat /var/log/apache2/error.log
 ```
+
 
 # Java
 OpenJDK 6 and 7 were removed. JDK 7 is still available in PPA. 
