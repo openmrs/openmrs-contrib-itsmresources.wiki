@@ -288,9 +288,8 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 ### dschang.openmrs.org
 - **Hostname:** gw82.iu.xsede.org
 - **IPs:** 149.165.228.47
-- **OS:** Ubuntu 12.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - Openmrs Demo (Tomcat) - obsolete
   - Modulus (Tomcat)
   - Redirects (Apache)
   - Resources (Apache)
