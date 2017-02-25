@@ -377,23 +377,9 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Cost 1y DO**:
 
 
-### int02.openmrs.org
+### qa01.openmrs.org
 - **Hostname:** gw65.iu.xsede.org
 - **IPs:** 149.165.228.159
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS - Test Environment
-- **DNS:** 
-  - int-refapp.openmrs.org 
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 4GB
-  - **Storage**: 50GB
-  - **Cost 1y DO**: 480
-
-### qa01.openmrs.org
-- **Hostname:** gw25.iu.xsede.org
-- **IPs:** 149.165.228.217
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:** 
   - OpenMRS - Test Environment
@@ -446,6 +432,19 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**:
   - **Storage**:
   - **Cost 1y DO**:
+
+### devtest02.openmrs.org
+- **Hostname:** gw25.iu.xsede.org
+- **IPs:** 149.165.228.217
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS - Test Environment
+- **DNS:** 
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 50GB
+  - **Cost 1y DO**: 480
 
 ### devtest03.openmrs.org
 - **Hostname:** gw92.iu.xsede.org
