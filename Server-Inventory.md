@@ -35,6 +35,7 @@
   - resources.openmrs.org (149.165.228.78)
   - errors.openmrs.org (149.165.228.76) 
   - atlas.openmrs.org (149.165.228.48)
+  - mavenrepo.openmrs.org(149.165.228.76) - redirect only
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 8GB
@@ -61,10 +62,10 @@
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
   - Confluence
-  - Nexus
+  - Nexus (obsolete)
 - **DNS:**
   - wiki.openmrs.org (149.165.228.68)
-  - mavenrepo.openmrs.org (149.165.228.70)
+  - mavenrepo.openmrs.org (149.165.228.70) - Obsolete
 - **Specifications**:
   - **CPU**: 4
   - **Memory**: 12GB
@@ -301,6 +302,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - resources-stg.openmrs.org (149.165.228.79)
   - errors-stg.openmrs.org (149.165.228.77) 
   - atlas-stg.openmrs.org (149.165.228.79)
+  - mavenrepo-stg.openmrs.org (149.165.228.77) - redirect
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 8GB
@@ -313,10 +315,10 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
   - Confluence
-  - Nexus
+  - Nexus (Obsolete)
 - **DNS:**
   - wiki-stg.openmrs.org (149.165.228.69)
-  - mavenrepo-stg.openmrs.org (149.165.228.71)
+  - mavenrepo-stg.openmrs.org (149.165.228.71) - Obsolete
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 4GB
