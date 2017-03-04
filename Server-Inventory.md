@@ -20,7 +20,7 @@
 ### bafoussam.openmrs.org
 - **Hostname:** gw83.iu.xsede.org
 - **IPs:** 149.165.228.48
-- **OS:** Ubuntu 12.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Openmrs Demo (Tomcat) - obsolete
   - Modulus (Tomcat)
