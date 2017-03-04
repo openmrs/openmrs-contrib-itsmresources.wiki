@@ -46,7 +46,8 @@ $ tail -f ~/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
 $ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
 
-In certain circumstances, the agents will require re-authentication in Bamboo UI (they do show up as 127.0.0.1, nothing to worry). 
+Bamboo server machine has firewall configured to only accept the two IPs from bamboo agents. 
+Agent authentication is currently disabled. 
 
 ```
 $ sudo su - bamboo-agent-1
@@ -86,7 +87,7 @@ create /etc/apache2/sites-available/ci-stg.openmrs.org
 ```
 
 Firewall Rules for Bamboo CI**
- - open port 54663 for remote agents
+ - open port 54663 for remote agents (only for the right IPs). 
 
 
 
