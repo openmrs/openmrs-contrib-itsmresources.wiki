@@ -16,6 +16,7 @@ A custom SCRAP tool is used for automatic error reporting from OpenMRS instances
 
 # How to access it
   - <http://errors.openmrs.org>
+  - <http://docs.openmrs.org>
   - <http://resources.openmrs.org>
 
 # How to restart it
