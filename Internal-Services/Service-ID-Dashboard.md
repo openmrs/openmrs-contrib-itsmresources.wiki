@@ -30,6 +30,12 @@ sudo docker-compose -f /opt/id/docker-compose-prod.yml logs -f web
 
 Other services include: `mongodb` and `openldap`.
 
+# Make logging more verbose
+
+Open up `/opt/id/docker-compose-prod.yml` and under the `environment` key, directly below the `NODE_ENV` entry, 
+add `LOG_LEVEL=trace`, replace trace with `debug`, omitting this will force it to only at the `info` level.
+
+**NB**: This is already done in production, to remove it, simply delete the `LOG_LEVEL` entry.  
 
 # Logs location
 - `/opt/id/data/logs/openmrsid.log`
