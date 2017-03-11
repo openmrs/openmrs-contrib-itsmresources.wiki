@@ -83,6 +83,7 @@ add-apt-repository ppa:openjdk-r/ppa
 apt-get install openjdk-8-jdk 
 vi /opt/bamboo/webapp/WEB-INF/classes
 (~) bamboo.home=/opt/bamboo-home
+edit conf/server.xml as per https://confluence.atlassian.com/confkb/false-warning-about-server-base-url-mismatches-on-upm-297664804.html
 mkdir /opt/www; mkdir /opt/www/ci-stg.openmrs.org/
 create /etc/apache2/sites-available/ci-stg.openmrs.org
 ```
