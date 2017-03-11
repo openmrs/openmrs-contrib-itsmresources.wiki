@@ -67,19 +67,20 @@ The agents are a mix of ansible and puppet from <https://github.com/openmrs/open
 ## Server
 ```
 cd /tmp
-wget http://www.atlassian.com/software/bamboo/downloads/binary/atlassian-bamboo-5.7.2.tar.gz
+wget http://www.atlassian.com/software/bamboo/downloads/binary/atlassian-bamboo-*.tar.gz
 tar -xvf /tmp/atlassian-bamboo-*.tar.gz
 mv /tmp/atlassian-bamboo-* /opt
 adduser bamboo
 passwd -d bamboo
 # chown -R bamboo.bamboo /opt/atlassian-bamboo-*
+ln -s /opt/atlassian-bamboo-* /opt/bamboo
 mkdir /opt/bamboo/lib
-cp /tmp/mysql-connector-java-5.1.22/mysql-connector-java-5.1.22-bin.jar /opt/bamboo/lib/
+cp /tmp/mysql-connector-java-5.*/mysql-connector-java-*-bin.jar /opt/bamboo/lib/
 # mkdir /opt/bamboo-home
 # chown -R bamboo.bamboo /opt/bamboo-home
-ln -s /opt/atlassian-bamboo-4.3.1 /opt/bamboo
 chown -R bamboo.bamboo /opt/bamboo
-apt-get install openjdk-7-jdk git-svn subversion maven2
+add-apt-repository ppa:openjdk-r/ppa
+apt-get install openjdk-8-jdk 
 vi /opt/bamboo/webapp/WEB-INF/classes
 (~) bamboo.home=/opt/bamboo-home
 mkdir /opt/www; mkdir /opt/www/ci-stg.openmrs.org/
