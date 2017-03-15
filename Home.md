@@ -11,7 +11,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 - [Monitoring and alerting overview](Monitoring-and-alerting-overview)
 - [Guidelines for new servers](Guidelines-for-new-servers)
 - [Licensed/paid software](Licensed-software)
-- [Server Inventory](Server Inventory)
+- [Server Inventory](Server-Inventory)
   - [Desired Servers](Desired-Servers)
 - ITSM How-TOs
   - [Provision new machine](Provision-new-machine)
