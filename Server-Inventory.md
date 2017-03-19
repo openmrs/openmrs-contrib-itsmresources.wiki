@@ -151,22 +151,6 @@
   - **Storage**: 20GB
   - **Cost 1y DO**: 60
 
-
-### ndu-orig.openmrs.org
-- **Hostname:** ?
-- **IPs:** 188.166.38.57
-- **OS:** 
-- **Applications:**
-  - ????
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 
-  - **Memory**: 
-  - **Storage**: 
-  - **Cost 1y DO**: 
-
-
 ### talk.openmrs.org
 - **Hostname:** ?
 - **IPs:** 188.226.173.54 
