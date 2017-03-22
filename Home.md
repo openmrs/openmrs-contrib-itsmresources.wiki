@@ -26,7 +26,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [/dev/x stages for developers](Dev-stages-for-developers)
   - [New ITSM member](Including-a-new-ITSM-member)
   - [Notify new OpenMRS release](New-OpenMRS-release)
-  - [Upgrading ubuntu 12.04 to 16.04](Upgrading ubuntu 12.04 to 16.04)
+  - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
