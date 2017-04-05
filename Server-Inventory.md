@@ -172,9 +172,11 @@ _Note: This is a docker host, and it's completely created by ansible._
 - **IPs:** 149.165.172.11 
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - OpenMRS (test and QA environments)
+  - OpenMRS (test and QA environments), 
 - **DNS**:
   - demo.openmrs.org
+  - modules-refapp.openmrs.org
+  - qa-refapp.openmrs.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -360,21 +362,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Storage**: 64GB
   - **Cost 1y DO**:
 
-
-### qa01.openmrs.org
-- **Hostname:** gw65.iu.xsede.org
-- **IPs:** 149.165.228.159
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS - Test Environment
-- **DNS:** 
-  - qa-refapp.openmrs.org
-- **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-  - **Cost 1y DO**:
-
 ### uat01.openmrs.org
 - **Hostname:** gw152.iu.xsede.org
 - **IPs:** 149.165.228.149
@@ -411,6 +398,20 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - OpenMRS - Metadata Builder Environment (mdsbuilder)
 - **DNS:** 
   - mdsbuilder.openmrs.org
+- **Specifications**:
+  - **CPU**:
+  - **Memory**:
+  - **Storage**:
+  - **Cost 1y DO**:
+
+### devtest01.openmrs.org
+- **Hostname:** gw65.iu.xsede.org
+- **IPs:** 149.165.228.159
+- **OS:** Ubuntu 12.04 LTS
+- **Applications:** 
+  - OpenMRS - Test Environment
+- **DNS:** 
+  - devtest01.openmrs.org
 - **Specifications**:
   - **CPU**:
   - **Memory**:
