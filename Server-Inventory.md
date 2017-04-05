@@ -22,13 +22,11 @@
 - **IPs:** 149.165.228.48
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - Openmrs Demo (Tomcat) - obsolete
   - Modulus (Tomcat)
   - Redirects (Apache)
   - Resources (Apache)
   - Atlas (Apache)
 - **DNS:**
-  - demo.openmrs.org (149.165.228.72)
   - modules.openmrs.org (149.165.228.74)
   - redirect.openmrs.org (149.165.228.76)
   - om.rs (149.165.228.76)
@@ -44,6 +42,7 @@
   - **Cost 1y DO**:
 
 ### bafut.openmrs.org
+_Note: this server is almost completely automated, using ansible and puppet._
 - **Hostname:** gw108.iu.xsede.org
 - **IPs:** 149.165.228.106
 - **OS:** Ubuntu 16.04 LTS
@@ -166,7 +165,6 @@
   - **Cost 1y DO**: 240
 
 ## Jetstream
-
 
 ### garissa.openmrs.org
 _Note: This is a docker host, and it's completely created by ansible._
