@@ -1,4 +1,4 @@
-_Note: this service has been migrated to [Artifactory](Cloud-Services-Artifactory) and will be taken down_
+_Note: this service has been migrated to [Artifactory](Cloud-Services-Artifactory) and was down_
 
 # Location
   - Staging: douala/XSEDE
