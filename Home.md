@@ -51,7 +51,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
-  - [Meeting notes/Etherpad](Service-Etherpad)
   - [ELK](Service-Elk)
   - [Quiz Grader](Service-quizgrader)
 - OpenMRS servers
@@ -80,6 +79,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Translations/Transifex](Cloud-Services-Translations)
   - [Guides/Floss](Cloud-Services-Guides)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
+  - [Meeting notes/Etherpad](Service-Etherpad)
 - Software Licenses for developers
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Obsolete and unused services](Obsolete-Services)
