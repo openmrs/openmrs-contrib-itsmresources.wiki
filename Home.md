@@ -39,7 +39,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Issues/JIRA](Service-JIRA)
   - [CI/Bamboo](Service-Bamboo)
   - [Code quality/Sonar](Service-Sonar)
-  - [Maven repository/Nexus](Service-Nexus)
   - [Talk/Discourse](Service-Discourse)
   - [Atlas](Service-Atlas)
   - [Modulus](Service-Modulus)
@@ -85,3 +84,4 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Obsolete and unused services](Obsolete-Services)
   - [Changing "IT on call"](Changing-IT-on-Call)
+  - [Maven repository/Nexus](Service-Nexus)
