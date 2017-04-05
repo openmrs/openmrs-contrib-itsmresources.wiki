@@ -169,11 +169,14 @@
 
 
 ### garissa.openmrs.org
-- **Hostname:** TG-ASC160035-garissa
+_Note: This is a docker host, and it's completely created by ansible._
+- **Hostname:** garissa
 - **IPs:** 149.165.172.11 
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - JIRA (Soon)
+  - OpenMRS (test and QA environments)
+- **DNS**:
+  - demo.openmrs.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -186,7 +189,6 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
 - **DNS:**
-  - demo.openmrs.org
   - addons-stg.openmrs.org
 - **Applications:**
   - Demo 
