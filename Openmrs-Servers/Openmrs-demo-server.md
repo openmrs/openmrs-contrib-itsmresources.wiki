@@ -1,8 +1,8 @@
 # Location
   - Staging: none
-  - Production: lamu/Jetstream
+  - Production: garissa/Jetstream
 
-_Note: This service used to be in bafoussam, manually setup (you can still access it using <demo-old.openmrs.org>). Now it's completely in ansible and dockerised._
+_Note: This service used to be in bafoussam, manually setup. Now it's completely in ansible and dockerised._
 <https://talk.openmrs.org/t/finally-demo-server-is-stable/10000>
 
 
