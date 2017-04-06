@@ -44,7 +44,6 @@
   - **CPU**: 2
   - **Memory**: 8GB
   - **Storage**: 128GB
-  - **Cost 1y DO**:
 
 ### bafut.openmrs.org
 _Note: this server is almost completely automated, using ansible and puppet._
@@ -59,7 +58,6 @@ _Note: this server is almost completely automated, using ansible and puppet._
   - **CPU**: 4
   - **Memory**: 4GB
   - **Storage**: 64GB
-  - **Cost 1y DO**: 480
 
 ### bamenda.openmrs.org
 - **Hostname:** gw81.iu.xsede.org
@@ -75,7 +73,6 @@ _Note: this server is almost completely automated, using ansible and puppet._
   - **CPU**: 4
   - **Memory**: 12GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 1920
 
 ### banyo.openmrs.org
 - **Hostname:** gw79.iu.xsede.org
@@ -90,7 +87,6 @@ _Note: this server is almost completely automated, using ansible and puppet._
   - **CPU**: 2
   - **Memory**: 8GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 960
 
 ### batouri.openmrs.org
 - **Hostname:** gw116.iu.xsede.org
