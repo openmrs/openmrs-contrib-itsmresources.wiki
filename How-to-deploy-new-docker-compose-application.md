@@ -10,7 +10,7 @@
     - It should have `docker`, `web` groups available.  
     - Make sure the firewall (internal and external) of the machine is allowing connections to 80 and 443.
     - If deploying images via Bamboo build, make sure to add the 'bamboo' user
-    - If deploying using docker autodeploy, make sure the machine have `docker-deployer` group. Autodeploy should be available in nginx.  
+    - If deploying using docker autodeploy, configure `docker_deployable_images`. It will allow docker-webhook compose to be installed and run.  
     - Verify there's no other service on the port exposed by the docker-compose app. If so, change it to something else. 
 
 
