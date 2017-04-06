@@ -20,7 +20,7 @@ User management is not integrated with OpenMRS ID and must be done manually on t
 2. Users can be added by admins from <https://mavenrepo.openmrs.org/openmrs/webapp/#/admin/security/users>
 3. User names should match OpenMRS IDs.
 4. Admins should have a dedicated admin account with "-admin" suffix and use a regular account for deployment purposes.
-5. There are 2 groups of regular users. First is _Modules_, who can deploy SNAPSHOTs and modules and the second is _Anything_, who can deploy any type of artifacts.
+5. There are 3 groups of regular users. First is _Modules_, who can deploy modules, the second is _Snapshots_, who can deploy snapshots, the third is _Anything_, who can deploy any type of artifacts. Most users will need to be assigned to _Modules_ and _Snapshots_. Only some users, who do OpenMRS core and platform releases, will need to be assigned to _Anything_.
 
 # Bintray integration
 Artifactory is integrated with our Bintray account so that any modules deployed to Artifactory are automatically published to Bintray under the omod repository.
