@@ -14,9 +14,7 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
 - **Specifications**:
   - **CPU**: 4 
   - **Memory**: 4 GB
-  - **Storage**: 64 GB
-  - **Cost 1y DO**: 480
-
+  - **Storage**: 64 GB 
 
 ### bafoussam.openmrs.org
 - **Hostname:** gw83.iu.xsede.org
@@ -61,23 +59,28 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **Storage**: 64GB
 
 ### bamenda.openmrs.org
+_Note: Swap is enabled, manually apparently._
 - **Hostname:** gw81.iu.xsede.org
-- **IPs:** 149.165.228.46
+- **IPs:** 
+  - 149.165.228.46
+  - 149.165.228.68
+  - 149.165.228.70
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
   - Confluence
-  - Nexus (obsolete)
 - **DNS:**
   - wiki.openmrs.org (149.165.228.68)
-  - mavenrepo.openmrs.org (149.165.228.70) - Obsolete
 - **Specifications**:
   - **CPU**: 4
   - **Memory**: 12GB
   - **Storage**: 128GB
 
 ### banyo.openmrs.org
+_Note: swap is enabled, probably manually_
 - **Hostname:** gw79.iu.xsede.org
-- **IPs:** 149.165.228.44
+- **IPs:** 
+  - 149.165.228.44
+  - 149.165.228.60
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
   - Bamboo
@@ -86,12 +89,16 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - ci.openmrs.org (149.165.228.60)
 - **Specifications**:
   - **CPU**: 2
-  - **Memory**: 8GB
+  - **Memory**: 4GB
   - **Storage**: 128GB
 
 ### batouri.openmrs.org
 - **Hostname:** gw116.iu.xsede.org
-- **IPs:** 149.165.228.114 
+- **IPs:** 
+  - 149.165.228.114 
+  - 149.165.228.62 
+  - 149.165.228.64 
+  - 149.165.228.66
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - JIRA
@@ -109,7 +116,7 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
 
 
 ### yaounde.openmrs.org
-- **Hostname:** ?
+- **Hostname:** gw138.iu.xsede.org
 - **IPs:** 149.165.228.180
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:**
@@ -120,12 +127,11 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 480
 
 ## Digital Ocean
 
 ### elk.openmrs.org
-- **Hostname:** ?
+- **Hostname:** elk.openmrs.org
 - **IPs:** 104.236.5.112 
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:**
@@ -134,14 +140,13 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - None
 - **Specifications**:
   - **CPU**: 2
-  - **Memory**: 2GB
+  - **Memory**: 1GB
   - **Storage**: 40GB
-  - **Cost 1y DO**: 240
 
 ### ndu.openmrs.org
-- **Hostname:** ?
-- **IPs:** 188.166.38.57 
-- **OS:** Ubuntu 14.04 LTS
+- **Hostname:** ndu.openmrs.org
+- **IPs:** 104.236.202.124
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Chat Bots
 - **DNS:**
@@ -150,10 +155,10 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **CPU**: 1
   - **Memory**: 0.5GB
   - **Storage**: 20GB
-  - **Cost 1y DO**: 60
 
 ### talk.openmrs.org
-- **Hostname:** ?
+_Note: Swap enabled_
+- **Hostname:** talk.openmrs.org
 - **IPs:** 188.226.173.54 
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:**
@@ -164,7 +169,6 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **CPU**: 2
   - **Memory**: 2GB
   - **Storage**: 40GB
-  - **Cost 1y DO**: 240
 
 ## Jetstream
 
@@ -174,7 +178,8 @@ _Note: This is a docker host, and it's completely created by ansible._
 - **IPs:** 149.165.172.11 
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - OpenMRS (test and QA environments), 
+  - OpenMRS (test and QA environments)
+  - OpenMRS demo 
 - **DNS**:
   - demo.openmrs.org
   - modules-refapp.openmrs.org
@@ -193,7 +198,6 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
 - **DNS:**
   - addons-stg.openmrs.org
 - **Applications:**
-  - Demo 
   - Addons-stg (soon to replace modulus)
 - **Specifications**:
   - **CPU**: 2
@@ -201,8 +205,8 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
   - **Storage**: 20GB
 
 ### thika.openmrs.org
-- **Hostname:** TG-ASC160035-thika
-- **IPS:** 129.114.17.59
+- **Hostname:** thika.openmrs.org
+- **IPs:** 129.114.17.59
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Quiz Grader
