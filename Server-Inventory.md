@@ -3,6 +3,7 @@
 ## XSEDE
 
 ### bafia.openmrs.org
+_Note: this server is almost completely automated, using ansible and puppet. Swap is enabled, manually apparently._
 - **Hostname:** gw107.iu.xsede.org
 - **IPs:** 149.165.228.105
 - **OS:** Ubuntu 16.04 LTS
@@ -38,15 +39,15 @@
   - resources.openmrs.org (149.165.228.78)
   - docs.openmrs.org (149.165.228.78)
   - errors.openmrs.org (149.165.228.76) 
-  - atlas.openmrs.org (149.165.228.48)
-  - mavenrepo.openmrs.org(149.165.228.76) - redirect only
+  - atlas.openmrs.org (149.165.228.78)
+  - mavenrepo.openmrs.org(149.165.228.76)
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 8GB
   - **Storage**: 128GB
 
 ### bafut.openmrs.org
-_Note: this server is almost completely automated, using ansible and puppet._
+_Note: this server is almost completely automated, using ansible and puppet. Swap is enabled, manually apparently._
 - **Hostname:** gw108.iu.xsede.org
 - **IPs:** 149.165.228.106
 - **OS:** Ubuntu 16.04 LTS
