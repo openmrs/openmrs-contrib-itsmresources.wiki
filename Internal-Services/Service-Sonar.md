@@ -16,7 +16,7 @@ There's an admin user in our shared credentials, and Rafal has an admin user too
 `sudo service sonar restart`
 
 # Logs location
-?
+`/opt/sonar/logs/sonar.logs`
 
 # Setup
 ```
