@@ -10,11 +10,7 @@ dev02||Old qa-refapp/int-refapp
 dev03||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=46235651)|Darius
 dev04||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=56721409)|Rafal
 
-Related to <https://talk.openmrs.org/t/why-uat-platform-is-being-deployed-from-refappdistro-in-bamboo/8708/3>
-int-refapp.openmrs.org not used anymore? <https://talk.openmrs.org/t/we-have-a-qa-refapp-server-lets-use-it-for-manual-testing/9652/4>
-<https://issues.openmrs.org/browse/ITSM-3976> 
-<https://talk.openmrs.org/t/qa-refapp-not-inline-with-ra-2-6/10821>
-<https://talk.openmrs.org/t/shifting-to-using-the-correct-environments-for-testing/2070/3>
+Related to <https://wiki.openmrs.org/x/-oO8Bg>
 
 
 # Setup on non-dockerised
