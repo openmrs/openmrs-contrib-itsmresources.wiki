@@ -221,7 +221,7 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
 _Note: We don't have SSH access to that machine <https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html>_
 - **Hostname:** openmrs.osuosl.org
 - **IPs:** 140.211.167.208 
-- **OS:** ?
+- **OS:** Centos 5.8 (!)
 - **Applications:**
   - SVN
   - IRC bots
