@@ -25,4 +25,4 @@ Via bamboo deployments:
 <https://wiki.openmrs.org/display/projects/How+to+install+Modulus+and+Modulus+UI>
 
 # Logs location
-- ?
+- /var/log/tomcat7/catalina.out
