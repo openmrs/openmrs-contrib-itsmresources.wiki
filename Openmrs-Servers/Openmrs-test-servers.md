@@ -3,8 +3,9 @@ Name|Alias|Purpose|Owner
 int01|int-platform.openmrs.org|OpenMRS Platform Automated Integration Tests - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=26083332)|
 garissa(docker)|qa-refapp.openmrs.org |OpenMRS RefApp Manual QA Testing - [Deploy to Manual Test Server](https://ci.openmrs.org/browse/REFAPP-OMODDISTRO)|
 garissa(docker)|modules-refapp.openmrs.org |Community modules in Reference Application - [Redeploy modules-refapp](https://ci.openmrs.org/browse/REFAPP-RM)|
-uat01|uat-platform.openmrs.org| OpenMRS Platform Release Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=64126977)|
-garissa(docker)|uat-refapp.openmrs.org| OpenMRS RefApp Release Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=82313217)|
+uat01|uat-platform.openmrs.org| OpenMRS Platform Release Testing |
+garissa(docker)|uat-refapp.openmrs.org| OpenMRS RefApp Release Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=93126658)|
+uat02||old uat-platform 
 dev01||Old qa01 (before moving to docker)
 dev02||Old qa-refapp/int-refapp
 dev03||OpenMRS development Testing - [Bamboo Deploy](https://ci.openmrs.org/deploy/viewEnvironment.action?id=46235651)|Darius
