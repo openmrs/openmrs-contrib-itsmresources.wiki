@@ -390,7 +390,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 - **Applications:** 
   - OpenMRS - Test Environment
 - **DNS:** 
-  - uat-refapp.openmrs.org
 - **Specifications**:
   - **CPU**: 4
   - **Memory**: 4GB
