@@ -6,7 +6,7 @@ garissa(docker)|modules-refapp.openmrs.org |Community modules in Reference Appli
 uat01|uat-platform.openmrs.org| OpenMRS Platform Release Testing |
 garissa(docker)|uat-refapp.openmrs.org| OpenMRS RefApp Release Testing|
 uat02||old uat-platform 
-dev00|msbuilder.openmrs.org|Metadata Sharing Builder
+dev00|mdsbuilder.openmrs.org|Metadata Sharing Builder
 dev01||Old qa01 (before moving to docker)
 dev02||Old qa-refapp/int-refapp
 dev03||OpenMRS development Testing
