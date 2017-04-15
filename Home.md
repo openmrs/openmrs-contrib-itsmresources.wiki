@@ -8,6 +8,8 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 
 - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - [Backups strategy](Backups-Strategy)
+- [Disaster recovery plan](Disaster recovery plan)
+- [Migration to Jetstream](Migration to Jetstream)
 - [Monitoring and alerting overview](Monitoring-and-alerting-overview)
 - [Guidelines for new servers](Guidelines-for-new-servers)
 - [Licensed/paid software](Licensed-software)
