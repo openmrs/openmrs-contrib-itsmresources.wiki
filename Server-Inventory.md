@@ -173,7 +173,7 @@ _Note: Swap enabled_
 ## Jetstream
 
 ### garissa.openmrs.org
-_Note: This is a docker host, and it's completely created by ansible._
+_Note: This is a docker host only for refapp environments, and it's completely created by ansible. Do not add services with state. _
 - **Hostname:** garissa
 - **IPs:** 149.165.172.11 
 - **OS:** Ubuntu 16.04 LTS
@@ -184,6 +184,7 @@ _Note: This is a docker host, and it's completely created by ansible._
   - demo.openmrs.org
   - modules-refapp.openmrs.org
   - qa-refapp.openmrs.org
+  - uat-refapp.openmrs.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
