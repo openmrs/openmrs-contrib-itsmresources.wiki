@@ -15,19 +15,19 @@ Also, we are going to attempt to create the whole infrastructure as code using t
 ## Systems with priority #1
   - **JIRA**: ID systems shouldn't share a machine with JIRA. 
   - **Maven repository redirect**: Xsede is pretty unstable. Ideally such core should be migrated/duplicated in JetStream. 
-  - **ID systems*: Same as before. 
+  - **ID systems**: Same as before. 
 
 ## Systems with priority #2
   - **Wiki**
   - **CI and agents**
   - **Sonar**
   - **Talk**
+  - **Chat bots**: from ndu and meetbot
 
 ## Other systems to be migrated
   - **Atlas**
   - **Static resources**
   - **om.rs**
-  - **Chat bots**: from ndu and meetbot
   - **Wordpress blogs**: main site and blogs.openmrs.org
   - **Platform test environments**
 
