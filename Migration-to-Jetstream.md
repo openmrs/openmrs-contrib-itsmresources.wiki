@@ -4,7 +4,10 @@ _More information on provider - [Jetstream](Provider+Jetstream)_
 Also, we are going to attempt to create the whole infrastructure as code using terraform. 
  - Every new machine should use let's encrypt ssh certificate. 
  - It's preferable to use nginx over apache, for consistency. 
+ - Complex systems with data (like atlassian suite, ID) should have a staging version (which is used to validate an upgrade). 
 
 
-
-JIRA: ID systems shouldn't share a machine with JIRA
+## Systems with priority:
+**JIRA**: ID systems shouldn't share a machine with JIRA. 
+**Maven repository redirect**: Xsede is pretty unstable. Ideally such core should be migrated/duplicated in JetStream. 
+**
