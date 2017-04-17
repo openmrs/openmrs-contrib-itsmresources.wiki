@@ -32,10 +32,10 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - Atlas (Apache)
 - **DNS:**
   - modules.openmrs.org (149.165.228.74)
+  - docs.openmrs.org (149.165.228.78)
   - redirect.openmrs.org (149.165.228.76)
   - om.rs (149.165.228.76)
   - resources.openmrs.org (149.165.228.78)
-  - docs.openmrs.org (149.165.228.78)
   - errors.openmrs.org (149.165.228.76) 
   - atlas.openmrs.org (149.165.228.78)
   - mavenrepo.openmrs.org(149.165.228.76)
@@ -112,10 +112,9 @@ _Note: swap is enabled, probably manually_
   - **CPU**: 4
   - **Memory**: 8GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 960
-
 
 ### yaounde.openmrs.org
+_Note: to be deleted_
 - **Hostname:** gw138.iu.xsede.org
 - **IPs:** 149.165.228.180
 - **OS:** Ubuntu 14.04 LTS
@@ -289,7 +288,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - Resources (Apache)
   - Atlas (Apache)
 - **DNS:**
-  - demo-stg.openmrs.org (149.165.228.73)
   - modules-stg.openmrs.org (149.165.228.75)
   - redirect-stg.openmrs.org (149.165.228.77)
   - resources-stg.openmrs.org (149.165.228.79)
@@ -300,7 +298,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 8GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 960
 
 ### douala.openmrs.org
 - **Hostname:** gw80.iu.xsede.org
@@ -311,12 +308,10 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - Nexus (Obsolete)
 - **DNS:**
   - wiki-stg.openmrs.org (149.165.228.69)
-  - mavenrepo-stg.openmrs.org (149.165.228.71) - Obsolete
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 480
 
 ### dimako.openmrs.org
 - **Hostname:** gw78.iu.xsede.org
@@ -330,7 +325,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 480
 
 
 ### djoum.openmrs.org
@@ -349,7 +343,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 4
   - **Memory**: 4GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 480
 
 
 # Development
@@ -367,7 +360,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 12GB
   - **Storage**: 64GB
-  - **Cost 1y DO**:
 
 ### uat01.openmrs.org
 - **Hostname:** gw152.iu.xsede.org
@@ -381,9 +373,9 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 64GB
-  - **Cost 1y DO**: 480
 
 ### uat02.openmrs.org
+_Note: to be deleted_
 - **Hostname:** gw122.iu.xsede.org
 - **IPs:** 149.165.228.120
 - **OS:** Ubuntu 14.04 LTS
@@ -394,7 +386,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 4
   - **Memory**: 4GB
   - **Storage**: 128GB
-  - **Cost 1y DO**: 480
 
 ### devtest00.openmrs.org
 - **Hostname:** gw89.iu.xsede.org
@@ -408,9 +399,9 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**:
   - **Memory**:
   - **Storage**:
-  - **Cost 1y DO**:
 
 ### devtest01.openmrs.org
+_Note: to be deleted_
 - **Hostname:** gw65.iu.xsede.org
 - **IPs:** 149.165.228.159
 - **OS:** Ubuntu 12.04 LTS
@@ -422,9 +413,9 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**:
   - **Memory**:
   - **Storage**:
-  - **Cost 1y DO**:
 
 ### devtest02.openmrs.org
+_Note: to be deleted_
 - **Hostname:** gw25.iu.xsede.org
 - **IPs:** 149.165.228.217
 - **OS:** Ubuntu 12.04 LTS
@@ -435,7 +426,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 50GB
-  - **Cost 1y DO**: 480
 
 ### devtest03.openmrs.org
 - **Hostname:** gw92.iu.xsede.org
@@ -449,7 +439,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 50GB
-  - **Cost 1y DO**: 480
 
 ### devtest04.openmrs.org
 - **Hostname:** gw123.iu.xsede.org
@@ -463,4 +452,3 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 50GB
-  - **Cost 1y DO**: 480
