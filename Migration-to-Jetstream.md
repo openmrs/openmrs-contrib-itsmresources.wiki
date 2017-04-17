@@ -29,6 +29,7 @@ Also, we are going to attempt to create the whole infrastructure as code using t
   - **om.rs**
   - **Chat bots**: from ndu and meetbot
   - **Wordpress blogs**: main site and blogs.openmrs.org
+  - **Platform test environments**
 
 ## Systems to deprecate maybe?
   - SVN
