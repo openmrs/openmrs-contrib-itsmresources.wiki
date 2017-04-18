@@ -13,8 +13,11 @@ dev04||OpenMRS development Testing
 Related to <https://wiki.openmrs.org/x/-oO8Bg>
 
 # Support for dockerised environments
+_Note: that all configuration is automated, so you should not install or modify any configuration on the machine itself._
+
 All applications/docker-compose files will be in `/root/docker`. 
-In order to see the logs, you can:
+
+In order to see the application logs, you can use docker-compose logs:
 ```
 $ cd /root/docker/modules-refapp
 $ docker-compose logs --tail 100 --follow
@@ -22,10 +25,10 @@ $ docker-compose logs --tail 100 --follow
 
 The preferable way to redeploy or reset any environment is following the builds described in <https://wiki.openmrs.org/x/-oO8Bg>. A deployment will create a `deploy.log` file inside the `/root/docker/<your-env>`. 
 
-Note that all configuration is automated, so you should not install or modify any configuration on the machine itself. 
+Most environments are configured to be reset/redeployed when a new image is deployed to dockerhub, using webhooks. 
 
 
-If docker daemon itself is unhealthy for any reason, you can restart it:
+If docker service on the host is unhealthy for any reason, you can restart it:
 ```
 $ docker ps
 $ systemctl restart docker
