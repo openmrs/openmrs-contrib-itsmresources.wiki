@@ -16,15 +16,16 @@ Related to <https://wiki.openmrs.org/x/-oO8Bg>
 All applications/docker-compose files will be in `/root/docker`. 
 In order to see the logs, you can:
 ```
-$ cd /root/docker/uat-refapp
+$ cd /root/docker/modules-refapp
 $ docker-compose logs --tail 100 --follow
 ```
 
 The preferable way to redeploy or reset any environment is following the builds described in <https://wiki.openmrs.org/x/-oO8Bg>. A deployment will create a `deploy.log` file inside the `/root/docker/<your-env>`. 
 
-Note that everything is automated, so you should not install or modify any configuration on the machine itself. 
+Note that all configuration is automated, so you should not install or modify any configuration on the machine itself. 
 
-If docker daemon is unhealthy, you can restart it:
+
+If docker daemon itself is unhealthy for any reason, you can restart it:
 ```
 $ docker ps
 $ systemctl restart docker
