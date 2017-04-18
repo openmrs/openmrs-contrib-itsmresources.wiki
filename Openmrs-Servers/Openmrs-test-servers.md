@@ -19,11 +19,14 @@ All applications/docker-compose files will be in `/root/docker`.
 
 In order to see the application logs, you can use docker-compose logs:
 ```
-$ cd /root/docker/modules-refapp
+$ cd /root/docker/<your-env>  # your-env being modules-refapp, for example
 $ docker-compose logs --tail 100 --follow
 ```
 
 The preferable way to redeploy or reset any environment is following the builds described in <https://wiki.openmrs.org/x/-oO8Bg>. A deployment will create a `deploy.log` file inside the `/root/docker/<your-env>`. 
+
+Manually, you can destroy and recreate the containers using ```deploy-compose <your-env>```
+
 
 Most environments are configured to be reset/redeployed when a new image is deployed to dockerhub, using webhooks. 
 
