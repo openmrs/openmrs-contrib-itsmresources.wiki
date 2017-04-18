@@ -113,20 +113,6 @@ _Note: swap is enabled, probably manually_
   - **Memory**: 8GB
   - **Storage**: 128GB
 
-### yaounde.openmrs.org
-_Note: to be deleted_
-- **Hostname:** gw138.iu.xsede.org
-- **IPs:** 149.165.228.180
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:**
-  - Rundeck (Soon)
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 4GB
-  - **Storage**: 128GB
-
 ## Digital Ocean
 
 ### elk.openmrs.org
@@ -374,19 +360,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**: 4GB
   - **Storage**: 64GB
 
-### uat02.openmrs.org
-_Note: to be deleted_
-- **Hostname:** gw122.iu.xsede.org
-- **IPs:** 149.165.228.120
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:** 
-  - OpenMRS - Test Environment
-- **DNS:** 
-- **Specifications**:
-  - **CPU**: 4
-  - **Memory**: 4GB
-  - **Storage**: 128GB
-
 ### devtest00.openmrs.org
 - **Hostname:** gw89.iu.xsede.org
 - **IPs:** 149.165.228.86
@@ -400,32 +373,6 @@ _Note: to be deleted_
   - **Memory**:
   - **Storage**:
 
-### devtest01.openmrs.org
-_Note: to be deleted_
-- **Hostname:** gw65.iu.xsede.org
-- **IPs:** 149.165.228.159
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS - Test Environment
-- **DNS:** 
-  - devtest01.openmrs.org
-- **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-
-### devtest02.openmrs.org
-_Note: to be deleted_
-- **Hostname:** gw25.iu.xsede.org
-- **IPs:** 149.165.228.217
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
-  - OpenMRS - Test Environment
-- **DNS:** 
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 4GB
-  - **Storage**: 50GB
 
 ### devtest03.openmrs.org
 - **Hostname:** gw92.iu.xsede.org
