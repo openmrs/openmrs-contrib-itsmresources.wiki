@@ -204,7 +204,7 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
 ## osuosl
 
 ### tiko.openmrs.org
-_Note: We don't have SSH access to that machine <https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html>_
+_Note: We have limited SSH to this machine <https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html>_
 - **Hostname:** openmrs.osuosl.org
 - **IPs:** 140.211.167.208 
 - **OS:** Centos 5.8 (!)
@@ -214,18 +214,18 @@ _Note: We don't have SSH access to that machine <https://munin.osuosl.org/osuosl
 - **DNS:**
   - svn.openmrs.org
 
-### tubah.openmrs.org
-_Note: We don't have SSH access to that machine <https://munin.osuosl.org/osuosl.org/openmrs-java.osuosl.org/index.html>_
-- **Hostname:** openmrs-java.osuosl.org
+### web1.openmrs.org
+_Note: We don't have SSH access to this machine, and it's shared_
+- **Hostname:** web1.osuosl.org
 - **IPs:** 140.211.167.209
 - **OS:** ?
 - **Applications:**
-  - ??????
+  - Planet
 - **DNS:**
-  - ??????
+  - planet.openmrs.org
 
 ### notes.openmrs.org
-_Note: We don't have SSH access to that machine, and it's shared_
+_Note: We don't have SSH access to this machine, and it's shared_
 - **Hostname:** etherpad-lite.osuosl.org
 - **IPs:** 140.211.15.8
 - **OS:** ?
