@@ -3,6 +3,7 @@
     - Include in project?
     - Include in Jetstream
   - Invite them to mediatemple
+  - Raise a support ticket in [OSUOSL](Provider-OSUOSL) to be added to OpenMRS group in LDAP
   - Include their email on relevant mailing lists
     - infrastructure
   - Make their GApps (as super admin)
