@@ -82,6 +82,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Guides/Floss](Cloud-Services-Guides)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
   - [Meeting notes/Etherpad](Service-Etherpad)
+  - [RSS/Planet](Service-Planet)
 - Software Licenses for developers
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Obsolete and unused services](Obsolete-Services)
