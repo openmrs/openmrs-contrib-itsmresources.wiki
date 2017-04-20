@@ -13,7 +13,7 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - None
 - **Specifications**:
   - **CPU**: 4 
-  - **Memory**: 4 GB
+  - **Memory**: 8 GB
   - **Storage**: 64 GB 
 
 ### bafoussam.openmrs.org
@@ -55,7 +55,7 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - None
 - **Specifications**:
   - **CPU**: 4
-  - **Memory**: 4GB
+  - **Memory**: 8GB
   - **Storage**: 64GB
 
 ### bamenda.openmrs.org
@@ -89,7 +89,7 @@ _Note: swap is enabled, probably manually_
   - ci.openmrs.org (149.165.228.60)
 - **Specifications**:
   - **CPU**: 2
-  - **Memory**: 4GB
+  - **Memory**: 8GB
   - **Storage**: 128GB
 
 ### batouri.openmrs.org
