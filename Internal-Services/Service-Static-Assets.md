@@ -13,6 +13,7 @@ Static resources, including javadoc API documentation, are hosted at [resources.
 
 - [The big removal](https://talk.openmrs.org/t/can-i-delete-these-files-from-resources/10245)
 - [/tools/implementationid](https://talk.openmrs.org/t/error-while-connecting-to-the-implementation-server-to-verify-implementation/11169)
+- [/eclipse](https://talk.openmrs.org/t/problems-installing-eclipse-plugins/10405)
 
 
 
