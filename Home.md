@@ -56,8 +56,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [ELK](Service-Elk)
   - [Quiz Grader](Service-quizgrader)
 - OpenMRS servers
-  - [Demo](Openmrs-demo-server)
-  - [Dev, QA, UAT](Openmrs-test-servers)
+  - [Demo,Dev, QA, UAT](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
 - External/Cloud Services
   - [Maven Repository/Artifactory](Cloud-Services-Artifactory)
