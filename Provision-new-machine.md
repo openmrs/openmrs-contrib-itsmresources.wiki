@@ -1,9 +1,6 @@
-- Provision in JetStream
-- Add a new user/sudoers access
-- Add DNS entry in our DNS server
-- Fix DNS (/etc/resolv.conf)
+- Provision in Jetstream (using terraform? <https://issues.openmrs.org/browse/ITSM-4006>)
+- Verify DNS is working inside machine (/etc/resolv.conf)
 - Add vars file in ansible
-- Run ansible-playbook -i inventories/production -l <machine>.openmrs.org update.yml
 - Run ansible-playbook -i inventories/production -l <machine>.openmrs.org site.yaml
 - Add monitoring in pingdom
 - Add machine to [Server inventory](Server Inventory)
