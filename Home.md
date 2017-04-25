@@ -49,7 +49,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
     - [Whitelisting IP addresses](Whitelist-IP)
-  - [Static assets and redirects](Service-Static-Assets) (yourls as om.rs)
+  - [Static assets](Service-Static-Assets)
   - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
