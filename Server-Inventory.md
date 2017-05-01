@@ -243,10 +243,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 - **OS:** 
 - **Applications:**
   - Wordpress (website)
-- **Specifications**:
-  - **CPU**: 
-  - **Memory**: 
-  - **Storage**: 
 
 
 ### blogs.openmrs.org
@@ -254,11 +250,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 - **IPS:** 
 - **OS:** 
 - **Applications:**
-  - 
-- **Specifications**:
-  - **CPU**: 
-  - **Memory**: 
-  - **Storage**: 
+  - Wordpress (blogs)
 
 
 # Staging
