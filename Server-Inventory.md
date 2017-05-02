@@ -280,7 +280,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 ### douala.openmrs.org
 - **Hostname:** gw80.iu.xsede.org
 - **IPs:** 149.165.228.45
-- **OS:** Ubuntu 12.04 LTS
+- **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Confluence
   - Nexus (Obsolete)
