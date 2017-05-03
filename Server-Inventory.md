@@ -201,6 +201,20 @@ _Note: This is a docker host, and it's completely created by ansible. Swap was e
   - **Memory**: 4GB
   - **Storage**: 20GB
 
+### watamu.openmrs.org
+_Note: This is a docker host, and it's completely created by ansible. Infra was created by terraform_ 
+- **Hostname:** watamu
+- **IPS:** 129.114.104.70
+- **OS:** Ubuntu 16.04 LTS
+- **DNS:**
+  - addons.openmrs.org
+- **Applications:**
+  - Addons (soon to replace modulus)
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
+
 ## osuosl
 
 ### tiko.openmrs.org
