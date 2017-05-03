@@ -176,20 +176,6 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **Storage**: 60GB
   - **Cost 1y DO**: 1920
 
-### lamu.openmrs.org
-_Note: This is a docker host, and it's completely created by ansible. Swap was enabled manually following <https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04>_ 
-- **Hostname:** lamu
-- **IPS:** 129.114.18.89
-- **OS:** Ubuntu 16.04 LTS
-- **DNS:**
-  - addons-stg.openmrs.org
-- **Applications:**
-  - Addons-stg (soon to replace modulus)
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 4GB
-  - **Storage**: 20GB
-
 ### thika.openmrs.org
 - **Hostname:** thika.openmrs.org
 - **IPs:** 129.114.17.59
@@ -336,6 +322,21 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**: 4GB
   - **Storage**: 128GB
 
+## Jetstream
+
+### lamu.openmrs.org
+_Note: This is a docker host, and it's completely created by ansible. Swap was enabled manually following <https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04>_ 
+- **Hostname:** lamu
+- **IPS:** 129.114.18.89
+- **OS:** Ubuntu 16.04 LTS
+- **DNS:**
+  - addons-stg.openmrs.org
+- **Applications:**
+  - Addons-stg (soon to replace modulus)
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
 
 # Development
 ## XSEDE
