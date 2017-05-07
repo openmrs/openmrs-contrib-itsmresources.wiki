@@ -1,5 +1,6 @@
 # Hosted by
-<https://something>
+<https://app.status.io/login>
+<http://status.openmrs.org/>
 
 # Description of the service
 
