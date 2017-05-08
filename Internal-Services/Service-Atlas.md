@@ -9,6 +9,9 @@ No license (in-house).
 Displays locations of Openmrs-related servers.
 In-house made product, check <https://github.com/search?q=org%3Aopenmrs+atlas>
 
+Setup and installation is on the README file. 
+Relies on phantomjs (and cron task) to work. 
+
 # How to access it
   - <https://atlas.openmrs.org>
   - <https://atlas-stg.openmrs.org>
