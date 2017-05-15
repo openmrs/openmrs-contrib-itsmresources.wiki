@@ -49,144 +49,17 @@ The Jetstream team provides 24/7 support of cloud services. E-mail help@xsede.or
 
 ## Working with Jetstream resources
 
-### Terraform
-Follow instructions in <https://github.com/openmrs/openmrs-contrib-itsm-terraform>
-
-### CLI
-The following assume you have the CLI client properly configured and you have installed your public key under your username.
-
-#### Listing Servers
-
-```bash
-$ iu ;# type "iu" or "tacc" first to specify the site to use
-$ nova list
-```
-
-#### Creating a New Server
-
-```bash
-$ iu ;# type "iu" or "tacc" first to specify which site to use
-$ nova boot ${OS_PROJECT_NAME}-servername \
-    --flavor m1.small \
-    --image 87e08a17-eae2-4ce4-9051-c561d9a54bde \
-    --key-name your-username \
-    --security-groups global-ssh \
-    --nic net-name=${OS_PROJECT_NAME}-openmrs-net
-```
-
-#### Assigning an IP address
-
-```bash
-$ nova floating-ip-create public
-$ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
-```
-
-#### Opening HTTP access
-
-All ports are blocked by default in Jetstream. The `global-ssh` secgroup opens port 22 and is included in the server creation command above. In order for the server to be accessible on the web (ports 80 and 443), you must add secgroup `global-web` to the new server.
-
-```bash
-$ nova add-secgroup ${OS_PROJECT_NAME}-severname global-web
-```
-
-#### Server management
-
-```bash
-$ nova reboot ${OS_PROJECT_NAME}-servername
-$ nova suspend ${OS_PROJECT_NAME}-servername
-$ nova stop ${OS_PROJECT_NAME}-servername
-```
-
-#### Delete a server
-
-> Use this delete command with extreme caution. There is no
-> confirmation and it is not reversible! Once you hit the
-> enter key, the server will be gone for good.
-
-```bash
-$ nova delete ${OS_PROJECT_NAME}-servername
-```
-
-
-### Jetstream API
-
-#### Getting Started
-
-While you're free to set up an OpenStack client natively, Burke has created a Docker-based tool that allows you to skip that step. Start by confirming that recent versions of git, docker, and docker-compose are installed on your machine:
-
-```bash
-$ git --version && docker --version && docker-compose --version
-git version 2.9.3 (Apple Git-75)
-Docker version 1.12.3, build 6b644ec
-docker-compose version 1.8.1, build 878cff1
-```
-
-If you don't have git installed on your machine, you probably shouldn't be reading this document. :wink: If you don't have docker or docker-compose installed, go to [Docker.com](https://www.docker.com) and follow the install instructions for your OS to get both installed and working in your environment. Then you can clone Burke's Jetstream API CLI tool and run it:
-
-```bash
-$ git clone https://github.com/bmamlin/jetstream-api-cli.git
-$ cd jetstream-api-cli
-$ cp jetstream.env.sample jetstream.env ;# edit jetstream.env settings
-$ ./cli.sh
-```
-
-Before you can successfully use the API, you will need to configure
-the settings in a `jetstream.env` file. The parts you will need to
-provide are:
-
-* project-name = **TG-ASC160035**
-* username = your TACC portal username (probably same as XSEDE portal)
-* password = your TACC portal password (NOT your XSEDE password)
-* auth-url for IU = you'll need to get this from someone on the infra team who already has access
-* auth-url for TACC = you'll need to get this from someone on the infra team who already has access
-* default-auth-url = set this to the auth-url for IU
-
-> The Jetstream team has asked that the Auth URLs for the Jetstream
-> APIs not be shared publicly, so they should not be posted in public
-> chats (IRC or Telegram) or put into any website contact out of
-> respect for their request. Sharing amongst our team is no problem.
-> You can get these API urls from anyone on the infra team who has
-> them.
-
-If you have the APIs properly configured, you can confirm it by listing the servers at each site:
-
-```bash
-$ iu
-OpenStack pointing to IU
-$ nova list
-+-----------------------...
-| List of servers at IU ...
-+-----------------------...
-
-$ tacc
-OpenStack pointing to TACC
-$ nova list
-+-------------------------...
-| List of servers at TACC ...
-+-------------------------...
-```
-
-If you get errors instead of a list of servers, then you probably don't have your `jetstream.env` settings configured properly.
-
-#### Using the OpenStack API
-
-Most of this comes from the Jetstream Wiki's [OpenStack command line](https://iujetstream.atlassian.net/wiki/x/AgAkAg) page. Here are some general tidbits you should know when using the API:
-
-* In Jetstream, **all server ports are closed by default**. While our ansible scripts may run [UFW](https://wiki.ubuntu.com/UncomplicatedFirewall), it's redundant in Jetstream, since only ports specifically opened via the Jetstream API will be publicly accessible.
 * Within Jetstream, **all server names should be in the form `${OS_PROJECT_NAME}-servername`** by Jetstream convention. For OpenMRS, we have used city names from Cameroon and Kenya for most of our server names.
 * All OpenStack **commands work against _either_ IU or TACC, depending on which API is selected**. Burke's CLI tool provides convenient aliases, so you can switch between APIs by simply typing `iu` or `tacc` at the command line. When you issue API commands, you will only see and affect resources within that site.
 
-> Burke has already created security groups, networks, subnets,
-> and routers at both IU and TACC for OpenMRS.
+### Terraform
+To create permanent machines, follow instructions in <https://github.com/openmrs/openmrs-contrib-itsm-terraform>
 
-##### Adding your Public Key
+### CLI
+Follow [Provider Jetstream - CLI](Provider-Jetstream---CLI)
 
-The easiest way to add your public key is to start up the CLI manually (instead of the cli.sh script) to add a volume to your public key so you can reference it directly. This only needs to be done once. Assuming you've already run the CLI tool and it created a docker image (seen via `docker images` command) named `jetstreamapicli_cli` and your public key is in `~/.ssh/id_rsa.pub` on your local machine, then you could do this:
-
-```bash
-$ docker run --rm -it -v ~/.ssh:/root/.ssh:ro jetstreamapicli_cli bash
-$ nova keypair-add --pub-key /root/.ssh/id_rsa.pub your-username
-```
+### Jetstream API
+Follow [Provider Jetstream - API](Provider-Jetstream---API)
 
 ### VM Sizes
 
