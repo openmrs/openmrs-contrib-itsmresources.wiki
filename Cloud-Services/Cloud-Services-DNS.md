@@ -7,3 +7,5 @@ DNS.
 
 # How to access it
 Credentials in LP. 
+
+DNS entries can also be created by [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform)
