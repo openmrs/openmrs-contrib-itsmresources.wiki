@@ -1,5 +1,16 @@
 The following assume you have the CLI client properly configured and you have installed your public key under your username.
 
+
+##### Adding your Public Key
+
+The easiest way to add your public key is to start up the CLI manually (instead of the cli.sh script) to add a volume to your public key so you can reference it directly. This only needs to be done once. Assuming you've already run the CLI tool and it created a docker image (seen via `docker images` command) named `jetstreamapicli_cli` and your public key is in `~/.ssh/id_rsa.pub` on your local machine, then you could do this:
+
+```bash
+$ docker run --rm -it -v ~/.ssh:/root/.ssh:ro jetstreamapicli_cli bash
+$ nova keypair-add --pub-key /root/.ssh/id_rsa.pub your-username
+```
+
+
 #### Listing Servers
 
 ```bash
