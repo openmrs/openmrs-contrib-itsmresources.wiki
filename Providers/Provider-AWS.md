@@ -27,7 +27,7 @@ Make sure to either rotate the keys frequently OR keep the user restricted at al
 
 
 ## Creating resources
-AWS infra should be totally maintaned by [cloudformation](../tree/master/cloudformation)
+AWS infra should be totally maintaned by [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform)
 (no changes should be done manually on AWS console).
 
 Details about backups can be found in [Backups strategy](Backups-Strategy)
