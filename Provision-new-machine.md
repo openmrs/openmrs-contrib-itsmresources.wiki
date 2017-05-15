@@ -1,4 +1,4 @@
-- Provision in Jetstream (using terraform? <https://issues.openmrs.org/browse/ITSM-4006>)
+- Provision in Jetstream (using terraform: <https://issues.openmrs.org/browse/ITSM-4006>)
 - Verify DNS is working inside machine (/etc/resolv.conf)
 - Add vars file in ansible
 - Run ansible-playbook -i inventories/production -l <machine>.openmrs.org site.yaml
