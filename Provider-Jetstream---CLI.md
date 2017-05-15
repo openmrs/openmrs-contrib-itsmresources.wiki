@@ -1,3 +1,4 @@
+The following assume you have the CLI client properly configured and you have installed your public key under your username.
 
 #### Listing Servers
 
