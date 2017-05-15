@@ -9,7 +9,6 @@ No costs.
 
 OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the Jetstream team. We are in the process of migrating OpenMRS services from IU XSEDE and other sites into Jetstream.
 
-* [OpenStack](https://www.openstack.org)-based environment for managing virtual machines and cloud resources.
 * [Terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform)
 * The Jetstream web interface is used for ephemeral (short-term) services. Since we are almost exclusively using persistent servers, all interaction with Jetstream is via their API.
 * Burke has created a Docker-based [CLI (command line client) tool](https://github.com/bmamlin/jetstream-api-cli) that simplifies API access and allows you to run the CLI with only Docker installed natively.
@@ -62,7 +61,6 @@ Follow [Provider Jetstream - CLI](Provider-Jetstream---CLI)
 Follow [Provider Jetstream - API](Provider-Jetstream---API)
 
 ### VM Sizes
-
 Sizes from the [Jetstream wiki](https://iujetstream.atlassian.net/wiki/x/G4AKAQ):
 
 Name    | CPUs |  RAM   |  Disk
@@ -79,3 +77,4 @@ When creating new servers, default to Small size unless there are specific requi
 ## Resources
 
 * [Jetstream Wiki](https://iujetstream.atlassian.net/wiki/display/JWT/Jetstream+Public+Wiki)
+* [OpenStack](https://www.openstack.org)-based environment for managing virtual machines and cloud resources.
