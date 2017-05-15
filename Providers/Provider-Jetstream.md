@@ -10,6 +10,7 @@ No costs.
 OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the Jetstream team. We are in the process of migrating OpenMRS services from IU XSEDE and other sites into Jetstream.
 
 * [OpenStack](https://www.openstack.org)-based environment for managing virtual machines and cloud resources.
+* [Terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform)
 * The Jetstream web interface is used for ephemeral (short-term) services. Since we are almost exclusively using persistent servers, all interaction with Jetstream is via their API.
 * Burke has created a Docker-based [CLI (command line client) tool](https://github.com/bmamlin/jetstream-api-cli) that simplifies API access and allows you to run the CLI with only Docker installed natively.
 
@@ -24,67 +25,8 @@ Access requires that you have an IU XSEDE account, have been added to the OpenMR
 * Cha'gara
 * Ryan
 
-## Working with Jetstream resources
 
-The following assume you have the CLI client properly configured and you have installed your public key under your username.
-
-### Listing Servers
-
-```bash
-$ iu ;# type "iu" or "tacc" first to specify the site to use
-$ nova list
-```
-
-### Creating a New Server
-
-```bash
-$ iu ;# type "iu" or "tacc" first to specify which site to use
-$ nova boot ${OS_PROJECT_NAME}-servername \
-    --flavor m1.small \
-    --image 87e08a17-eae2-4ce4-9051-c561d9a54bde \
-    --key-name your-username \
-    --security-groups global-ssh \
-    --nic net-name=${OS_PROJECT_NAME}-openmrs-net
-```
-
-### Assigning an IP address
-
-```bash
-$ nova floating-ip-create public
-$ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
-```
-
-### Opening HTTP access
-
-All ports are blocked by default in Jetstream. The `global-ssh` secgroup opens port 22 and is included in the server creation command above. In order for the server to be accessible on the web (ports 80 and 443), you must add secgroup `global-web` to the new server.
-
-```bash
-$ nova add-secgroup ${OS_PROJECT_NAME}-severname global-web
-```
-
-### Server management
-
-```bash
-$ nova reboot ${OS_PROJECT_NAME}-servername
-$ nova suspend ${OS_PROJECT_NAME}-servername
-$ nova stop ${OS_PROJECT_NAME}-servername
-```
-
-### Delete a server
-
-> Use this delete command with extreme caution. There is no
-> confirmation and it is not reversible! Once you hit the
-> enter key, the server will be gone for good.
-
-```bash
-$ nova delete ${OS_PROJECT_NAME}-servername
-```
-
-## Support
-
-The Jetstream team provides 24/7 support of cloud services. E-mail help@xsede.org with any issues, identifying yourself as a member of the OpenMRS team (Project TG-ASC160035).
-
-## Enrolling in Jetstream
+### Enrolling in Jetstream
 
 If you have spoken with the infra team and we have agreed that you need Jetstream access, begin by signing up for an XSEDE User Portal account. In order to be granted Jetstream access (the ability to spin up VMs), you need to have one of these accounts. Browse to the [XSEDE User Portal account creation page](https://www.xsede.org/web/xup/my-xsede?p_p_id=58&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_58_struts_action=%2Flogin%2Fcreate_account), enter your information (tips for specific fields below), and submit.
 
@@ -100,9 +42,75 @@ Once your account at XSEDE has been added to the project, you will need to make 
 
 Once you have TACC credentials, you can use Jetstream's OpenStack API. Refer to the next section of this document on API usage.
 
-## Jetstream API
 
-### Getting Started
+## Support
+
+The Jetstream team provides 24/7 support of cloud services. E-mail help@xsede.org with any issues, identifying yourself as a member of the OpenMRS team (Project TG-ASC160035).
+
+## Working with Jetstream resources
+
+### Terraform
+Follow instructions in <https://github.com/openmrs/openmrs-contrib-itsm-terraform>
+
+### CLI
+The following assume you have the CLI client properly configured and you have installed your public key under your username.
+
+#### Listing Servers
+
+```bash
+$ iu ;# type "iu" or "tacc" first to specify the site to use
+$ nova list
+```
+
+#### Creating a New Server
+
+```bash
+$ iu ;# type "iu" or "tacc" first to specify which site to use
+$ nova boot ${OS_PROJECT_NAME}-servername \
+    --flavor m1.small \
+    --image 87e08a17-eae2-4ce4-9051-c561d9a54bde \
+    --key-name your-username \
+    --security-groups global-ssh \
+    --nic net-name=${OS_PROJECT_NAME}-openmrs-net
+```
+
+#### Assigning an IP address
+
+```bash
+$ nova floating-ip-create public
+$ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
+```
+
+#### Opening HTTP access
+
+All ports are blocked by default in Jetstream. The `global-ssh` secgroup opens port 22 and is included in the server creation command above. In order for the server to be accessible on the web (ports 80 and 443), you must add secgroup `global-web` to the new server.
+
+```bash
+$ nova add-secgroup ${OS_PROJECT_NAME}-severname global-web
+```
+
+#### Server management
+
+```bash
+$ nova reboot ${OS_PROJECT_NAME}-servername
+$ nova suspend ${OS_PROJECT_NAME}-servername
+$ nova stop ${OS_PROJECT_NAME}-servername
+```
+
+#### Delete a server
+
+> Use this delete command with extreme caution. There is no
+> confirmation and it is not reversible! Once you hit the
+> enter key, the server will be gone for good.
+
+```bash
+$ nova delete ${OS_PROJECT_NAME}-servername
+```
+
+
+### Jetstream API
+
+#### Getting Started
 
 While you're free to set up an OpenStack client natively, Burke has created a Docker-based tool that allows you to skip that step. Start by confirming that recent versions of git, docker, and docker-compose are installed on your machine:
 
@@ -160,7 +168,7 @@ $ nova list
 
 If you get errors instead of a list of servers, then you probably don't have your `jetstream.env` settings configured properly.
 
-### Using the OpenStack API
+#### Using the OpenStack API
 
 Most of this comes from the Jetstream Wiki's [OpenStack command line](https://iujetstream.atlassian.net/wiki/x/AgAkAg) page. Here are some general tidbits you should know when using the API:
 
@@ -171,7 +179,7 @@ Most of this comes from the Jetstream Wiki's [OpenStack command line](https://iu
 > Burke has already created security groups, networks, subnets,
 > and routers at both IU and TACC for OpenMRS.
 
-#### Adding your Public Key
+##### Adding your Public Key
 
 The easiest way to add your public key is to start up the CLI manually (instead of the cli.sh script) to add a volume to your public key so you can reference it directly. This only needs to be done once. Assuming you've already run the CLI tool and it created a docker image (seen via `docker images` command) named `jetstreamapicli_cli` and your public key is in `~/.ssh/id_rsa.pub` on your local machine, then you could do this:
 
@@ -180,7 +188,7 @@ $ docker run --rm -it -v ~/.ssh:/root/.ssh:ro jetstreamapicli_cli bash
 $ nova keypair-add --pub-key /root/.ssh/id_rsa.pub your-username
 ```
 
-## VM Sizes
+### VM Sizes
 
 Sizes from the [Jetstream wiki](https://iujetstream.atlassian.net/wiki/x/G4AKAQ):
 
