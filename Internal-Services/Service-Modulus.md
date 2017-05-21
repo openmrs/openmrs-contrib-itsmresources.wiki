@@ -26,3 +26,15 @@ Via bamboo deployments:
 
 # Logs location
 - /var/log/tomcat7/catalina.out
+
+# How to manually make someone a maintainer of a module
+
+Since this feature is broken in the UI, and we're going away from this application, you may want to do this manually.
+
+1. ssh modules.openmrs.org
+2. ssh -u root -p
+    - this password is available in the ITSM team lastpass
+3. To find the primary key of the module you want to modify, go through the modulus UI and get it from the URI of the show module page
+    - e.g. https://modules.openmrs.org/#/show/207/openmrs-fhir-module => 207
+4. To find the primary key of the user you want to make a maintainer, `select id from user where username = 'darius';`
+5. `insert into module_user (module_maintainers_id, user_id) values (:module_pk, :user_pk_);`
