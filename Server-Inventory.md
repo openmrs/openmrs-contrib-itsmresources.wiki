@@ -325,7 +325,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 ## Jetstream
 
 ### lamu.openmrs.org
-_Note: This is a docker host, and it's completely created by ansible. Swap was enabled manually following <https://www.digitalocean.com/community/tutorials/how-to-add-swap-space-on-ubuntu-16-04>_ 
+_Note: This is a docker host, and it's completely created by ansible. _ 
 - **Hostname:** lamu
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
