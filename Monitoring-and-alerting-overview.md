@@ -1,5 +1,5 @@
-We do have accounts in pageduty, which will alert whoever is on-call. 
+Our main internal monitoring is based on [Datadog](Cloud-Services-Monitoring). This will have all the details when machines are down, running out of disk, memory or CPU. It will be sent by infrastructure email. 
 
-Pageduty can be triggered by critical tickets on helpdesk, pingdom alerts or some new relic alerts (we just have two machines there). 
+[Pingdom](Cloud-Services-Alerting) have HTTP checks on public services. Pingdom will also create tickets in helpdesk. 
 
-Pingdom will also create tickets in helpdesk. 
+We do have accounts in pageduty, which will alert whoever is on-call. Pageduty can be triggered by critical tickets on helpdesk, pingdom alerts. 
