@@ -3,3 +3,5 @@ Our main internal monitoring is based on [Datadog](Cloud-Services-Monitoring). T
 [Pingdom](Cloud-Services-Alerting) have HTTP checks on public services. Pingdom will also create tickets in helpdesk. 
 
 We do have accounts in pageduty, which will alert whoever is on-call. Pageduty can be triggered by critical tickets on helpdesk, pingdom alerts. 
+
+We also have a [dashboard](Cloud-Services-Status) with the status of our infrastructure, with data coming from pingdom. 
