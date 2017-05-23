@@ -21,7 +21,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Scheduling an outage](Scheduling-an-outage)
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
   - [Grant admin](Grant-Admin)
-  - [Move IP](Move-IP)
   - [Reset password of a user](Reset-User's-password)
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
@@ -86,4 +85,5 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - [Obsolete and unused services](Obsolete-Services)
   - [Changing "IT on call"](Changing-IT-on-Call)
+  - [Move IP in XSEDE](Move-IP)
   - [Maven repository/Nexus](Service-Nexus)
