@@ -1,6 +1,4 @@
-- Provision in Jetstream (using terraform: <https://issues.openmrs.org/browse/ITSM-4006>)
-- Verify DNS is working inside machine (/etc/resolv.conf)
-- Add vars file in ansible
-- Run ansible-playbook -i inventories/production -l <machine>.openmrs.org site.yaml
-- Add monitoring in pingdom
+- Add machine to inventory and create var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible)
+- Use [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) to provision new machine and run ansible. Use `./build create <machine>` to start new terraform stack
+- Add monitoring in pingdom if necessary
 - Add machine to [Server inventory](Server Inventory)
