@@ -33,7 +33,7 @@ $ nova boot ${OS_PROJECT_NAME}-servername \
 #### Assigning an IP address
 
 ```bash
-$ nova floating-ip-create public
+$ neutron floatingip-create public
 $ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
 ```
 
