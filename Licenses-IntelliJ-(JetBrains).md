@@ -58,9 +58,9 @@ The following represents the canned text used within Desk.com for granting Intel
 > 
 > Available support resources:
 > http://www.jetbrains.com/support/
-
->Technical support contact:
->http://intellij-support.jetbrains.com/
+> 
+> Technical support contact:
+> http://intellij-support.jetbrains.com/
 
 ## Obtaining Additional Licenses from IntelliJ
 
