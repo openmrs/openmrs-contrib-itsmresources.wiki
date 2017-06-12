@@ -17,7 +17,7 @@ No costs.
 
 ### Criteria to receive OpenMRS IntelliJ License
 
-* Developer Stage /dev/2 or above<sup>&dagger;</sup>
+* Developer Stage `/dev/2` or above<sup>&dagger;</sup>
 * Longstanding contributor (active in community >3 months)
 * Use or plan to use IntelliJ IDEA for OpenMRS development (contributions to our open source community)
 
@@ -30,7 +30,7 @@ No costs.
 ## How to Grant License
 This may look relatively complicated, but it’s actually pretty easy. The steps are outlined in detail to help you during your first time. You’ll quickly find that you do not need these instructions to create a new IntelliJ IDEA invitation link and paste it into the canned response within a Desk.com case.
 
-If a developer is /dev/2 or above (demonstrated JIRA contributions), has been contributing to OpenMRS more than three months, and are using (or plan to use) IntelliJ IDEA for OpenMRS development (contributions to our open source community), then:
+If a developer is `/dev/2` or above (demonstrated JIRA contributions), has been contributing to OpenMRS more than three months, and are using (or plan to use) IntelliJ IDEA for OpenMRS development (contributions to our open source community), then:
  - Start at Desk.com, viewing the request for the license within the help desk
  - In another tab/window, browse to https://account.jetbrains.com, login as yourself, and navigate to `OpenMRS > Invitations`
  - Click the “Create Invitation” button
