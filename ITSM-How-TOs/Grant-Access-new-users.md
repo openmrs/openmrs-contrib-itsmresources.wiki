@@ -5,7 +5,8 @@ In an effort to reduce spam, we are now requiring new users to request jira/conf
 - Groups for JIRA: `jira-trunk-developer` and `jira-users`.
 
 
-_NOTE: do _not_ click on Groups. It will bring node down_
+_NOTE: do _not_ click on Groups. It will bring the application down_
+
 To add all you need to do is update [formage](https://id.openmrs.org/panel/model/user/), our user management system for ID Dashboard.
   - Go to https://id.openmrs.org/panel/model/user  and log in (you will need to do this twice).
   - Enter the user’s OpenMRS ID into the search box
