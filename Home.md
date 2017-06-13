@@ -20,6 +20,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Changing On-call](Changing-on-call)
   - [Scheduling an outage](Scheduling-an-outage)
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
+  - [Create new user (if ID doesn't work)](Create-new-user)
   - [Grant admin](Grant-Admin)
   - [Reset password of a user](Reset-User's-password)
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
