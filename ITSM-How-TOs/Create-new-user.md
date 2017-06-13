@@ -7,6 +7,8 @@ You'll need to fill all fields (note the email list one!)
 ![](images/create-user_1.png)
 ![](images/create-user_2.png)
 
+Chances are it's going to timeout several times. Just keep retrying, it will eventually work. 
+
 On the password field, you can add the new password in clear text and save. It will automatically hash and save it. Ask the user to change the password as soon as possible. 
 
 
