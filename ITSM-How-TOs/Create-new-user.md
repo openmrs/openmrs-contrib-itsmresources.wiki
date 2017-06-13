@@ -5,7 +5,7 @@ _NOTE: do _not_ click on Groups. It will bring the application down_
 ![](images/create-user_1.png)
 ![](images/create-user_2.png)
 
-On the password field, you can add the new password in clear text and save. It will automatically hash and save it.
+On the password field, you can add the new password in clear text and save. It will automatically hash and save it. Ask the user to change the password as soon as possible. 
 
 
 Alternatively, you can also duplicate another user. 
