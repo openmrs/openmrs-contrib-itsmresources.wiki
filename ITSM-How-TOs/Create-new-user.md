@@ -2,6 +2,8 @@ Go to <https://id.openmrs.org/panel/model/user> and choose 'New item'
 
 _NOTE: do _not_ click on Groups. It will bring the application down_
 
+
+You'll need to fill all fields (note the email one!)
 ![](images/create-user_1.png)
 ![](images/create-user_2.png)
 
