@@ -7,7 +7,7 @@
   - Include their email on relevant mailing lists
     - infrastructure
   - Make their GApps (as super admin)
-  - Grant access to helpdesk
+  - Grant access to helpdesk (Burke, Pascal, Suranga and Jeffrey can do that)
   - Grant access to Lastpass creds
   - Access to wordpress
   - Included in itsm group in github (access to ITSM and bamboo-agent repositories)
