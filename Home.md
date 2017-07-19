@@ -23,7 +23,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Create new user (if ID doesn't work)](Create-new-user)
   - [Reset password of a user](Reset-User's-password)
   - [Grant admin to a user](Grant-Admin)
-  - [Grant access to Bamboo](Grant-Bamboo-Acess)
+  - [Grant access to Bamboo](Grant-Bamboo-Access)
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
   - [New ITSM member](Including-a-new-ITSM-member)
