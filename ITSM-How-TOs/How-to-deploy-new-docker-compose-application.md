@@ -4,7 +4,7 @@
 ## Infra team
 
   - Approve and merge pull request
-  - Using ansible vault, create a `.env` file overriding every necessary credentials. Use randomly generated strings with at least 30 chars. 
+  - Using ansible vault, create a `.env` file overriding every necessary credentials. Use randomly generated strings with at least 30 chars. `ansible-vault encrypt .env` (vault shared passphrase in in lastpass).
 
   - Choose an existing or create a docker host. 
     - It should have `docker`, `web` groups available.  
