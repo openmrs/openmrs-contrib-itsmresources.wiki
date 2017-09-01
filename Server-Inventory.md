@@ -113,6 +113,7 @@ _Note: swap is enabled, probably manually_
   - **Memory**: 8GB
   - **Storage**: 128GB
 
+
 ## Digital Ocean
 
 ### elk.openmrs.org
@@ -175,6 +176,22 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **Memory**: 16GB
   - **Storage**: 60GB
   - **Cost 1y DO**: 1920
+
+### nairobi.openmrs.org
+- **Hostname:** nairobi.openmrs.org
+- **IPs:** 149.165.168.85
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - OCL api
+  - OCL web
+- **DNS**:
+  - ocl.openmrs.org
+  - ocl-apu.openmrs.org
+- **Specifications**:
+  - **CPU**: 6
+  - **Memory**: 16GB
+  - **Storage**: 60GB
+  - **Data Storage**: 60GB
 
 ### thika.openmrs.org
 - **Hostname:** thika.openmrs.org
@@ -338,6 +355,22 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
   - **Memory**: 4GB
   - **Storage**: 20GB
 
+### nakuru.openmrs.org
+- **Hostname:** nakuru.openmrs.org
+- **IPs:** 149.165.157.84
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - OCL api
+  - OCL web
+- **DNS**:
+  - ocl-stg.openmrs.org
+  - oclapi-stg.openmrs.org
+- **Specifications**:
+  - **CPU**: 6
+  - **Memory**: 16GB
+  - **Storage**: 60GB
+  - **Data Storage**: 60GB
+
 # Development
 ## XSEDE
 
@@ -406,3 +439,19 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 50GB
+
+### narok.openmrs.org
+- **Hostname:** nakuru.openmrs.org
+- **IPs:** 149.165.157.171
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - OCL api
+  - OCL web
+- **DNS**:
+  - ocl-qa.openmrs.org
+  - oclapi-qa.openmrs.org
+- **Specifications**:
+  - **CPU**: 6
+  - **Memory**: 16GB
+  - **Storage**: 60GB
+  - **Data Storage**: 20GB
