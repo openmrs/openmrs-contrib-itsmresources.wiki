@@ -186,7 +186,7 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - OCL web
 - **DNS**:
   - ocl.openmrs.org
-  - ocl-apu.openmrs.org
+  - oclapi.openmrs.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
