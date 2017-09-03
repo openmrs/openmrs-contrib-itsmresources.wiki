@@ -6,7 +6,7 @@ _Documentation here is private, and should be used for docs we need if our syste
 
 _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans, outage register and any public documentation._
 
-- [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
+
 - [Backups strategy](Backups-Strategy)
 - [Disaster recovery plan](Disaster-recovery-plan)
 - [Migration to Jetstream](Migration-to-Jetstream)
@@ -25,10 +25,12 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Grant admin to a user](Grant-Admin)
   - [Grant access to Bamboo](Grant-Bamboo-Access)
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
+  - [How to debug docker-compose application](How-to-debug-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
   - [New ITSM member](Including-a-new-ITSM-member)
   - [Notify new OpenMRS release](New-OpenMRS-release)
   - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
+  - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
