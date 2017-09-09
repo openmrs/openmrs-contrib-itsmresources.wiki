@@ -116,19 +116,6 @@ _Note: swap is enabled, probably manually_
 
 ## Digital Ocean
 
-### elk.openmrs.org
-- **Hostname:** elk.openmrs.org
-- **IPs:** 104.236.5.112 
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:**
-  - ELK stack
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 1GB
-  - **Storage**: 40GB
-
 ### ndu.openmrs.org
 - **Hostname:** ndu.openmrs.org
 - **IPs:** 104.236.202.124
