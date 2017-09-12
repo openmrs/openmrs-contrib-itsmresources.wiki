@@ -427,6 +427,8 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
   - **Memory**: 4GB
   - **Storage**: 50GB
 
+## Jetstream
+
 ### narok.openmrs.org
 - **Hostname:** nakuru.openmrs.org
 - **IPs:** 149.165.157.171
