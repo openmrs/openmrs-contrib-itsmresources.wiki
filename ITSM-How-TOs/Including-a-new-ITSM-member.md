@@ -1,7 +1,5 @@
   - Ask them to join telegram chat <https://om.rs/infra>
-  - Ask them to register on XSEDE portal
-    - Include in project?
-    - Include in Jetstream
+  - Ask them to register on [XSEDE portal and TACC](Provider-Jetstream)
   - Invite them to mediatemple
   - Raise a support ticket in [OSUOSL](Provider-OSUOSL) to be added to OpenMRS group in LDAP
   - Include their email on relevant mailing lists
