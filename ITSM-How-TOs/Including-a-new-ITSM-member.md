@@ -10,6 +10,7 @@
   - Access to wordpress
   - Included in itsm group in github (access to ITSM and bamboo-agent repositories)
   - Deploy their SSH key to relevant servers
+  - Add their GPG pub key to terraform and ansible repositories
   - Add their user to AWS
   - Add them to talk admin
   - Add the following groups in formage (and LDAP by consequence) in [formage](https://id.openmrs.org/panel/model/user) -- **DO NOT DO IT IN CROWD!!!**
