@@ -1,15 +1,15 @@
 Every application should be configured to generate daily backup tar/zip files and store them in `/opt/backups` folder; make sure the user `backup-s3` can read and write those files. 
 
 Every day at 4am UTC, a cron task ran by user `backup-s3` will upload all files in `/opt/backups` to AWS S3 (`s3://openmrs-backups/<hostname>`), server-side encrypted with AWS KMS. 
-S3 is configured to archive to Glacier after 30 days, and delete after 6 months
-(deleting before 3 months is actually more expensive).
+S3 is configured to archive to clacier after 30 days, and delete after 6 months
+(glacier is more expensive to retrieve).
 
 Files are deleted from filesystem after a successful upload. Cron task logs can be found in `/home/backup-s3/backup.logs`
 
 AWS credentials are unique per server, and should not be shared. That user has only permission to write files under `hostname` folder in S3.  
 
 
-# Configuring backups
+## Configuring backups
 
 Make sure the [terraform stack](https://github.com/openmrs/openmrs-contrib-itsm-terraform) as either 'has_backup=true' or has module "backup-user". When applying the stack, you should receive the AWS backup credentials for that server. 
 
@@ -21,6 +21,16 @@ You can now go to ansible:
 
 
 *** Exception is talk/discourse. Discourse is configured to upload its backups straight to S3, bucket openmrs-talk-backups.
+
+## Download and verify backups
+  - Login to [AWS console](Provider-AWS), search for 'S3'
+  - Download file
+  - Profit!
+
+In [datadog](https://app.datadoghq.com/infrastructure/map?fillby=avg%3Acpuutilization&sizeby=avg%3Anometric&groupby=backup&nameby=name&nometrichosts=false&tvMode=false&nogrouphosts=false&palette=green_to_orange&paletteflip=false), you can group machines by their backup condition:
+  - non-applicable (no state to have a backup)
+  - bootstrapped (scripts to upload to S3 in place, applications not yet configured to generate tar files)
+  - configured (backups working as expected)
 
 
 ## How to upload manual backups
