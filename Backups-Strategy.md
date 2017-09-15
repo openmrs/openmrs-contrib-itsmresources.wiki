@@ -1,19 +1,26 @@
-Backups should be kept in S3 (bucket openmrs-backups). S3 is configured to
-archive to Glacier after 30 days, and delete after 6 months
+Every application should be configured to generate daily backup tar/zip files and store them in `/opt/backups` folder; make sure the user `backup-s3` can read and write those files. 
+
+Every day at 4am UTC, a cron task ran by user `backup-s3` will upload all files in `/opt/backups` to AWS S3 (`s3://openmrs-backups/<hostname>`), server-side encrypted with AWS KMS. 
+S3 is configured to archive to Glacier after 30 days, and delete after 6 months
 (deleting before 3 months is actually more expensive).
 
-Each server will have a separate access key pair, which only allows writes
-into a specific folder of the S3 bucket. Those keys are created by terraform, and can be see as terraform 'outputs'. 
+Files are deleted from filesystem after a successful upload. Cron task logs can be found in `/home/backup-s3/backup.logs`
+
+AWS credentials are unique per server, and should not be shared. That user has only permission to write files under `hostname` folder in S3.  
 
 
-So, on each server, there should be:
-  - A user 'backup-s3' to upload files
-  - A cron task or equivalent which will get all relevant files into _/opt/backups_
-  - AWS credentials for that server
-  - Python and aws-cli installed
-  - Cron task to upload all files in _/opt/backups_ to _s3://openmrs-backups/<hostname>/<yyyy-mm-dd>/_ and delete them on disk on completion.
+# Configuring backups
 
-Exception is talk/discourse. Discourse is configured to upload its backups straight to S3, bucket openmrs-talk-backups.
+Make sure the [terraform stack](https://github.com/openmrs/openmrs-contrib-itsm-terraform) as either 'has_backup=true' or has module "backup-user". When applying the stack, you should receive the AWS backup credentials for that server. 
+
+You can now go to ansible:
+  - Add the machine to 'backup' group
+  - Add AWS credentials to host vars (make sure they are encrypted in `vars`
+  - Deploy the other cron tasks or relevant tasks to generate files in `/opt/backups`
+  - Add the following variable to the host: `backup_tag: 'configured'`
+
+
+*** Exception is talk/discourse. Discourse is configured to upload its backups straight to S3, bucket openmrs-talk-backups.
 
 
 ## How to upload manual backups
