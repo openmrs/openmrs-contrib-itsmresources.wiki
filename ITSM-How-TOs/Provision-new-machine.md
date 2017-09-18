@@ -16,7 +16,7 @@ At this point, machine will be only accessible using root/[terraform private key
   - Commit and push changes
   - Modify terraform variable `use_ansible` to true, and run `./build plan <machine>` and `./build apply <machine>`
 
-
+## Monitoring
 - Verify alerts in datadog
 - Add monitoring in pingdom and status.io (only if production)
 - Add machine to [Server inventory](Server-Inventory) and add its service to this wiki
