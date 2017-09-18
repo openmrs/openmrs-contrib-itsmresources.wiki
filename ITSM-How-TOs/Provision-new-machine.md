@@ -10,7 +10,7 @@ At this point, machine will be only accessible using root/[terraform private key
 
     
 ## Ansible (first run)
-  - Create machine definition in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). 
+  - Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). 
   - If the machine should have a docker apps, follow [this guide](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/How-to-deploy-new-docker-compose-application) to check all requirements
   - Verify that datadog tags have the correct values. 
   - If the machine should have backups, add to _backups_ group and add outputs from terraform as _aws_ variables in host_var file. 
