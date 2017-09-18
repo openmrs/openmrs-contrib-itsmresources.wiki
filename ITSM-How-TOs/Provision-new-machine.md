@@ -2,7 +2,7 @@ _Note: Jetstream migration guidelines in [here](Migration-to-Jetstream)_
 
 ## Terraform
   - Use [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) to provision new machine and run ansible. Use `./build create <machine>` to start new terraform stack. Review `variables.tf` file.  Use `./build plan <machine>` to check changes and `./build apply <machine>` to create the machine and its resources. 
-    - If the machine should have backups, change variable _has_backup_ to true and uncomment outputs. Check [Backups Strategy](Backups-Strategy) for details. 
+    - If the machine should have backups, change variable _has_backup_ to true and uncomment `outputs.tf`. Check [Backups Strategy](Backups-Strategy) for details. 
     - Create a terraform resource 'dme_record' for each DNS record it'll be using. Each application/port publicly accessible should be using a different DNS record, as we aim to only use port 443 for all our web applications. 
     - Modify terraform variable `update_os` to true, and apply terraform again to update packages. 
 
