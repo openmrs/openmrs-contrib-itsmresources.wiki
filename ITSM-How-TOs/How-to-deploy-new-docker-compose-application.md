@@ -9,7 +9,7 @@
   - After choosing the host to deploy, verify there's no other service on the port exposed by the docker-compose app. If so, change it to some other port. 
 
 ### Terraform
-  - If desired DNS doesn't exist already, create it using [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform). Details in [Provision-new-machine](Provision-new-machine). 
+  - If desired DNS or the docker host don't exist already, create it using [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform). Details in [Provision-new-machine](Provision-new-machine). 
 
 ### Ansible main tree
    - Edit ansible host_var files:
