@@ -17,7 +17,7 @@
       - add to `docker_deployable_images` (if using docker autodeploy)
       - add DNS to `letsencrypt_cert_domains` 
       - add new server to nginx configuration (redirect on 80, service on 443 and acme-challenge location for letsencrypt). 
-      - If deploying images via Bamboo build (ssh, synchronous).
+      - If deploying images via Bamboo build (ssh, synchronous), make sure `bamboo` user can ssh into the host. 
 
    - Make sure inventory should have `docker`, `web`, and `web-tls`.  
 
