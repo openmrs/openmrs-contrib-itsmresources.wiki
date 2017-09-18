@@ -16,19 +16,22 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Desired Servers](Desired-Servers)
 - ITSM How-TOs
   - [Provision new machine](Provision-new-machine)
-  - [Allow user to SSH into a VM](Setup-SSH-Access)
+  - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
+  - [How to debug docker-compose application](How-to-debug-docker-compose-application)
+
   - [Changing On-call](Changing-on-call)
   - [Scheduling an outage](Scheduling-an-outage)
+  - [Notify new OpenMRS release](New-OpenMRS-release)
+
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
   - [Create new user (if ID doesn't work)](Create-new-user)
   - [Reset password of a user](Reset-User's-password)
   - [Grant admin to a user](Grant-Admin)
+  - [Allow user to SSH into a VM](Setup-SSH-Access)
   - [Grant access to Bamboo](Grant-Bamboo-Access)
-  - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
-  - [How to debug docker-compose application](How-to-debug-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
   - [New ITSM member](Including-a-new-ITSM-member)
-  - [Notify new OpenMRS release](New-OpenMRS-release)
+
   - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
   - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Infrastructure Providers
