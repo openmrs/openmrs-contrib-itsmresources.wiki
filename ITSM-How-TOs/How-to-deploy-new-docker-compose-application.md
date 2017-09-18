@@ -4,7 +4,7 @@
 ## For Infra team
 
 ### Docker compose Ansible role
-  - Approve and merge pull request
+  - Review, approve and merge pull request
   - Using ansible vault, create a `.env` file overriding every necessary credentials. Use randomly generated strings with at least 30 chars. `ansible-vault encrypt .env` (vault shared passphrase in in lastpass, also encrypted with git-crypt in main ansible repository).
   - After choosing the host to deploy, verify there's no other service on the port exposed by the docker-compose app. If so, change it to some other port. 
 
