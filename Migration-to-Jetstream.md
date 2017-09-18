@@ -4,7 +4,7 @@ _More information on provider - [Jetstream](Provider+Jetstream)_
 Also, we are going to attempt to create the whole infrastructure as code using terraform. 
  - Every new machine should use let's encrypt ssh certificate. 
  - It's preferable to use nginx over apache, for consistency. 
- - Complex systems with data (like atlassian suite, ID) should have a staging version (which is used to validate an upgrade). 
+ - Complex systems with data (like atlassian suite, ID) should have a staging version (which is used to validate an upgrade) - or at least a quick way to regenerate one. 
   - Systems with state on the filesystem (e.g. JIRA, Confluence, Bamboo) should do it in a different volume. Also, backup files should be generated daily.  
   - We should have mysql instance, with replication, protected by firewall. 
 
