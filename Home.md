@@ -33,6 +33,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
+  - [Bintray](Provider-Bintray)
   - [Digital Ocean](Provider-DO)
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
