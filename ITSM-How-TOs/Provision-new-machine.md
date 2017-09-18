@@ -1,8 +1,22 @@
 _Note: Jetstream migration guidelines in [here](Migration-to-Jetstream)_
 
-- Add machine to inventory and create var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). If the machine should have a docker app, follow [this guide](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/How-to-deploy-new-docker-compose-application)
-- Use [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) to provision new machine and run ansible. Use `./build create <machine>` to start new terraform stack
-- If the machine should have backups, check [Backups-Strategy](Backups-Strategy)
+## Terraform
+  - Use [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) to provision new machine and run ansible. Use `./build create <machine>` to start new terraform stack; `./build plan <machine>` and `./build apply <machine>` to create machines. 
+    - If the machine should have backups, change variable _has_backup_ to true and uncomment outputs. Check [Backups-Strategy](Backups-Strategy)
+    - Create a terraform resource 'dme_record' for each DNS record it'll be using. Each application/port publicly accessible should be using a different DNS record, as we aim to only use port 443 for all our web applications. 
+    - Modify terraform variable `update_os` to true, and apply terraform again to update packages. 
+
+At this point, machine will be only accessible using root/[terraform private key](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/conf/provisioning/ssh)
+
+    
+## Ansible (first run)
+  - Create machine definition in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). 
+  - If the machine should have a docker apps, More details in [this guide](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/How-to-deploy-new-docker-compose-application)
+  - If the machine should have backups, add to _backups_ group and add outputs from terraform as _aws_ variables. 
+  - Commit and push changes
+  - Modify terraform variable `use_ansible` to true, and run `./build plan <machine>` and `./build apply <machine>`
+
+
 - Verify alerts in datadog
-- Add monitoring in pingdom and status.io (if production)
-- Add machine to [Server inventory](Server Inventory) and add its service to this wiki
+- Add monitoring in pingdom and status.io (only if production)
+- Add machine to [Server inventory](Server-Inventory) and add its service to this wiki
