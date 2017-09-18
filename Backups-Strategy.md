@@ -1,7 +1,7 @@
 Every application should be configured to generate daily backup tar/zip files and store them in `/opt/backups` folder; make sure the user `backup-s3` can read and write those files. 
 
 Every day at 4am UTC, a cron task ran by user `backup-s3` will upload all files in `/opt/backups` to AWS S3 (`s3://openmrs-backups/<hostname>`), server-side encrypted with AWS KMS. 
-S3 is configured to archive to clacier after 30 days, and delete after 6 months
+S3 is configured to archive to glacier after 30 days, and delete after 6 months
 (glacier is more expensive to retrieve).
 
 Files are deleted from filesystem after a successful upload. Cron task logs can be found in `/home/backup-s3/backup.logs`
