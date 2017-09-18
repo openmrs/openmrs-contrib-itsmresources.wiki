@@ -13,6 +13,7 @@ At this point, machine will be only accessible using root/[terraform private key
   - Create machine definition in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible). 
   - If the machine should have a docker apps, follow [this guide](https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/How-to-deploy-new-docker-compose-application) to check all requirements
   - If the machine should have backups, add to _backups_ group and add outputs from terraform as _aws_ variables in host_var file. 
+  - Secrets should go to `vault` file, and should be encrypted using `ansible-vault`
   - Commit and push changes to github
   - Modify terraform variable `use_ansible` to true, and run `./build plan <machine>` and `./build apply <machine>`
 
