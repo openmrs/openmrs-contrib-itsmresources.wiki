@@ -1,36 +1,33 @@
-## Developers
+## For Developers
   - Follow <https://github.com/openmrs/openmrs-contrib-ansible-docker-compose>
 
-## Infra team
+## For Infra team
 
+### Docker compose Ansible role
   - Approve and merge pull request
   - Using ansible vault, create a `.env` file overriding every necessary credentials. Use randomly generated strings with at least 30 chars. `ansible-vault encrypt .env` (vault shared passphrase in in lastpass, also encrypted with git-crypt in main ansible repository).
+  - After choosing the host to deploy, verify there's no other service on the port exposed by the docker-compose app. If so, change it to some other port. 
 
-  - If desired DNS doesn't exist, create it using 
+### Terraform
+  - If desired DNS doesn't exist already, create it using [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform). Details in [Provision-new-machine](Provision-new-machine). 
 
+### Ansible main tree
+   - Edit ansible host_var files:
+      - add to `docker_deployment` array
+      - add to `docker_deployable_images` (if using docker autodeploy)
+      - add DNS to `letsencrypt_cert_domains` 
+      - add new server to nginx configuration (redirect on 80, service on 443 and acme-challenge location for letsencrypt). 
+      - If deploying images via Bamboo build (ssh, synchronous).
 
-    - Edit `host_vars`; add the new docker-compose to `docker_deployment` array, `docker_deployable_images` (if using docker autodeploy), letsencrypt_cert_domains new DNS name and nginx configuration (redirect on 80, service on 443 and acme-challenge location for letsencrypt). 
-    - Verify there's no other service on the port exposed by the docker-compose app. If so, change it to something else. 
-    - It should have `docker`, `web` groups available.  
-    - Make sure the firewall (internal and external) of the machine is allowing connections to 80 and 443.
-    - If deploying images via Bamboo build, make sure to add the 'bamboo' user
-    - If deploying using docker autodeploy, configure `docker_deployable_images`. It will allow docker-webhook compose to be installed and run.  
+   - Make sure inventory should have `docker`, `web`, and `web-tls`.  
 
-  - Configure a CNAME DNS name in our DNS provider. 
-
-  - On the [host_vars file](https://github.com/openmrs/openmrs-contrib-itsmresources/raw/master/ansible/host_vars/lamu.openmrs.org):
-    - Add the docker compose folder name
-    - Add nginx proxy configuration. 
-  - If you are adding a new DNS to an existing machine, make sure to run delete-certs.yml playbook, to delete old certificate. 
-  - Run ansible (site.yml playbook) and profit!
-
-
+### CI/Deployment
   - Automatic deployment of new images can be done in two different ways:
     - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>`, like <https://ci.openmrs.org/browse/DEMO-RD> . 
     - Configure autodeploy using a webhook in Dockerhub, like <https://hub.docker.com/r/openmrs/openmrs-reference-application-distro/~/settings/webhooks/>. The last part of the string will be the token, which can be retrieved in `/root/docker/dockerhub-webhook/.env` on the destination machine. 
    - To restart it (as a one-off) you can use `deploy-compose <your-compose>` whenever desired. 
 
-
+### Monitoring
   - Add the servers to pingdom
 
 Missing:
