@@ -19,7 +19,7 @@
       - add new server to nginx configuration (redirect on 80, service on 443 and acme-challenge location for letsencrypt). 
       - If deploying images will happen Bamboo build (ssh, synchronous), make sure `bamboo` user can ssh into the host. 
 
-   - Make sure inventory should have `docker`, `web`, and `web-tls`.  
+   - Make sure inventory should have `docker`, `web`, and `web-tls`. If 
 
 ### CI/Deployment
   - Automatic deployment of new images can be done in two different ways:
