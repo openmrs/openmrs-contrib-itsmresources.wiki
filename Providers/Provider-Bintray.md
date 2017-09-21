@@ -29,4 +29,4 @@ In order to link a module repo, go to the provided Bintray URL, click "Link", ty
 
 In order to link an Open Web App repo, repeat the steps, but type in "/openmrs/owa" for the repo name.
 
-If you are unsure whether how to link a repo, ask on https://talk.openmrs.org/c/dev/repo-management
+If you are unsure how to link a repo, ask on https://talk.openmrs.org/c/dev/repo-management
