@@ -21,7 +21,7 @@ If you are a member and you want to make someone else a member of the OpenMRS or
 
 ## Migrating an artifact under the OpenMRS organization
 
-All projects under https://github.com/openmrs are deployed to the OpenMRS org account on Bintray. For all other projects we create links.
+Projects under https://github.com/openmrs are deployed to the OpenMRS org account on Bintray by our CI. For all other projects we create links.
 
 We ask to send requests for linking to https://talk.openmrs.org/c/dev/repo-management as described at https://wiki.openmrs.org/display/docs/Module+Release or https://wiki.openmrs.org/display/docs/Release+Open+Web+Application, so if it happens that such a request goes to helpdesk, please refer the person to those pages.
 
