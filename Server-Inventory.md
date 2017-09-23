@@ -164,6 +164,22 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **Storage**: 60GB
   - **Cost 1y DO**: 1920
 
+### meru.openmrs.org
+- **Hostname:** meru.openmrs.org
+- **IPs:** 149.165.157.196
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - OpenHIM
+- **DNS**:
+  - openhim.openmrs.org
+  - openhim-api.openmrs.org
+  - openhim-core.openmrs.org
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
+  - **Data Storage**: 20GB
+
 ### nairobi.openmrs.org
 - **Hostname:** nairobi.openmrs.org
 - **IPs:** 149.165.168.85
