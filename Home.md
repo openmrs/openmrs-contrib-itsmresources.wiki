@@ -63,6 +63,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Demo,Dev, QA, UAT](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
   - [OCL](OpenConcept-Lab)
+  - [OpenHIM](OpenHIM)
 - External/Cloud Services
   - [Maven Repository/Artifactory](Cloud-Services-Artifactory)
   - [DNS](Cloud-Services-DNS)
