@@ -1,6 +1,10 @@
 # Hosted by
 Currently in DNS Made Easy, previously from FastMail <https://issues.openmrs.org/browse/ITSM-3955>. 
+
+
 Some DNS are known to not be relevant anymore: <https://issues.openmrs.org/browse/ITSM-3957>
+
+OCL uses godaddy, an account controlled by Jonathan. 
 
 # Description of the service
 DNS. 
