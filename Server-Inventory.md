@@ -188,8 +188,9 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - OCL api
   - OCL web
 - **DNS**:
-  - ocl.openmrs.org
-  - oclapi.openmrs.org
+  - openconceptlab.org
+  - www.openconceptlab.org
+  - api.openconceptlab.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -215,7 +216,7 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **DNS:**
   - addons.openmrs.org
 - **Applications:**
-  - Addons (soon to replace modulus)
+  - Addons
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 4GB
@@ -338,8 +339,8 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
   - OCL api
   - OCL web
 - **DNS**:
-  - ocl-stg.openmrs.org
-  - oclapi-stg.openmrs.org
+  - staging.openconceptlab.org
+  - api.staging.openconceptlab.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -418,15 +419,15 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 ## Jetstream
 
 ### narok.openmrs.org
-- **Hostname:** nakuru.openmrs.org
+- **Hostname:** narok.openmrs.org
 - **IPs:** 149.165.157.171
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - OCL api
   - OCL web
 - **DNS**:
-  - ocl-qa.openmrs.org
-  - oclapi-qa.openmrs.org
+  - qa.openconceptlab.org
+  - api.qa.openconceptlab.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
