@@ -5,7 +5,7 @@ JetBrains (jetbrains.com), creator of the popular Java development environment [
 The number of licenses available is limited.
 
 ## Costs
-No costs. 
+No costs.
 
 ## JetBrains Account Administrators
 - Burke Mamlin
@@ -48,17 +48,17 @@ If a developer is `/dev/2` or above (demonstrated JIRA contributions), has been 
 The following represents the canned text used within Desk.com for granting IntelliJ IDEA licenses:
 
 > Thanks for your request for a complimentary IntelliJ IDEA license. Please go to the following link to generate your license key. As a reminder, this license is to be used for your development on OpenMRS software only, and it should not be shared with others. Keep in mind, IntelliJ IDEA is a proprietary product and the copyright holder may decide to restrict further access at any time. Please read the license terms carefully.
-> 
+>
 > **** NOTE: HELP DESK, GO TO https://account.jetbrains.com AND GENERATE A LICENSE KEY INVITATION LINK FOR THIS USER IF ... AND ONLY IF ... THEY ARE /DEV/2 OR ABOVE (DEMONSTRATED JIRA CONTRIBUTIONS), HAVE BEEN LONGSTANDING CONTRIBUTORS (MORE THAN 3 MONTHS), AND THEY PLAN TO USE INTELLIJ IDEA FOR COMMUNITY CONTRIBUTIONS. WE ARE NOT ALLOWED TO GENERATE LICENSES FOR PEOPLE WHO ARE NOT REGULAR OPENMRS CONTRIBUTORS. REMOVE THIS PARAGRAPH AND PASTE THE INVITATION LINK IN ITS PLACE. ****
-> 
+>
 > If you have any problems with this license, you can reply to this message or e-mail helpdesk@openmrs.org.
-> 
+>
 > IntelliJ IDEA documentation:
 > http://www.jetbrains.com/idea/documentation/
-> 
+>
 > Available support resources:
 > http://www.jetbrains.com/support/
-> 
+>
 > Technical support contact:
 > http://intellij-support.jetbrains.com/
 

@@ -7,7 +7,7 @@ From <https://talk.openmrs.org/t/outages-notifications-scheduling/10043>, you sh
 Please sure you have the following before you plan anything:
 
   - An account and sudo rights to the servers you will do maintenance on.
-  - An account in status.io to schedule an outage. 
+  - An account in status.io to schedule an outage.
   - You have access to confluence to put in the calendar.
 
 

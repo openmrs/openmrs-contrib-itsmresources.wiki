@@ -37,7 +37,7 @@ To check which agents are running:
 ```
 $ ps aux | fgrep bamboo.home
 ```
-There should be two java processes, one using bamboo_agent_1 and another one using bamboo_agent_2. 
+There should be two java processes, one using bamboo_agent_1 and another one using bamboo_agent_2.
 
 
 To see the logs:
@@ -46,8 +46,8 @@ $ tail -f ~/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
 $ tail -f ~/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
 
-Bamboo server machine has firewall configured to only accept the two IPs from bamboo agents. 
-Agent authentication is currently disabled. 
+Bamboo server machine has firewall configured to only accept the two IPs from bamboo agents.
+Agent authentication is currently disabled.
 
 ```
 $ sudo su - bamboo-agent-1
@@ -80,7 +80,7 @@ cp /tmp/mysql-connector-java-5.*/mysql-connector-java-*-bin.jar /opt/bamboo/lib/
 # chown -R bamboo.bamboo /opt/bamboo-home
 chown -R bamboo.bamboo /opt/bamboo
 add-apt-repository ppa:openjdk-r/ppa
-apt-get install openjdk-8-jdk 
+apt-get install openjdk-8-jdk
 vi /opt/bamboo/webapp/WEB-INF/classes
 (~) bamboo.home=/opt/bamboo-home
 edit conf/server.xml as per https://confluence.atlassian.com/confkb/false-warning-about-server-base-url-mismatches-on-upm-297664804.html
@@ -89,7 +89,7 @@ create /etc/apache2/sites-available/ci-stg.openmrs.org
 ```
 
 Firewall Rules for Bamboo CI**
- - open port 54663 for remote agents (only for the right IPs). 
+ - open port 54663 for remote agents (only for the right IPs).
 
 
 

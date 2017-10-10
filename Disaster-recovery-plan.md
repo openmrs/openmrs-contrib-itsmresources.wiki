@@ -5,10 +5,10 @@ _DRAFT_
   - Access to this repository
 
 # Stateless machines
-We should be able to reprovision any machine using terraform + ansible (+puppet in some cases). 
+We should be able to reprovision any machine using terraform + ansible (+puppet in some cases).
 
-# Stateful machines 
-We should be able to reprovision machines and attach old volumes. 
-If the volume is lost, we should recover from the latest backup. 
+# Stateful machines
+We should be able to reprovision machines and attach old volumes.
+If the volume is lost, we should recover from the latest backup.
 
 

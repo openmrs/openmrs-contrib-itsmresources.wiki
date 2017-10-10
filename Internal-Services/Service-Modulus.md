@@ -7,7 +7,7 @@ No license (in-house).
 
 # Description of the service
 In-house made software to upload and download Openmrs modules. <https://github.com/openmrs/openmrs-contrib-modulus>
-Being migrated to <https://talk.openmrs.org/t/replacing-modulus-design-thoughts/9619> add-ons. 
+Being migrated to <https://talk.openmrs.org/t/replacing-modulus-design-thoughts/9619> add-ons.
 
 # How to access it
   - <https://modules.openmrs.org/>

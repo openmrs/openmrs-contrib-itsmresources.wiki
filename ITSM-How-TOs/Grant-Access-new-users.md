@@ -20,8 +20,8 @@ To add all you need to do is update [formage](https://id.openmrs.org/panel/model
   - Finally, click the Save button located at the bottom of the page.
 ![Imgur](http://i.imgur.com/6KQdrZD.png)
 
-Chances are it's going to timeout several times. Just keep retrying, it will eventually work. 
+Chances are it's going to timeout several times. Just keep retrying, it will eventually work.
 
 The changes will be immediate if the user logs out and logs back in **Please advise users to do so**. Otherwise, it will in effect within up to 30 minutes.
 
-Please use [formage](https://id.openmrs.org/panel/model/user/) to make these changes. It has a hook to update LDAP. See [Service-ID-Dashboard](Service-ID-Dashboard) for details. Crowd only holds a cached copy of the LDAP directory, so favor formage over it. 
+Please use [formage](https://id.openmrs.org/panel/model/user/) to make these changes. It has a hook to update LDAP. See [Service-ID-Dashboard](Service-ID-Dashboard) for details. Crowd only holds a cached copy of the LDAP directory, so favor formage over it.

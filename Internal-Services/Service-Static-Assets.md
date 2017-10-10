@@ -9,7 +9,7 @@ No license.
 
 ## Static resources
 Static resources, including javadoc API documentation, are hosted at [resources.openmrs.org](http://resources.openmrs.org).
-<http://docs.openmrs.org> is the same server. 
+<http://docs.openmrs.org> is the same server.
 
 - [The big removal](https://talk.openmrs.org/t/can-i-delete-these-files-from-resources/10245)
 - [/tools/implementationid](https://talk.openmrs.org/t/error-while-connecting-to-the-implementation-server-to-verify-implementation/11169)
@@ -18,7 +18,7 @@ Static resources, including javadoc API documentation, are hosted at [resources.
 
 
 ## Error reporting
-A custom SCRAP tool is used for automatic error reporting from OpenMRS instances. Code is available at [openmrs/openmrs-contrib-scrap](https://github.com/openmrs/openmrs-contrib-scrap). OpenMRS implementations are configured with a Global Property `reportProblem.url` that points to this service &ndash; e.g., see [this page](http://demo.openmrs.org/openmrs/adminui/systemadmin/globalproperties/manageGlobalProperties.page#/list) on demo. 
+A custom SCRAP tool is used for automatic error reporting from OpenMRS instances. Code is available at [openmrs/openmrs-contrib-scrap](https://github.com/openmrs/openmrs-contrib-scrap). OpenMRS implementations are configured with a Global Property `reportProblem.url` that points to this service &ndash; e.g., see [this page](http://demo.openmrs.org/openmrs/adminui/systemadmin/globalproperties/manageGlobalProperties.page#/list) on demo.
 
 # How to access it
   - <http://errors.openmrs.org>

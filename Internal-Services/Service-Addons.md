@@ -6,7 +6,7 @@
 No license (in-house).
 
 # Description of the service
-In-house made software to upload and download Openmrs Addons. WIP.  
+In-house made software to upload and download Openmrs Addons. WIP. 
 
 # How to access it
   - <https://addons.openmrs.org/>

@@ -7,18 +7,18 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
 - **Hostname:** gw107.iu.xsede.org
 - **IPs:** 149.165.228.105
 - **OS:** Ubuntu 16.04 LTS
-- **Applications:** 
+- **Applications:**
   - Bamboo Remote agent #1
 - **DNS:**
   - None
 - **Specifications**:
-  - **CPU**: 4 
+  - **CPU**: 4
   - **Memory**: 8 GB
-  - **Storage**: 64 GB 
+  - **Storage**: 64 GB
 
 ### bafoussam.openmrs.org
 - **Hostname:** gw83.iu.xsede.org
-- **IPs:** 
+- **IPs:**
   - 149.165.228.48
   - 149.165.228.72
   - 149.165.228.74
@@ -36,7 +36,7 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - redirect.openmrs.org (149.165.228.76)
   - om.rs (149.165.228.76)
   - resources.openmrs.org (149.165.228.78)
-  - errors.openmrs.org (149.165.228.76) 
+  - errors.openmrs.org (149.165.228.76)
   - atlas.openmrs.org (149.165.228.78)
   - mavenrepo.openmrs.org(149.165.228.76)
 - **Specifications**:
@@ -61,7 +61,7 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
 ### bamenda.openmrs.org
 _Note: Swap is enabled, manually apparently._
 - **Hostname:** gw81.iu.xsede.org
-- **IPs:** 
+- **IPs:**
   - 149.165.228.46
   - 149.165.228.68
   - 149.165.228.70
@@ -78,7 +78,7 @@ _Note: Swap is enabled, manually apparently._
 ### banyo.openmrs.org
 _Note: swap is enabled, probably manually_
 - **Hostname:** gw79.iu.xsede.org
-- **IPs:** 
+- **IPs:**
   - 149.165.228.44
   - 149.165.228.60
 - **OS:** Ubuntu 12.04 LTS
@@ -94,10 +94,10 @@ _Note: swap is enabled, probably manually_
 
 ### batouri.openmrs.org
 - **Hostname:** gw116.iu.xsede.org
-- **IPs:** 
-  - 149.165.228.114 
-  - 149.165.228.62 
-  - 149.165.228.64 
+- **IPs:**
+  - 149.165.228.114
+  - 149.165.228.62
+  - 149.165.228.64
   - 149.165.228.66
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
@@ -132,7 +132,7 @@ _Note: swap is enabled, probably manually_
 ### talk.openmrs.org
 _Note: Swap enabled_
 - **Hostname:** talk.openmrs.org
-- **IPs:** 188.226.173.54 
+- **IPs:** 188.226.173.54
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:**
   - Discourse
@@ -148,11 +148,11 @@ _Note: Swap enabled_
 ### garissa.openmrs.org
 _Note: This is a docker host only for refapp environments, and it's completely created by ansible. Do not add services with state._
 - **Hostname:** garissa
-- **IPs:** 149.165.172.11 
+- **IPs:** 149.165.172.11
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - OpenMRS (test and QA environments)
-  - OpenMRS demo 
+  - OpenMRS demo
 - **DNS**:
   - demo.openmrs.org
   - modules-refapp.openmrs.org
@@ -209,7 +209,7 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **Storage**: 20GB
 
 ### watamu.openmrs.org
-_Note: This is a docker host, and it's completely created by ansible. Infra was created by terraform_ 
+_Note: This is a docker host, and it's completely created by ansible. Infra was created by terraform_
 - **Hostname:** watamu
 - **IPS:** 129.114.104.70
 - **OS:** Ubuntu 16.04 LTS
@@ -227,7 +227,7 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 ### tiko.openmrs.org
 _Note: We have limited SSH to this machine <https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html>_
 - **Hostname:** openmrs.osuosl.org
-- **IPs:** 140.211.167.208 
+- **IPs:** 140.211.167.208
 - **OS:** Centos 5.8 (!)
 - **Applications:**
   - SVN
@@ -260,16 +260,16 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 
 ### openmrs.org
 - **Hostname:** n15.c09.mtsvc.net
-- **IPS:** 
-- **OS:** 
+- **IPS:**
+- **OS:**
 - **Applications:**
   - Wordpress (website)
 
 
 ### blogs.openmrs.org
-- **Hostname:** 
-- **IPS:** 
-- **OS:** 
+- **Hostname:**
+- **IPS:**
+- **OS:**
 - **Applications:**
   - Wordpress (blogs)
 
@@ -290,7 +290,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - modules-stg.openmrs.org (149.165.228.75)
   - redirect-stg.openmrs.org (149.165.228.77)
   - resources-stg.openmrs.org (149.165.228.79)
-  - errors-stg.openmrs.org (149.165.228.77) 
+  - errors-stg.openmrs.org (149.165.228.77)
   - atlas-stg.openmrs.org (149.165.228.79)
   - mavenrepo-stg.openmrs.org (149.165.228.77) - redirect
 - **Specifications**:
@@ -300,7 +300,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 
 ### djoum.openmrs.org
 - **Hostname:** gw121.iu.xsede.org
-- **IPs:** 149.165.228.119 
+- **IPs:** 149.165.228.119
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - JIRA
@@ -318,7 +318,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 ## Jetstream
 
 ### lamu.openmrs.org
-_Note: This is a docker host, and it's completely created by ansible. Infra was created by terraform_ 
+_Note: This is a docker host, and it's completely created by ansible. Infra was created by terraform_
 - **Hostname:** lamu
 - **IPS:** 129.114.18.89
 - **OS:** Ubuntu 16.04 LTS
@@ -352,11 +352,11 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 
 ### int01.openmrs.org
 - **Hostname:** gw145.iu.xsede.org
-- **IPs:** 149.165.228.158 
+- **IPs:** 149.165.228.158
 - **OS:** Ubuntu 14.04 LTS
-- **Applications:** 
+- **Applications:**
   - OpenMRS - Test Environment
-- **DNS:** 
+- **DNS:**
   - int-platform.openmrs.org
 - **Specifications**:
   - **CPU**: 2
@@ -367,9 +367,9 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **Hostname:** gw152.iu.xsede.org
 - **IPs:** 149.165.228.149
 - **OS:** Ubuntu 14.04 LTS
-- **Applications:** 
+- **Applications:**
   - OpenMRS - Test Environment
-- **DNS:** 
+- **DNS:**
   - uat-platform.openmrs.org
 - **Specifications**:
   - **CPU**: 2
@@ -380,9 +380,9 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **Hostname:** gw89.iu.xsede.org
 - **IPs:** 149.165.228.86
 - **OS:** Ubuntu 12.04 LTS
-- **Applications:** 
+- **Applications:**
   - OpenMRS - Metadata Builder Environment (mdsbuilder)
-- **DNS:** 
+- **DNS:**
   - mdsbuilder.openmrs.org
 - **Specifications**:
   - **CPU**:
@@ -394,9 +394,9 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **Hostname:** gw92.iu.xsede.org
 - **IPs:** 149.165.228.89
 - **OS:** Ubuntu 14.04 LTS
-- **Applications:** 
+- **Applications:**
   - OpenMRS - Test Environment
-- **DNS:** 
+- **DNS:**
   - None
 - **Specifications**:
   - **CPU**: 2
@@ -407,9 +407,9 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **Hostname:** gw123.iu.xsede.org
 - **IPs:** 149.165.228.121
 - **OS:** Ubuntu 14.04 LTS
-- **Applications:** 
+- **Applications:**
   - OpenMRS - Test Environment
-- **DNS:** 
+- **DNS:**
   - None
 - **Specifications**:
   - **CPU**: 2

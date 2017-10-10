@@ -5,4 +5,4 @@ Conversation about "OpenMRS ID" refers to:
  - Crowd— Interface between LDAP and atlassian products [Crowd](Service-ID-Crowd)
 
 
-Check <https://wiki.openmrs.org/x/6QDfAw> for more details on the interactions between those systems. 
+Check <https://wiki.openmrs.org/x/6QDfAw> for more details on the interactions between those systems.

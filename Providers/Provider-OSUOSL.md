@@ -5,17 +5,17 @@ IRC bot, SVN, Etherpad, Planet.
 No costs.
 
 ## Access
-We can request ssh access (with limited sudo) to openmrs machine (where the bots and SVN is running).  
+We can request ssh access (with limited sudo) to openmrs machine (where the bots and SVN is running). 
 In order to do that, an authorised person should send a request to <support@osuosl.org> and ask for the new user to be added to openmrs LDAP group, providing the following information:
   - Name
   - Email
   - uid (login name)
   - sshPublicKey
 
-After successfully login to _openmrs.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands. 
+After successfully login to _openmrs.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
 
 Backups for openmrs are present on backup3.osuosl.org and are available on request.
-It is OSL's responsibility to upgrade openmrs and other administrative tasks. 
+It is OSL's responsibility to upgrade openmrs and other administrative tasks.
 
 ## Support
 

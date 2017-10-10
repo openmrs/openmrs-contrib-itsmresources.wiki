@@ -2,7 +2,7 @@
 Discourse (talk), bots.
 
 ## Costs
-We pay full price for the services used. 
+We pay full price for the services used.
 
 ## Access
 <https://cloud.digitalocean.com/login>

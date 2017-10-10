@@ -6,33 +6,33 @@ thika.openmrs.org
 
 # OpenMRS Quiz Grader
 
-Per our [Dev Stages](http://om.rs/devstages), new developers are 
-considered `/dev/null` until they successfully complete a quiz on 
+Per our [Dev Stages](http://om.rs/devstages), new developers are
+considered `/dev/null` until they successfully complete a quiz on
 basic OpenMRS development to become `/dev/1`.
 
-The Quiz Grader is a small, dockerized node app that scans a 
-Google Spreadsheet containing /dev/1 quiz submissions and grades them. 
-Respondents are notified via a Talk message. Those who pass are 
+The Quiz Grader is a small, dockerized node app that scans a
+Google Spreadsheet containing /dev/1 quiz submissions and grades them.
+Respondents are notified via a Talk message. Those who pass are
 automatically granted the Smart Developer badge.
 
 ## Technical Details
 
-The /dev/1 quiz is administered using a 
-[SurveyMonkey](https://surveymonkey.com/) survey. SurveyMonkey is 
-connected to [Zapier](https://zapier.com/) through a plugin. A zap 
-in Zapier is configured to copy any new entry into a Google 
-Spreadsheet owned by infrastructure@. A Google API service account 
-was created for the quiz grader with privilege to access the Google 
-Sheets API. The spreadsheet is shared with this service account and 
-the quiz grader is configured to use the account to have read/write 
-access to the spreadsheet. A row near the top of the spreadsheet is 
-used as a key against which to grade responses. The grade for each 
+The /dev/1 quiz is administered using a
+[SurveyMonkey](https://surveymonkey.com/) survey. SurveyMonkey is
+connected to [Zapier](https://zapier.com/) through a plugin. A zap
+in Zapier is configured to copy any new entry into a Google
+Spreadsheet owned by infrastructure@. A Google API service account
+was created for the quiz grader with privilege to access the Google
+Sheets API. The spreadsheet is shared with this service account and
+the quiz grader is configured to use the account to have read/write
+access to the spreadsheet. A row near the top of the spreadsheet is
+used as a key against which to grade responses. The grade for each
 respondent is placed in the last column by the quiz grader.
 
-The quiz grader is a simple node express app with a couple custom 
-modules to access the Google Spreadsheet and to access OpenMRS Talk. 
-The `openmrsbot` user account is used on Talk for sending messages and 
-granting badges. The node app is run within a docker container for 
+The quiz grader is a simple node express app with a couple custom
+modules to access the Google Spreadsheet and to access OpenMRS Talk.
+The `openmrsbot` user account is used on Talk for sending messages and
+granting badges. The node app is run within a docker container for
 easier and more reliable deployment.
 
 ## Setup
@@ -100,7 +100,7 @@ Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey
 
 ## Checking logs
 
-Logs are rotated monthly are located in 
+Logs are rotated monthly are located in
 `/opt/openmrs-contrib-quizgrader/app/logs/`.
 
 To view the latest logs:
@@ -111,8 +111,8 @@ $ sudo less /opt/openmrs-contrib-quizgrader/app/logs/quizgrader.log
 
 ## Restarting if stopped
 
-By default, the docker container is designed to always restart itself 
-(so should survive a reboot). If it died for some reason, check the 
+By default, the docker container is designed to always restart itself
+(so should survive a reboot). If it died for some reason, check the
 logs for evidence of bugs and restart the service:
 
 ```bash
@@ -130,7 +130,7 @@ $ tail app/logs/quizgrader.log
 
 ## Troubleshooting
 
-Burke Mamlin (@burke) created the quiz grader, which will explain 
+Burke Mamlin (@burke) created the quiz grader, which will explain
 why it's so lame.
 
 Source is availabe at https://github.com/bmamlin/openmrs-contrib-quizgrader

@@ -1,4 +1,4 @@
-Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and technologies. 
+Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and technologies.
 
 # External
 - Blip tv <http://openmrs.blip.tv>
@@ -19,4 +19,4 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 - OSQA <answers.openmrs.org>
 - FishEye+Crucible <http://source.openmrs.org/>
 - Firefox search plugin <https://wiki.openmrs.org/x/cYBs>
-- DTE in osuosl <https://wiki.openmrs.org/x/wgw3AQ> 
+- DTE in osuosl <https://wiki.openmrs.org/x/wgw3AQ>

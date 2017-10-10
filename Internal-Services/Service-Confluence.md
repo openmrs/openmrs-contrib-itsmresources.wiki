@@ -68,7 +68,7 @@ tail -f /opt/confluence-data/logs/atlassian*.log
     * (~) Connector … port="8050"
     * (+) <Connector port="8051" minSpareThreads="5" maxThreads="256" protocol="AJP/1.3" URIEncoding="UTF-8" />
   * vi /opt/confluence/confluence/WEB-INF/classes/confluence-init.properties
-  * (~) confluence.home=/opt/confluence-data     
+  * (~) confluence.home=/opt/confluence-data    
 * On old system:
   * rsync -r /opt/confluence-data douala.openmrs.org:/tmp/
 * On new system:
