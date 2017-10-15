@@ -1,0 +1,28 @@
+# Hosts
+  - Staging: dschang/XSEDE
+  - Production: bafoussam/XSEDE
+
+# License
+No license.
+
+# Description of the services
+
+## Error reporting
+A custom SCRAP tool is used for automatic error reporting from OpenMRS instances. Code is available at [openmrs/openmrs-contrib-scrap](https://github.com/openmrs/openmrs-contrib-scrap). OpenMRS implementations are configured with a Global Property `reportProblem.url` that points to this service &ndash; e.g., see [this page](http://demo.openmrs.org/openmrs/adminui/systemadmin/globalproperties/manageGlobalProperties.page#/list) on demo.
+
+## Http redirect
+While our DNS provide support certain HTTP redirects, some are configured in our apache.  
+
+# How to access it
+  - <http://errors.openmrs.org>
+
+# How to restart it
+`sudo service apache2 restart`
+
+_Note: Apache is shared with multiple applications on the same box. Check the [Server Inventory](Server Inventory)_
+
+# Logs location
+_/var/log/apache2_
+
+# Configuration files
+_/etc/apache2/sites-available_
