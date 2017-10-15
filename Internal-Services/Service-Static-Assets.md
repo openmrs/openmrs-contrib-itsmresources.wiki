@@ -1,5 +1,5 @@
 # Hosts
-  - AWS S3
+  - AWS S3 (previously it was in bafoussaum/xsede)
 
 # License
 No license.
