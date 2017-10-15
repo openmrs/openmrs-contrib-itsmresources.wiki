@@ -189,6 +189,7 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - openconceptlab.org
   - www.openconceptlab.org
   - api.openconceptlab.org
+  - flower.openconceptlab.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -339,6 +340,7 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **DNS**:
   - staging.openconceptlab.org
   - api.staging.openconceptlab.org
+  - flower.staging.openconceptlab.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
@@ -426,6 +428,7 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
 - **DNS**:
   - qa.openconceptlab.org
   - api.qa.openconceptlab.org
+  - flower.qa.openconceptlab.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
