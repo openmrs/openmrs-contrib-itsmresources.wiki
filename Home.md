@@ -46,7 +46,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Code quality/Sonar](Service-Sonar)
   - [Talk/Discourse](Service-Discourse)
   - [Atlas](Service-Atlas)
-  - [Modulus](Service-Modulus)
   - [Addons](Service-Addons)
   - [ID](Service-ID)
     - [ID Dashboard + Formage](Service-ID-Dashboard)
@@ -95,3 +94,4 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Changing "IT on call"](Changing-IT-on-Call)
   - [Move IP in XSEDE](Move-IP)
   - [Maven repository/Nexus](Service-Nexus)
+  - [Modulus](Service-Modulus)
