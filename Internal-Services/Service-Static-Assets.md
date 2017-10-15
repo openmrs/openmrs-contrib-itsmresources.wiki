@@ -19,6 +19,8 @@ Static resources, including javadoc API documentation, are hosted at [resources.
   - <http://docs.openmrs.org>
   - <http://resources.openmrs.org>
 
+  - <http://openmrs-docs.s3-website-us-west-2.amazonaws.com/> (to skip CDN)
+
 # Deployment
 Configured via terraform, it's composed of a public S3 (object store), Cloudfront (CDN with http redirect) and ACM (for https certificates). 
 
