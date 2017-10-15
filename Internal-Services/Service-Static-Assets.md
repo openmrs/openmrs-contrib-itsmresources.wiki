@@ -1,6 +1,5 @@
 # Hosts
-  - Staging: dschang/XSEDE
-  - Production: bafoussam/XSEDE
+  - AWS S3
 
 # License
 No license.
@@ -20,13 +19,11 @@ Static resources, including javadoc API documentation, are hosted at [resources.
   - <http://docs.openmrs.org>
   - <http://resources.openmrs.org>
 
-# How to restart it
-`sudo service apache2 restart`
+# Deployment
+Configured via terraform, it's composed of a public S3 (object store), Cloudfront (CDN with http redirect) and ACM (for https certificates). 
 
-_Note: Apache is shared with multiple applications on the same box. Check the [Server Inventory](Server Inventory)_
+Bamboo has a user configured as global variables to deploy files to this bucket. 
 
 # Logs location
-_/var/log/apache2_
+_s3://openmrs-docs-logs_
 
-# Configuration files
-_/etc/apache2/sites-available_
