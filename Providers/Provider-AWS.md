@@ -1,5 +1,5 @@
 ## Usage
-Used for backups storage (S3/Glacier only).
+Used for backups and static websites storage (S3/Glacier only, with CDN).
 
 ## Costs
 We pay full price for the services used.
