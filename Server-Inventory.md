@@ -156,6 +156,7 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - modules-refapp.openmrs.org
   - qa-refapp.openmrs.org
   - uat-refapp.openmrs.org
+  - msf.openmrs.org
 - **Specifications**:
   - **CPU**: 6
   - **Memory**: 16GB
