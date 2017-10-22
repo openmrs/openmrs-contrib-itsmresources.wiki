@@ -3,7 +3,6 @@
 ## XSEDE
 
 ### bafia.openmrs.org
-_Note: this server is almost completely automated, using ansible and puppet. Swap is enabled, manually apparently._
 - **Hostname:** gw107.iu.xsede.org
 - **IPs:** 149.165.228.105
 - **OS:** Ubuntu 16.04 LTS
@@ -15,6 +14,11 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **CPU**: 4
   - **Memory**: 8 GB
   - **Storage**: 64 GB
+- **Configuration**:
+  - **Backup**: NA
+  - **Provisioner**: Manual
+  - **Automation**: Ansible and puppet. 
+  - **Swap**: Manually configured. 
 
 ### bafoussam.openmrs.org
 - **Hostname:** gw83.iu.xsede.org
@@ -41,9 +45,13 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **CPU**: 2
   - **Memory**: 8GB
   - **Storage**: 128GB
+- **Configuration**:
+  - **Backup**: Not configured.
+  - **Provisioner**: Manual
+  - **Automation**: Partial Ansible. 
+  - **Swap**: ? 
 
 ### bafut.openmrs.org
-_Note: this server is almost completely automated, using ansible and puppet. Swap is enabled, manually apparently._
 - **Hostname:** gw108.iu.xsede.org
 - **IPs:** 149.165.228.106
 - **OS:** Ubuntu 16.04 LTS
@@ -55,9 +63,13 @@ _Note: this server is almost completely automated, using ansible and puppet. Swa
   - **CPU**: 4
   - **Memory**: 8GB
   - **Storage**: 64GB
+- **Configuration**:
+  - **Backup**: NA
+  - **Provisioner**: Manual
+  - **Automation**: Ansible and puppet
+  - **Swap**: Manually configured
 
 ### bamenda.openmrs.org
-_Note: Swap is enabled, manually apparently._
 - **Hostname:** gw81.iu.xsede.org
 - **IPs:**
   - 149.165.228.46
@@ -72,9 +84,13 @@ _Note: Swap is enabled, manually apparently._
   - **CPU**: 4
   - **Memory**: 12GB
   - **Storage**: 128GB
+- **Configuration**:
+  - **Backup**: Not configured.
+  - **Provisioner**: Manual
+  - **Automation**: Partial Ansible. 
+  - **Swap**: Manually configured
 
 ### banyo.openmrs.org
-_Note: swap is enabled, probably manually_
 - **Hostname:** gw79.iu.xsede.org
 - **IPs:**
   - 149.165.228.44
@@ -89,6 +105,11 @@ _Note: swap is enabled, probably manually_
   - **CPU**: 2
   - **Memory**: 8GB
   - **Storage**: 128GB
+- **Configuration**:
+  - **Backup**: Not configured.
+  - **Provisioner**: Manual
+  - **Automation**: Partial Ansible. 
+  - **Swap**: Manually configured
 
 ### batouri.openmrs.org
 - **Hostname:** gw116.iu.xsede.org
@@ -110,7 +131,11 @@ _Note: swap is enabled, probably manually_
   - **CPU**: 4
   - **Memory**: 8GB
   - **Storage**: 128GB
-
+- **Configuration**:
+  - **Backup**: Configured for ID and ldap.
+  - **Provisioner**: Manual
+  - **Automation**: Partial Ansible. 
+  - **Swap**: ??
 
 ## Digital Ocean
 
@@ -126,6 +151,11 @@ _Note: swap is enabled, probably manually_
   - **CPU**: 1
   - **Memory**: 0.5GB
   - **Storage**: 20GB
+- **Configuration**:
+  - **Backup**: NA.
+  - **Provisioner**: Manual
+  - **Automation**: Partial Ansible. 
+  - **Swap**: ??
 
 ### talk.openmrs.org
 _Note: Swap enabled_
@@ -140,6 +170,12 @@ _Note: Swap enabled_
   - **CPU**: 2
   - **Memory**: 2GB
   - **Storage**: 40GB
+- **Configuration**:
+  - **Backup**: Configured on application
+  - **Provisioner**: Manual
+  - **Automation**: Partial Ansible. 
+  - **Swap**: ??
+
 
 ## Jetstream
 
@@ -161,7 +197,50 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **CPU**: 6
   - **Memory**: 16GB
   - **Storage**: 60GB
-  - **Cost 1y DO**: 1920
+- **Configuration**:
+  - **Backup**: NA
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
+
+### melong.openmrs.org
+- **Hostname:** melong.openmrs.org
+- **IPs:** 149.165.168.255
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - JIRA (new WIP)
+- **DNS**:
+  - issues-new.openmrs.org
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
+  - **Data Storage**: 40GB
+- **Configuration**:
+  - **Backup**: ??
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
+
+
+### menji.openmrs.org
+- **Hostname:** menji.openmrs.org
+- **IPs:** 149.165.169.4
+- **OS:** Ubuntu 16.04 LTS
+- **Applications:**
+  - Confluence (new WIP)
+- **DNS**:
+  - wiki-new.openmrs.org
+- **Specifications**:
+  - **CPU**: 2
+  - **Memory**: 4GB
+  - **Storage**: 20GB
+  - **Data Storage**: 40GB
+- **Configuration**:
+  - **Backup**: ??
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
 
 ### meru.openmrs.org
 - **Hostname:** meru.openmrs.org
@@ -178,6 +257,11 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **Memory**: 4GB
   - **Storage**: 20GB
   - **Data Storage**: 20GB
+- **Configuration**:
+  - **Backup**: Configured. 
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
 
 ### nairobi.openmrs.org
 - **Hostname:** nairobi.openmrs.org
@@ -196,6 +280,11 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **Memory**: 16GB
   - **Storage**: 60GB
   - **Data Storage**: 60GB
+- **Configuration**:
+  - **Backup**: Configured. 
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
 
 ### thika.openmrs.org
 - **Hostname:** thika.openmrs.org
@@ -207,9 +296,13 @@ _Note: This is a docker host only for refapp environments, and it's completely c
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 20GB
+- **Configuration**:
+  - **Backup**: NA. 
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
 
 ### watamu.openmrs.org
-_Note: This is a docker host, and it's completely created by ansible. Infra was created by terraform_
 - **Hostname:** watamu
 - **IPS:** 129.114.104.70
 - **OS:** Ubuntu 16.04 LTS
@@ -221,6 +314,11 @@ _Note: This is a docker host, and it's completely created by ansible. Infra was 
   - **CPU**: 2
   - **Memory**: 4GB
   - **Storage**: 20GB
+- **Configuration**:
+  - **Backup**: Available. 
+  - **Provisioner**: Terraform
+  - **Automation**: Fully Ansible. 
+  - **Swap**: None.
 
 ## osuosl
 
