@@ -25,7 +25,7 @@ Static resources, including javadoc API documentation, are hosted at [resources.
 # Deployment
 Configured via terraform, it's composed of a public S3 (object store), Cloudfront (CDN with http redirect) and ACM (for https certificates). 
 
-Bamboo has a user configured as global variables to deploy files to this bucket. 
+Bamboo has a user configured as global variables to deploy files to this bucket. Example: <https://ci.openmrs.org/browse/DAT-DAT>
 
 # Logs location
 _s3://openmrs-docs-logs_
