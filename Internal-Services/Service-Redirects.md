@@ -1,28 +1,23 @@
 # Hosts
-  - Staging: dschang/XSEDE
-  - Production: bafoussam/XSEDE
+  - DNS provider
+  - campo/Jetstream
 
 # License
 No license.
 
 # Description of the services
-
-## Error reporting
-A custom SCRAP tool is used for automatic error reporting from OpenMRS instances. Code is available at [openmrs/openmrs-contrib-scrap](https://github.com/openmrs/openmrs-contrib-scrap). OpenMRS implementations are configured with a Global Property `reportProblem.url` that points to this service &ndash; e.g., see [this page](http://demo.openmrs.org/openmrs/adminui/systemadmin/globalproperties/manageGlobalProperties.page#/list) on demo.
-
-## Http redirect
-While our DNS provide support certain HTTP redirects, some are configured in our apache.  
+Our DNS can support HTTP redirect without URL manipulation. 
+Otherwise, it's used some are configured in nginx.  
 
 # How to access it
-  - <http://errors.openmrs.org>
+  - DNS provider
+  - <https://mavenrepo.openmrs.org>
 
 # How to restart it
-`sudo service apache2 restart`
-
-_Note: Apache is shared with multiple applications on the same box. Check the [Server Inventory](Server Inventory)_
+`sudo service nginx restart`
 
 # Logs location
-_/var/log/apache2_
+_/var/log/nginx/mavenrepo_
 
 # Configuration files
-_/etc/apache2/sites-available_
+_/etc/nginx/sites-enabled_
