@@ -53,7 +53,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Crowd](Service-ID-Crowd)
     - [Whitelisting IP addresses](Whitelist-IP)
   - [Static pages and resources](Service-Static-Assets)
-  - [HTTP Redirects](Service-Redirect)
+  - [HTTP Redirects](Service-Redirects)
   - [Errors report](Service-Errors)
   - [Implementation ID](Service-Impl)
   - [SVN](Service-SVN)
