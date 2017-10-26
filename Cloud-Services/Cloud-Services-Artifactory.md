@@ -2,7 +2,7 @@
 Maven repository for all OpenMRS artifacts including modules, wars, standalones. It is designated for developers and CIs.
 
 # How to access it
-The service should not be accessed by clients directly rather than through redirects (in case we switch a provider in the future). There are a couple of redirects configured for clients:
+The service should not be accessed by clients directly rather than through [redirects](Service-Redirects) (in case we switch a provider in the future). There are a couple of redirects configured for clients:
 
 1. Artifactory UI: <https://mavenrepo.openmrs.org/> -> <https://openmrs.jfrog.io>
 Redirects, which can be utilized by maven:
