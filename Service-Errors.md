@@ -6,20 +6,17 @@
 No license.
 
 # Description of the services
-
-## Error reporting
-A custom SCRAP tool is used for automatic error reporting from OpenMRS instances. Code is available at [openmrs/openmrs-contrib-scrap](https://github.com/openmrs/openmrs-contrib-scrap). OpenMRS implementations are configured with a Global Property `reportProblem.url` that points to this service &ndash; e.g., see [this page](http://demo.openmrs.org/openmrs/adminui/systemadmin/globalproperties/manageGlobalProperties.page#/list) on demo.
+This service is currently not available. 
+<https://talk.openmrs.org/t/error-while-connecting-to-the-implementation-server-to-verify-implementation/11169>
+<https://talk.openmrs.org/t/docs-and-resources-migration/13758>
+<https://wiki.openmrs.org/display/docs/Implementation+Id>
 
 # How to access it
-  - <http://errors.openmrs.org>
+  - <http://docs.openmrs.org/tools/implementationid>
 
 # How to restart it
-`sudo service apache2 restart`
-
-_Note: Apache is shared with multiple applications on the same box. Check the [Server Inventory](Server Inventory)_
 
 # Logs location
-_/var/log/apache2_
 
 # Configuration files
-_/etc/apache2/sites-available_
+
