@@ -59,7 +59,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
-  - [Wordpress] (Service-Wordpress)
+  - [Wordpress](Service-Wordpress)
 - OpenMRS and OCL servers
   - [Demo,Dev, QA, UAT](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
