@@ -1,3 +1,6 @@
+Servers generated from terraform can be found in <https://docs.openmrs.org/infrastructure/vms.html>
+
+
 # Production
 
 ## XSEDE
