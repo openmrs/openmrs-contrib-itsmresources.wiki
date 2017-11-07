@@ -1,4 +1,12 @@
-Jetstream Servers documentation can be found in <https://docs.openmrs.org/infrastructure/vms.html>
+
+# Jetstream
+
+
+**Automated documentation for Jetstream servers can be found in <https://docs.openmrs.org/infrastructure/vms.html>**
+
+
+
+***
 
 
 # Production
