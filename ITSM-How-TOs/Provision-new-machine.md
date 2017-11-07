@@ -9,6 +9,9 @@ _Note: Jetstream migration guidelines in [here](Migration-to-Jetstream)_
       - Check the DNS aliases. Each application/port publicly accessible should be using a different DNS record, as we aim to only use port 443 for all our web applications.
       - Run terraform using `./build plan <machine>` and `./build apply <machine>`
       - Wait for the machine to complete the initial apt update. Modify terraform variable `update_os` to true, and apply terraform again to update packages. 
+      - Update documentation:
+        - `./build docs`
+        - `./build plan docs && ./build apply docs`
 
 At this point, machine will be only accessible using root/[terraform private key](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/conf/provisioning/ssh)
    
