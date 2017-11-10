@@ -2,7 +2,7 @@
  - Admin Groups for modulus: Modulus-administrators
  - Admin Groups for Crowd: crowd-administrators
  - Admin Group for JIRA: jira-administrators
- - Admin Group for Confluence: confluence-administrator
+ - Admin Group for Confluence: confluence-administrators
 
 Bamboo is not connected to OpenmrsID, and rather has local users.
 
