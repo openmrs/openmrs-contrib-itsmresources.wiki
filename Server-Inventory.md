@@ -43,7 +43,6 @@
 - **Applications:**
   - Modulus (Tomcat)
   - Redirects (Apache)
-  - Resources (Apache)
   - Atlas (Apache)
 - **DNS:**
   - modules.openmrs.org (149.165.228.74)
