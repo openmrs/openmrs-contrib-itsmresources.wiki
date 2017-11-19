@@ -42,11 +42,10 @@
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
   - Modulus (Tomcat)
-  - Redirects (Apache)
+  - Errors/Scrap (Apache)
   - Atlas (Apache)
 - **DNS:**
   - modules.openmrs.org (149.165.228.74)
-  - redirect.openmrs.org (149.165.228.76)
   - errors.openmrs.org (149.165.228.76)
   - atlas.openmrs.org (149.165.228.78)
 - **Specifications**:
