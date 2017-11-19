@@ -43,11 +43,9 @@
 - **Applications:**
   - Modulus (Tomcat)
   - Errors/Scrap (Apache)
-  - Atlas (Apache)
 - **DNS:**
   - modules.openmrs.org (149.165.228.74)
   - errors.openmrs.org (149.165.228.76)
-  - atlas.openmrs.org (149.165.228.78)
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 8GB
@@ -236,7 +234,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 # Staging
 ## XSEDE
 
-### dschang.openmrs.org
+### dschang.openmrs.org - decommissioned
 - **Hostname:** gw82.iu.xsede.org
 - **IPs:** 149.165.228.47
 - **OS:** Ubuntu 16.04 LTS
@@ -257,7 +255,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**: 8GB
   - **Storage**: 128GB
 
-### djoum.openmrs.org
+### djoum.openmrs.org - decommissioned
 - **Hostname:** gw121.iu.xsede.org
 - **IPs:** 149.165.228.119
 - **OS:** Ubuntu 16.04 LTS
@@ -317,7 +315,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Storage**:
 
 
-### devtest03.openmrs.org
+### devtest03.openmrs.org - decommissioned. 
 - **Hostname:** gw92.iu.xsede.org
 - **IPs:** 149.165.228.89
 - **OS:** Ubuntu 14.04 LTS
