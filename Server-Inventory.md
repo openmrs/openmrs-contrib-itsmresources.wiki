@@ -74,7 +74,7 @@
   - **Automation**: Ansible and puppet
   - **Swap**: Manually configured
 
-### bamenda.openmrs.org
+### bamenda.openmrs.org - decommissioned
 - **Hostname:** gw81.iu.xsede.org
 - **IPs:**
   - 149.165.228.46
