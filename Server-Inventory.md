@@ -74,26 +74,6 @@
   - **Automation**: Ansible and puppet
   - **Swap**: Manually configured
 
-### bamenda.openmrs.org - decommissioned
-- **Hostname:** gw81.iu.xsede.org
-- **IPs:**
-  - 149.165.228.46
-  - 149.165.228.68
-  - 149.165.228.70
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:**
-  - Confluence
-- **DNS:**
-  - wiki.openmrs.org (149.165.228.68)
-- **Specifications**:
-  - **CPU**: 4
-  - **Memory**: 12GB
-  - **Storage**: 128GB
-- **Configuration**:
-  - **Backup**: Not configured.
-  - **Provisioner**: Manual
-  - **Automation**: Partial Ansible. 
-  - **Swap**: Manually configured
 
 ### banyo.openmrs.org
 - **Hostname:** gw79.iu.xsede.org
@@ -231,47 +211,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - Wordpress (blogs)
 
 
-# Staging
-## XSEDE
-
-### dschang.openmrs.org - decommissioned
-- **Hostname:** gw82.iu.xsede.org
-- **IPs:** 149.165.228.47
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - Modulus (Tomcat)
-  - Redirects (Apache)
-  - Resources (Apache)
-  - Atlas (Apache)
-- **DNS:**
-  - modules-stg.openmrs.org (149.165.228.75)
-  - redirect-stg.openmrs.org (149.165.228.77)
-  - resources-stg.openmrs.org (149.165.228.79)
-  - errors-stg.openmrs.org (149.165.228.77)
-  - atlas-stg.openmrs.org (149.165.228.79)
-  - mavenrepo-stg.openmrs.org (149.165.228.77) - redirect
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 8GB
-  - **Storage**: 128GB
-
-### djoum.openmrs.org - decommissioned
-- **Hostname:** gw121.iu.xsede.org
-- **IPs:** 149.165.228.119
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - JIRA
-  - ID Dashboard
-  - OpenLDAP
-  - Crowd
-- **DNS:**
-  - issues-stg.openmrs.org (149.165.228.65)
-  - id-stg.openmrs.org (149.165.228.67)
-- **Specifications**:
-  - **CPU**: 4
-  - **Memory**: 4GB
-  - **Storage**: 128GB
-
 # Development
 ## XSEDE
 
@@ -313,20 +252,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **CPU**:
   - **Memory**:
   - **Storage**:
-
-
-### devtest03.openmrs.org - decommissioned. 
-- **Hostname:** gw92.iu.xsede.org
-- **IPs:** 149.165.228.89
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:**
-  - OpenMRS - Test Environment
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 4GB
-  - **Storage**: 50GB
 
 ### devtest04.openmrs.org
 - **Hostname:** gw123.iu.xsede.org
