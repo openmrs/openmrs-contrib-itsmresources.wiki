@@ -82,10 +82,9 @@
   - 149.165.228.60
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
-  - Bamboo
   - Sonar
 - **DNS:**
-  - ci.openmrs.org (149.165.228.60)
+  - sonar.openmrs.org (149.165.228.60)
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 8GB
