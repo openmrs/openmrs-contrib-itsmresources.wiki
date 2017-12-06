@@ -25,12 +25,19 @@ Continuous Integration tool.
 # How to restart it
 
 ## Server
-`$service bamboo restart`
+```
+$ service bamboo restart
+```
 
 If Bamboo Server is down for more than one hour, the agents need to be restarted as well.
 
 ## Agents
 
+
+```
+$ service bamboo-agent1 restart
+```
+OR:
 ```
 $ sudo su - bamboo-agent
 $ ./bamboo-agent/bin/bamboo-agent.sh restart
