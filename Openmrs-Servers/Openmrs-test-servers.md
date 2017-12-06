@@ -7,7 +7,6 @@ uat01|uat-platform.openmrs.org| OpenMRS Platform Release Testing |
 garissa(docker)|uat-refapp.openmrs.org| OpenMRS RefApp Release Testing|
 garissa(docker)|demo.openmrs.org|OpenMRS RefApp Stable release|
 dev00|mdsbuilder.openmrs.org|Metadata Sharing Builder
-dev03||OpenMRS development Testing
 dev04||OpenMRS development Testing
 
 
