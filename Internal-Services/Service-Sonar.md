@@ -9,7 +9,7 @@ No license.
 Code quality reports. The data comes from Bamboo builds.
 
 # How to access it
-<https://ci.openmrs.org/sonar/>
+<https://sonar.openmrs.org/sonar/>
 There's an admin user in our shared credentials, and Rafal has an admin user too.
 
 # How to restart it
