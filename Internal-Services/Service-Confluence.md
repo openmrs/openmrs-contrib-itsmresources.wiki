@@ -19,6 +19,7 @@ service confluence restart
 
 ```
 /data/confluence_home/logs/atlassian*.log
+/opt/confluence/logs/*
 ```
 
 # Backup restoring
