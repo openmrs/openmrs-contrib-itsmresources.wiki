@@ -45,6 +45,9 @@ Always use 'su -' instead of 'su', otherwise npm based builds will start failing
 _/data/bamboo_home/logs_
 
 ## Agents
-$ tail -f /home/bamboo-agent/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
-$ tail -f /home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
+
+```
+/home/bamboo-agent/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
+/home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
+```
 
