@@ -1,7 +1,7 @@
 # Environments:
 <https://wiki.openmrs.org/x/-oO8Bg>
 
-Non-dockerised environments:
+### Non-dockerised environments:
 
 Name|Alias|Purpose
 -----------|-------------|------
