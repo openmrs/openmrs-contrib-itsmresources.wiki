@@ -1,5 +1,6 @@
 # Hosted by
 Telegram and IRC
+(potentially slack?)
 
 # Description of the service
 
