@@ -13,24 +13,6 @@
 
 ## XSEDE
 
-### bafia.openmrs.org
-- **Hostname:** gw107.iu.xsede.org
-- **IPs:** 149.165.228.105
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - Bamboo Remote agent #1
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 4
-  - **Memory**: 8 GB
-  - **Storage**: 64 GB
-- **Configuration**:
-  - **Backup**: NA
-  - **Provisioner**: Manual
-  - **Automation**: Ansible and puppet. 
-  - **Swap**: Manually configured. 
-
 ### bafoussam.openmrs.org
 - **Hostname:** gw83.iu.xsede.org
 - **IPs:**
@@ -55,25 +37,6 @@
   - **Provisioner**: Manual
   - **Automation**: Partial Ansible. 
   - **Swap**: ? 
-
-### bafut.openmrs.org
-- **Hostname:** gw108.iu.xsede.org
-- **IPs:** 149.165.228.106
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - Bamboo Remote agent #2
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 4
-  - **Memory**: 8GB
-  - **Storage**: 64GB
-- **Configuration**:
-  - **Backup**: NA
-  - **Provisioner**: Manual
-  - **Automation**: Ansible and puppet
-  - **Swap**: Manually configured
-
 
 ### banyo.openmrs.org
 - **Hostname:** gw79.iu.xsede.org
