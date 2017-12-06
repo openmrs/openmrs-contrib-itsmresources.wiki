@@ -60,8 +60,8 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
   - [Wordpress](Service-Wordpress)
-- OpenMRS and OCL servers
-  - [Demo,Dev, QA, UAT](Openmrs-test-servers)
+- Test environments and servers
+  - [OpenMRS Test environments](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
   - [OCL](OpenConcept-Lab)
   - [OpenHIM](OpenHIM)
