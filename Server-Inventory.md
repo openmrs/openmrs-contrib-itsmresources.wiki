@@ -215,9 +215,9 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**:
   - **Storage**:
 
-### devtest04.openmrs.org
-- **Hostname:** gw123.iu.xsede.org
-- **IPs:** 149.165.228.121
+### devtest03.openmrs.org
+- **Hostname:** gw92.iu.xsede.org
+- **IPs:** 149.165.228.89
 - **OS:** Ubuntu 14.04 LTS
 - **Applications:**
   - OpenMRS - Test Environment
