@@ -2,5 +2,6 @@
   - Start maintenance in status.io and pause alerts in pingdom 
   - Change version and MD5 variables in host_var files
   - Stop service manually on host
+  - Take a backup of database (from inside the docker container) and copy it to the host
   - Move installation folder: `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/production --limit lobi.openmrs.org --tags docker,bamboo site.yml```
