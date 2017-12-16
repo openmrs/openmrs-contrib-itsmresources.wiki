@@ -24,6 +24,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [New ITSM member](Including-a-new-ITSM-member)
   - [Allow user to SSH into a VM](Setup-SSH-Access)
   - [Provision new machine](Provision-new-machine)
+  - [Upgrade atlassian product](Upgrade-atlassian-product)
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
   - [How to debug docker-compose application](How-to-debug-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
