@@ -20,6 +20,7 @@ It keeps a copy of users in OpenLDAP and MongoDB. When modifying a user via form
 # How to restart it
 
 ```
+cd /root/docker/id
 docker-compose restart web
 ```
 
@@ -27,4 +28,3 @@ docker-compose restart web
 Add `LOG_LEVEL=trace` to the docker environment variables. Omitting this will force it to only at the `info` level.
 
 # Logs location
-- `/opt/id/data/logs/openmrsid.log`
