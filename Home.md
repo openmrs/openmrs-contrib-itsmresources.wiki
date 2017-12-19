@@ -51,7 +51,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [ID Dashboard + Formage](Service-ID-Dashboard)
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
-    - [Whitelisting IP addresses](Whitelist-IP)
   - [Static pages and resources](Service-Static-Assets)
   - [HTTP Redirects](Service-Redirects)
   - [Errors report](Service-Errors)
@@ -97,6 +96,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Changing "IT on call"](Changing-IT-on-Call)
     - [Move IP in XSEDE](Move-IP)
     - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
+    - [Whitelisting IP addresses](Whitelist-IP)
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
