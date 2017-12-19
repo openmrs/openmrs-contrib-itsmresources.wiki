@@ -1,6 +1,5 @@
 # Location
-  - Staging: djoum/XSEDE
-  - Production: batouri/XSEDE
+  - Production: bagaroi/Jetstream
 
 # License
 No license.
