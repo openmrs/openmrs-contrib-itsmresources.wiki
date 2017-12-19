@@ -1,6 +1,5 @@
 # Location
-  - Staging: djoum/XSEDE
-  - Production: batouri/XSEDE
+  - Production: ako/Jetstream
 
 # License
 No license.
@@ -11,7 +10,7 @@ Since OpenLDAP communicates with Atlassian Crowd and ID Dashboard, we do not exp
 
 # How to access it
 
-OpenLDAP is now dockerized as part of ID Dashboard. It listens on 127.0.0.1:389 and does not use TLS as it's not publicly accessible.
+OpenLDAP is now dockerized as part of ID Dashboard. It listens on 127.0.0.1:689. It's only accessible from ambam machine. 
 
 # How to restart it
 
