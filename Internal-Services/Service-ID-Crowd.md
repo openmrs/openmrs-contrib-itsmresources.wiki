@@ -1,6 +1,5 @@
 # Location
-  - Staging:
-  - Production: batouri/XSEDE
+  - Production: ambam/XSEDE
 
 # License
 Free license renewed every year.
@@ -9,21 +8,15 @@ Free license renewed every year.
 Interface between OpenLDAP and Atlassian products.
 
 # How to access it
-<https://id.openmrs.org/crowd/>
+<https://crowd.openmrs.org/>
 
 # How to restart it
 ```
-sudo su -
 service crowd restart
-exit
 ```
 
 # How to setup new box
-dump db on old box
-scp over /opt/crowd* and dbdump
-chown -R crowd:crowd /opt/crowd*
-set home dir in /opt/crowd/crowd-webapps
-create db and import
+Ansible. 
 
 # Logs location
 _/opt/crowd/apache-tomcat/logs/_
