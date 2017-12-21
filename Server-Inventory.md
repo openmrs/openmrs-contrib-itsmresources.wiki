@@ -58,7 +58,7 @@
   - **Automation**: Partial Ansible. 
   - **Swap**: Manually configured
 
-### batouri.openmrs.org
+### batouri.openmrs.org (deprecated)
 - **Hostname:** gw116.iu.xsede.org
 - **IPs:**
   - 149.165.228.114
@@ -67,11 +67,7 @@
   - 149.165.228.66
 - **OS:** Ubuntu 16.04 LTS
 - **Applications:**
-  - ID Dashboard
-  - OpenLDAP
-  - Crowd
 - **DNS:**
-  - id.openmrs.org (149.165.228.66)
 - **Specifications**:
   - **CPU**: 4
   - **Memory**: 8GB
