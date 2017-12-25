@@ -59,6 +59,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [HTTP Redirects](Service-Redirects)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
+  - [Quizgrader](Service-quizgrader)
 - PaaS Services
   - [Static pages and resources](Service-Static-Assets)
   - [SVN](Service-SVN)
