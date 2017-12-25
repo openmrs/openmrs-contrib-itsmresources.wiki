@@ -11,3 +11,9 @@ It's the public website.
 
 <https://openmrs.org/admin>
 Several different users are administrators.
+
+  - <http://openmrs.org/wp-admin>
+
+# Managing users
+
+New users can be created by administrators from <http://openmrs.org/wp-admin/user-new.php>. For the purpose of adding Release Notes you need to assign a new user the Author role.
