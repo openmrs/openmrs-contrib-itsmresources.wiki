@@ -58,7 +58,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
-  - [Wordpress](Service-Wordpress)
 - Test environments and servers
   - [OpenMRS Test environments](Openmrs-test-servers)
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
@@ -73,7 +72,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
   - [CI/Travis](Cloud-Services-CI)
-  - [OpenMRS Website](Cloud-Services-Website)
+  - [OpenMRS Website/Wordpress](Cloud-Services-Website)
   - [Status page](Cloud-Services-Status)
   - [Alerting/Pingdom](Cloud-Services-Alerting)
   - [Alerting and Monitoring/Datadog](Cloud-Services-Monitoring)
