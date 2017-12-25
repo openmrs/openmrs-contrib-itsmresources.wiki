@@ -44,7 +44,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
   - [OCL](OpenConcept-Lab)
   - [OpenHIM](OpenHIM)
-- Internal/on premises Services
+- On premises Services
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
   - [CI/Bamboo](Service-Bamboo)
@@ -57,8 +57,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
   - [HTTP Redirects](Service-Redirects)
-  - [Errors report](Service-Errors)
-  - [Implementation ID](Service-Impl)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
 - PaaS Services
@@ -100,3 +98,5 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
+    - [Errors report](Service-Errors)
+    - [Implementation ID](Service-Impl)
