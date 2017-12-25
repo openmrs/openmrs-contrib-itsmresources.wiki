@@ -1,3 +1,3 @@
-_Note: migrate to letsencrypt_
+_Note: migrate to letsencrypt instead_
 
 _GoDaddy????_
