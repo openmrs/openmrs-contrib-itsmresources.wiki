@@ -39,9 +39,8 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [OSUOSL](Provider-OSUOSL)
   - [XSEDE](Provider-XSEDE)
   - [MediaTemple](Provider-MediaTemple)
-- Test environments and servers
-  - [OpenMRS Test environments](Openmrs-test-servers)
-  - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
+- OpenMRS environments and related servers
+  - [OpenMRS environments](Openmrs-test-servers)
   - [OCL](OpenConcept-Lab)
   - [OpenHIM](OpenHIM)
 - On premises Services
