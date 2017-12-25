@@ -39,6 +39,11 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [OSUOSL](Provider-OSUOSL)
   - [XSEDE](Provider-XSEDE)
   - [MediaTemple](Provider-MediaTemple)
+- Test environments and servers
+  - [OpenMRS Test environments](Openmrs-test-servers)
+  - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
+  - [OCL](OpenConcept-Lab)
+  - [OpenHIM](OpenHIM)
 - Internal/on premises Services
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
@@ -51,19 +56,17 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [ID Dashboard + Formage](Service-ID-Dashboard)
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
-  - [Static pages and resources](Service-Static-Assets)
   - [HTTP Redirects](Service-Redirects)
   - [Errors report](Service-Errors)
   - [Implementation ID](Service-Impl)
-  - [SVN](Service-SVN)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
-- Test environments and servers
-  - [OpenMRS Test environments](Openmrs-test-servers)
-  - [Metadata Builder environment/mdsbuilder](Openmrs-mdsbuilder)
-  - [OCL](OpenConcept-Lab)
-  - [OpenHIM](OpenHIM)
-- External/Cloud Services
+- PaaS Services
+  - [Static pages and resources](Service-Static-Assets)
+  - [SVN](Service-SVN)
+  - [RSS/Planet](Service-Planet)
+  - [Meeting notes/Etherpad](Service-Etherpad)
+- SaaS/Cloud Services
   - [Maven Repository/Artifactory](Cloud-Services-Artifactory)
   - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
@@ -86,8 +89,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Translations/Transifex](Cloud-Services-Translations)
   - [Guides/Floss](Cloud-Services-Guides)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
-  - [Meeting notes/Etherpad](Service-Etherpad)
-  - [RSS/Planet](Service-Planet)
 - Software Licenses for developers
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - Obsolete docs:
