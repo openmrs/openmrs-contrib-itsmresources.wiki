@@ -13,7 +13,7 @@
 
 ## XSEDE
 
-### bafoussam.openmrs.org
+### bafoussam.openmrs.org (deprecated)
 - **Hostname:** gw83.iu.xsede.org
 - **IPs:**
   - 149.165.228.48
@@ -38,7 +38,7 @@
   - **Automation**: Partial Ansible. 
   - **Swap**: ? 
 
-### banyo.openmrs.org
+### banyo.openmrs.org 
 - **Hostname:** gw79.iu.xsede.org
 - **IPs:**
   - 149.165.228.44
@@ -172,7 +172,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 # Development
 ## XSEDE
 
-### int01.openmrs.org
+### int01.openmrs.org (deprecated)
 - **Hostname:** gw145.iu.xsede.org
 - **IPs:** 149.165.228.158
 - **OS:** Ubuntu 14.04 LTS
@@ -185,7 +185,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**: 12GB
   - **Storage**: 64GB
 
-### uat01.openmrs.org
+### uat01.openmrs.org (deprecated)
 - **Hostname:** gw152.iu.xsede.org
 - **IPs:** 149.165.228.149
 - **OS:** Ubuntu 14.04 LTS
@@ -198,7 +198,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**: 4GB
   - **Storage**: 64GB
 
-### devtest00.openmrs.org
+### devtest00.openmrs.org (deprecated)
 - **Hostname:** gw89.iu.xsede.org
 - **IPs:** 149.165.228.86
 - **OS:** Ubuntu 12.04 LTS
@@ -211,7 +211,7 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**:
   - **Storage**:
 
-### devtest03.openmrs.org
+### devtest03.openmrs.org (deprecated)
 - **Hostname:** gw92.iu.xsede.org
 - **IPs:** 149.165.228.89
 - **OS:** Ubuntu 14.04 LTS
