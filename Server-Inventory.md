@@ -38,16 +38,14 @@
   - **Automation**: Partial Ansible. 
   - **Swap**: ? 
 
-### banyo.openmrs.org 
+### banyo.openmrs.org (deprecated)
 - **Hostname:** gw79.iu.xsede.org
 - **IPs:**
   - 149.165.228.44
   - 149.165.228.60
 - **OS:** Ubuntu 12.04 LTS
 - **Applications:**
-  - Sonar
 - **DNS:**
-  - sonar.openmrs.org (149.165.228.60)
 - **Specifications**:
   - **CPU**: 2
   - **Memory**: 8GB
