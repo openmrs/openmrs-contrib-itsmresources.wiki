@@ -38,44 +38,6 @@
   - **Automation**: Partial Ansible. 
   - **Swap**: ? 
 
-### banyo.openmrs.org (deprecated)
-- **Hostname:** gw79.iu.xsede.org
-- **IPs:**
-  - 149.165.228.44
-  - 149.165.228.60
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:**
-- **DNS:**
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 8GB
-  - **Storage**: 128GB
-- **Configuration**:
-  - **Backup**: Not configured.
-  - **Provisioner**: Manual
-  - **Automation**: Partial Ansible. 
-  - **Swap**: Manually configured
-
-### batouri.openmrs.org (deprecated)
-- **Hostname:** gw116.iu.xsede.org
-- **IPs:**
-  - 149.165.228.114
-  - 149.165.228.62
-  - 149.165.228.64
-  - 149.165.228.66
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-- **DNS:**
-- **Specifications**:
-  - **CPU**: 4
-  - **Memory**: 8GB
-  - **Storage**: 128GB
-- **Configuration**:
-  - **Backup**: Configured for ID and ldap.
-  - **Provisioner**: Manual
-  - **Automation**: Partial Ansible. 
-  - **Swap**: ??
-
 ## Digital Ocean
 
 ### ndu.openmrs.org
