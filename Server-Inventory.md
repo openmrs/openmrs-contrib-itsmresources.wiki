@@ -158,19 +158,6 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
   - **Memory**: 4GB
   - **Storage**: 64GB
 
-### devtest00.openmrs.org (deprecated)
-- **Hostname:** gw89.iu.xsede.org
-- **IPs:** 149.165.228.86
-- **OS:** Ubuntu 12.04 LTS
-- **Applications:**
-  - OpenMRS - Metadata Builder Environment (mdsbuilder)
-- **DNS:**
-  - mdsbuilder.openmrs.org
-- **Specifications**:
-  - **CPU**:
-  - **Memory**:
-  - **Storage**:
-
 ### devtest03.openmrs.org (deprecated)
 - **Hostname:** gw92.iu.xsede.org
 - **IPs:** 149.165.228.89
