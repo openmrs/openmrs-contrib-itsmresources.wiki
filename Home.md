@@ -9,7 +9,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 
 - [Backups strategy](Backups-Strategy)
 - [Disaster recovery plan](Disaster-recovery-plan)
-- [Migration to Jetstream](Migration-to-Jetstream)
+- [Guidelines for New Servers](Guidelines-for-New-Servers)
 - [Monitoring and alerting overview](Monitoring-and-alerting-overview)
 - [Licensed/paid software](Licensed-software)
 - [Server Inventory](Server-Inventory)
