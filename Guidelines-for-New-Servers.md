@@ -8,6 +8,8 @@
 
  - Terraform can create files in _/etc/ansible/facts.d/_, to be used as custom facts by ansible. After they are provisioned, they can be modified manually if there are changes. 
 
+ - TACC datacenter tends to be more unstable (network), and it's blocked to be accessed from some countries (like Sri-Lanka). 
+
  - Do not use user docker for JIRA, Confluence, Crowd or Bamboo. They will also have their own mysql database, isolated. 
  - Every new machine should use let's encrypt ssh certificate.
  - It's preferable to use nginx over apache, for consistency.
