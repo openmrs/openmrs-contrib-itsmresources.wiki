@@ -1,5 +1,3 @@
-_More information on provider - [Jetstream](Provider+Jetstream)_
-
  - New machines should be created in [Jetstream](Provider+Jetstream), fully automated. 
    - Terraform
    - Ansible/Puppet
