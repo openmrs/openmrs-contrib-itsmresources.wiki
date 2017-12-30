@@ -1,4 +1,4 @@
-_Note: Jetstream migration guidelines in [here](Migration-to-Jetstream)_
+_Note: Guidelines in [here](Guidelines for New Servers)_
 
 ## Terraform
   - Use [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) to provision new machine. 
