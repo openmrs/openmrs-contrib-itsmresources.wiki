@@ -10,6 +10,8 @@
 
  - TACC datacenter tends to be more unstable (network), and it's blocked to be accessed from some countries (like Sri-Lanka). 
 
+ - Multiple services can live on the same machine, but make sure they belong to the same tier and have same backup configuration (all without backups or all with backups). 
+
  - Do not use user docker for JIRA, Confluence, Crowd or Bamboo. They will also have their own mysql database, isolated. 
  - Every new machine should use let's encrypt ssh certificate.
  - It's preferable to use nginx over apache, for consistency.
