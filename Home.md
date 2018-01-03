@@ -13,7 +13,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 - [Monitoring and alerting overview](Monitoring-and-alerting-overview)
 - [Licensed/paid software](Licensed-software)
 - [Server Inventory](Server-Inventory)
-  - [Desired Servers](Desired-Servers)
 - ITSM How-TOs
   - [Create new user (if ID doesn't work)](Create-new-user)
   - [Reset password of a user](Reset-User's-password)
@@ -95,6 +94,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Move IP in XSEDE](Move-IP)
     - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
     - [Whitelisting IP addresses](Whitelist-IP)
+    - [Desired Servers](Desired-Servers)
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
