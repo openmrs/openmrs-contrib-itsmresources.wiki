@@ -11,31 +11,6 @@
 
 # Production
 
-## XSEDE
-
-### bafoussam.openmrs.org (deprecated)
-- **Hostname:** gw83.iu.xsede.org
-- **IPs:**
-  - 149.165.228.48
-  - 149.165.228.72
-  - 149.165.228.74
-  - 149.165.228.76
-  - 149.165.228.78
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - Errors/Scrap (Apache)
-- **DNS:**
-  - errors.openmrs.org (149.165.228.76)
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 8GB
-  - **Storage**: 128GB
-- **Configuration**:
-  - **Backup**: Not configured.
-  - **Provisioner**: Manual
-  - **Automation**: Partial Ansible. 
-  - **Swap**: ? 
-
 ## Digital Ocean
 
 ### ndu.openmrs.org
@@ -125,33 +100,3 @@ _Note: Not controlled by ansible. SSH users defined in [media temple console](Pr
 - **OS:**
 - **Applications:**
   - Wordpress (blogs)
-
-
-# Development
-## XSEDE
-
-### int01.openmrs.org (deprecated)
-- **Hostname:** gw145.iu.xsede.org
-- **IPs:** 149.165.228.158
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:**
-  - OpenMRS - Test Environment
-- **DNS:**
-  - int-platform.openmrs.org
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 12GB
-  - **Storage**: 64GB
-
-### uat01.openmrs.org (deprecated)
-- **Hostname:** gw152.iu.xsede.org
-- **IPs:** 149.165.228.149
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:**
-  - OpenMRS - Test Environment
-- **DNS:**
-  - uat-platform.openmrs.org
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 4GB
-  - **Storage**: 64GB
