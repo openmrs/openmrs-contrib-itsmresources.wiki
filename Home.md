@@ -86,6 +86,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Translations/Transifex](Cloud-Services-Translations)
   - [Guides/Floss](Cloud-Services-Guides)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
+  - [Google Analytics](Cloud-Services-Analytics)
 - Software Licenses for developers
   - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 - Obsolete docs:
