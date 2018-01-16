@@ -42,6 +42,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [OCL](OpenConcept-Lab)
   - [OpenHIM](OpenHIM)
 - On premises Services
+  - [OpenMRS Website/Wordpress](Cloud-Services-Website)
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
   - [CI/Bamboo](Service-Bamboo)
@@ -71,7 +72,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
   - [CI/Travis](Cloud-Services-CI)
-  - [OpenMRS Website/Wordpress](Cloud-Services-Website)
   - [Status page](Cloud-Services-Status)
   - [Alerting/Pingdom](Cloud-Services-Alerting)
   - [Alerting and Monitoring/Datadog](Cloud-Services-Monitoring)
