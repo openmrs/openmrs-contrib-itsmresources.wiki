@@ -1,19 +1,29 @@
-# Hosted by
-Wordpress, on [Media Temple](Provider-MediaTemple).
+# Location
+  - Production: mua/Jetstream
 
-Not maintained by ansible, but by MediaTemple.
-More info can be found in <https://ac.mediatemple.net/services/guide/gs/index.mt?id=611108>
+# License
+Open source
 
 # Description of the service
-It's the public website.
+Main website
 
 # How to access it
+  - <https://openmrs.org>
+  - <https://openmrs.org/admin>
 
-<https://openmrs.org/admin>
-Several different users are administrators.
 
-  - <http://openmrs.org/wp-admin>
+# How to restart it
+Using docker
+
+# Logs location
+
+??
+
+# Backup restoring
+
 
 # Managing users
+
+Several different users are administrators.
 
 New users can be created by administrators from <http://openmrs.org/wp-admin/user-new.php>. For the purpose of adding Release Notes you need to assign a new user the Author role.
