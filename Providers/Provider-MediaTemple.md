@@ -1,5 +1,5 @@
 ## Usage
-Website (<http://openmrs.org>)
+Some wordpress instances (except our main website) <https://talk.openmrs.org/t/wordpress-extra-instances/15230/1>
 
 ## Costs
 Paid. Check <https://ac.mediatemple.net/services/guide/gs/billing.mt?id=611108>
