@@ -27,8 +27,8 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
   - [How to debug docker-compose application](How-to-debug-docker-compose-application)
   - [/dev/x stages for developers](Dev-stages-for-developers)
-  - [Changing On-call](Changing-on-call)
   - [Scheduling an outage](Scheduling-an-outage)
+  - [Setting shared access to Gmail](Access-to-shared-Gmail-account)
   - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
@@ -96,6 +96,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
     - [Whitelisting IP addresses](Whitelist-IP)
     - [Desired Servers](Desired-Servers)
+    - [Changing On-call](Changing-on-call)
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
