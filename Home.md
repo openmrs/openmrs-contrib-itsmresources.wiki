@@ -100,7 +100,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
-    - [Errors report](Service-Errors)
     - [Implementation ID](Service-Implementation-ID)
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
