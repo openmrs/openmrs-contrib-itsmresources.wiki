@@ -45,8 +45,10 @@ docker-compose logs -f
 
 # Troubleshooting
 
+## LDAP refusing to start
 If the docker container is refusing to start, a easy solution can be:
   - copy the data from the old volumes (check backup procedure)
   - destroy containers and volumes (`docker-compose down -v`)
   - start docker containers (`docker-compose up -d`)
   - apply the restore procedure
+
