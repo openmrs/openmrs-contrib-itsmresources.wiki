@@ -88,7 +88,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Google Analytics](Cloud-Services-Analytics)
   - [Mailing list archive](Cloud-Services-Mailing-List-Archive)
 - Software Licenses for developers
-  - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
+  - [IntelliJ (JetBrains)](Licenses-IntelliJ-\(JetBrains\))
 - Obsolete docs:
   - Old how-tos:
     - [Changing "IT on call"](Changing-IT-on-Call)
