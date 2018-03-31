@@ -1,5 +1,5 @@
 # Location
-  - Production: ambam/XSEDE
+  - Production: ambam/Jetstream
 
 # License
 Free license renewed every year.
