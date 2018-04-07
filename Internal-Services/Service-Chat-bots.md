@@ -3,7 +3,10 @@ No license.
 
 # Telegram Bot
 
-The Telegram bot runs on Digital Ocean (ndu). The steps taken to create and configure this bot are in /root/README. From these instructions:
+The Telegram bot runs on Digital Ocean (ndu). 
+It replicates the messages in IRC to Telegram. 
+
+The steps taken to create and configure this bot are in /root/README. From these instructions:
 
 ```
 # cd /opt
@@ -26,8 +29,11 @@ $ sudo su root -
 ```
 
 # IRC Bot
-The IRC bot runs on OSUOSL infrastructure. Email support@osuosl.org to get it restarted.
+The IRC bot runs on OSUOSL infrastructure. 
+We have limited sudoers access, and we can edit and restart this bot. 
 <https://wiki.openmrs.org/x/vAMjAw>
+
+This bot does a lot of things, including parsing some RSS into IRC. 
 
 # Scrum Bot
 Managed by darius
