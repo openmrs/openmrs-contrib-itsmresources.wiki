@@ -1,0 +1,1 @@
+Add a user to Developer group from here: https://sourceforge.net/p/openmrs/admin/groups/
