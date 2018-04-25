@@ -1,11 +1,11 @@
 # Hosts
-  - None
+  - Mokolo/Jetstream
 
 # License
-No license.
+In house. 
 
 # Description of the services
-This service is currently not available. 
+<https://issues.openmrs.org/browse/ITSM-4059>
 
 <https://talk.openmrs.org/t/error-while-connecting-to-the-implementation-server-to-verify-implementation/11169>
 
@@ -14,11 +14,11 @@ This service is currently not available.
 <https://wiki.openmrs.org/display/docs/Implementation+Id>
 
 # How to access it
-  - <http://docs.openmrs.org/tools/implementationid>
+  - Obsolete: <http://docs.openmrs.org/tools/implementationid>
+  - <https://implementation.openmrs.org/> | <https://github.com/openmrs/openmrs-contrib-implementationid>
 
 # How to restart it
+It's a dockerised app, so check [How-to-debug-docker-compose-application](How-to-debug-docker-compose-application)
 
-# Logs location
 
-# Configuration files
 
