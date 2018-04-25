@@ -58,6 +58,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
   - [Quizgrader](Service-quizgrader)
+  - [Implementation ID](Service-Implementation-ID)
 - PaaS Services
   - [Static pages and resources](Service-Static-Assets)
   - [SVN](Service-SVN)
@@ -100,6 +101,5 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
-    - [Implementation ID](Service-Implementation-ID)
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
