@@ -3,6 +3,7 @@
 
 # License
 In house. 
+<https://github.com/openmrs/openmrs-contrib-implementationid>
 
 # Description of the services
 Allow OpenMRS implementations to register a single implementationID to share concepts. 
@@ -16,7 +17,9 @@ Allow OpenMRS implementations to register a single implementationID to share con
 <https://wiki.openmrs.org/display/docs/Implementation+Id>
 
 # How to access it
-  - <https://implementation.openmrs.org/> | <https://github.com/openmrs/openmrs-contrib-implementationid>
+  - <https://implementation.openmrs.org/>
+
+Note that http->https is explicitly disabled, as the request sends passphrase.  
 
 Check the repository readme for details. 
 
