@@ -21,9 +21,6 @@ Access requires that you have an IU XSEDE account, have been added to the OpenMR
 * Pascal
 * Cintia
 * Mayank
-* Cha'gara
-* Ryan
-
 
 ### Enrolling in Jetstream
 
