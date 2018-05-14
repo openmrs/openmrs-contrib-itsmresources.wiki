@@ -73,6 +73,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
   - [CI/Travis](Cloud-Services-CI)
+  - [Coveralls](Cloud-Services-Coveralls)
   - [Status page](Cloud-Services-Status)
   - [Alerting/Pingdom](Cloud-Services-Alerting)
   - [Alerting and Monitoring/Datadog](Cloud-Services-Monitoring)
