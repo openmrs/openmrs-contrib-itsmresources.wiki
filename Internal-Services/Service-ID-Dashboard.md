@@ -21,7 +21,7 @@ It keeps a copy of users in OpenLDAP and MongoDB. When modifying a user via form
 
 ```
 cd /root/docker/id
-docker-compose restart web
+docker-compose restart id-web
 ```
 
 # Make logging more verbose
