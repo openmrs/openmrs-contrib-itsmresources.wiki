@@ -62,6 +62,7 @@ _Note: We have limited SSH to this machine <https://munin.osuosl.org/osuosl.org/
   - IRC bots
 - **DNS:**
   - svn.openmrs.org
+  - meetbot.openmrs.org
 
 ### web1.openmrs.org
 _Note: We don't have SSH access to this machine, and it's shared_
