@@ -1,6 +1,5 @@
 # Location
-  - Staging:
-  - Production:
+  - Production: osuosl
 
 # License
 No license.
