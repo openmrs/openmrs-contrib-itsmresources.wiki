@@ -28,7 +28,7 @@ $ sudo su root -
 # docker start teleirc
 ```
 
-# IRC Bot
+# Supybot IRC Bot
 The IRC bot runs on OSUOSL infrastructure. 
 We have limited sudoers access, and we can edit and restart this bot. 
 <https://wiki.openmrs.org/x/vAMjAw>
