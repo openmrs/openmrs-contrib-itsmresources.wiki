@@ -1,3 +1,6 @@
+## NOTE
+Free open source licenses for IntelliJ have ended. You can get details of this conversation at: https://talk.openmrs.org/t/free-open-source-licenses-for-intellij-have-ended/18579
+
 ## Background
 
 JetBrains (jetbrains.com), creator of the popular Java development environment [IntelliJ IDEA Java IDE](https://www.jetbrains.com/idea/) has graciously provided gratis licenses for OpenMRS developers since 2008.
@@ -91,6 +94,3 @@ Do we know you?
   - Email address: Be sure to use your @openmrs.org address!
   - Project role
   - Link to project role: https://wiki.openmrs.org/display/RES/Community+Management+Team
-
-## NOTE
-Free open source licenses for IntelliJ have ended. You can get details of this conversation at: https://talk.openmrs.org/t/free-open-source-licenses-for-intellij-have-ended/18579
