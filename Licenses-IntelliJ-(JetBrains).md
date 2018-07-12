@@ -92,5 +92,5 @@ Do we know you?
   - Project role
   - Link to project role: https://wiki.openmrs.org/display/RES/Community+Management+Team
 
-##NOTE
+## NOTE
 Free open source licenses for IntelliJ have ended. You can get details of this conversation at: https://talk.openmrs.org/t/free-open-source-licenses-for-intellij-have-ended/18579
