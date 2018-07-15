@@ -12,4 +12,10 @@
 
 ## Find big folders and files
 
-`du -a /var | sort -n -r | head -n 10`
+```
+# Find biggest folders
+du -sh /*
+
+# and search inside that folder
+du -a /var | sort -n -r | head -n 10
+```
