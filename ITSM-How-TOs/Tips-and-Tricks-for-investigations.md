@@ -9,3 +9,7 @@
 ## Close a hung SSH connection
 
 `\n~.` as in `<enter> tilde dot`
+
+## Find big folders and files
+
+`du -a /var | sort -n -r | head -n 10`
