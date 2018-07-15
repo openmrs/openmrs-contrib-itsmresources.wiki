@@ -14,4 +14,4 @@ Video and audioconferencing
 Old conferences will be available in:
 <https://www.uberconference.com/pastconferences>
 
-Creds in LP
+Creds in LP. Delegated access can be enabled to anyone with a uberconference account. 
