@@ -17,3 +17,4 @@ Old conferences will be available in:
 Creds in LP. Delegated access can be enabled to anyone with a uberconference account. 
 
 Links for the download files can be sent to anyone, as they don't need authentication. 
+Uberconference time is EDT. 
