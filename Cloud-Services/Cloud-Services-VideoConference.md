@@ -15,3 +15,5 @@ Old conferences will be available in:
 <https://www.uberconference.com/pastconferences>
 
 Creds in LP. Delegated access can be enabled to anyone with a uberconference account. 
+
+Links for the download files can be sent to anyone, as they don't need authentication. 
