@@ -52,3 +52,15 @@ If the docker container is refusing to start, a easy solution can be:
   - start docker containers (`docker-compose up -d`)
   - apply the restore procedure
 
+## Certificate expired
+
+If you restart crowd and there's a certificate problem when attempting to login, the ldap might be using an old certificate:
+
+```echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text```
+
+If the certificate is expired:
+  - SSH to ldap.openmrs.org
+  - go to `/etc/letencrypt/archive` and update all the links (files with a `1`) to the new version (e.g. `ln -fs fullchain3.pem fullchain1.pem`)
+  - reboot the machine
+
+That's caused by our inability to reconfigure the ldap certificates after we already initialised the database. 
