@@ -14,6 +14,8 @@ In order to do that, an authorised person should send a request to <support@osuo
 
 After successfully login to _openmrs1.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
 
+The machine is controlled by Chef so, except for the Supybot configuration
+
 Backups for openmrs are present on backup3.osuosl.org and are available on request.
 It is OSL's responsibility to upgrade openmrs and other administrative tasks.
 
