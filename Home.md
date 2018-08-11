@@ -89,8 +89,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
   - [Google Analytics](Cloud-Services-Analytics)
   - [Mailing list archive](Cloud-Services-Mailing-List-Archive)
-- Software Licenses for developers
-  - [IntelliJ (JetBrains)](Licenses-IntelliJ-\(JetBrains\))
 - Obsolete docs:
   - Old how-tos:
     - [Changing "IT on call"](Changing-IT-on-Call)
@@ -104,3 +102,5 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Modulus](Service-Modulus)
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
+  - Obsolete Software Licenses for developers
+    - [IntelliJ (JetBrains)](Licenses-IntelliJ-\(JetBrains\))
