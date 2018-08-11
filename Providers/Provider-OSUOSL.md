@@ -12,7 +12,7 @@ In order to do that, an authorised person should send a request to <support@osuo
   - uid (login name)
   - sshPublicKey
 
-After successfully login to _openmrs2.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
+After successfully login to _openmrs1.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
 
 Backups for openmrs are present on backup3.osuosl.org and are available on request.
 It is OSL's responsibility to upgrade openmrs and other administrative tasks.
