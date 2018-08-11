@@ -52,34 +52,26 @@ _Note: Swap enabled_
 
 ## osuosl
 
-### tiko.openmrs.org
-_Note: We have limited SSH to this machine <https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html>_
-- **Hostname:** openmrs.osuosl.org
-- **IPs:** 140.211.167.208
-- **OS:** Centos 5.8 (!)
+### openmrs1.osuosl.org
+_Note: We have limited SSH to this machine <https://munin.osuosl.org/osuosl.org/openmrs1.osuosl.org/index.html>_
+- **Hostname:** openmrs1.osuosl.org
 - **Applications:**
   - SVN
   - IRC bots
 - **DNS:**
   - svn.openmrs.org
-  - meetbot.openmrs.org
 
-### web1.openmrs.org
+### web2.openmrs.org
 _Note: We don't have SSH access to this machine, and it's shared_
-- **Hostname:** web1.osuosl.org
-- **IPs:** 140.211.167.209
-- **OS:** ?
 - **Applications:**
   - Planet
 - **DNS:**
   - planet.openmrs.org
 
-### notes.openmrs.org
+### etherpad.osuosl.org
 _Note: We don't have SSH access to this machine, and it's shared_
-- **Hostname:** etherpad-lite.osuosl.org
-- **IPs:** 140.211.15.8
-- **OS:** ?
 - **Applications:**
   - Etherpad
 - **DNS:**
-  - None
+  - test-notes.openmrs.org
+  - notes.openmrs.org
