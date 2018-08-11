@@ -12,7 +12,7 @@ In order to do that, an authorised person should send a request to <support@osuo
   - uid (login name)
   - sshPublicKey
 
-After successfully login to _openmrs.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
+After successfully login to _openmrs2.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
 
 Backups for openmrs are present on backup3.osuosl.org and are available on request.
 It is OSL's responsibility to upgrade openmrs and other administrative tasks.
@@ -21,7 +21,7 @@ It is OSL's responsibility to upgrade openmrs and other administrative tasks.
 
 System Uptime & Status: https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html
 Contacts
-Contact OSUOSL support via e-mail - support@osuosl.org - and reference VM “openmrs”. Support may also be available via IRC in Freenode channel #osuosl or via telephone at +1-541-737-9900.
+Contact OSUOSL support via e-mail - support@osuosl.org - and reference VM “openmrs1”. Support may also be available via IRC in Freenode channel #osuosl or via telephone at +1-541-737-9900.
 
 
-Etherpad and planet is in a different machine, shared with other users.
+Etherpad and planet are in a different machine shared with other users.
