@@ -64,3 +64,22 @@ If the certificate is expired:
   - reboot the machine
 
 That's caused by our inability to reconfigure the ldap certificates after we already initialised the database. 
+
+## Find user groups
+
+If you want to check if a user belongs to a group in LDAP, there's a bunch of way:
+  - Check formage (not working for most users), as mongodb has a copy of it. 
+  - Crowd. It might timeout
+  - JIRA or Wiki user management screen (if they've already logged in, as the groups are only loaded on those occasions)
+  - Straight in LDAP
+
+
+```
+ssh ldap.openmrs.org
+sudo -i
+docker exec -it ldap_ldap_1 bash
+ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "cn=jira-users,ou=groups,dc=openmrs,dc=org" -LLL | fgrep <username>
+ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "cn=confluence-users,ou=groups,dc=openmrs,dc=org" -LLL | fgrep <username>
+# creds in LP
+
+```
