@@ -4,7 +4,7 @@ No license.
 
 
 # Supybot IRC Bot
-@OpenMRSBot
+User: @OpenMRSBot
 
 The IRC bot runs on OSUOSL infrastructure. 
 We have limited sudoers access, and we can edit and restart this bot. 
@@ -22,6 +22,7 @@ Note that this machine is mostly maintained by Chef.
 
 
 # Telegram Bot
+User: TelegramBot9
 
 The Telegram bot runs on Digital Ocean (ndu). 
 It replicates the messages in IRC to Telegram. 
@@ -49,8 +50,23 @@ $ sudo su root -
 ```
 
 # Scrum Bot
-Managed by darius
+User: @omrs-scrum-bot
 
+Managed by darius
 Pascal has access to the box as well
 
 <https://github.com/djazayeri/openmrs-contrib-scrumbot>
+
+
+# botbot me Bot
+User: [d__d] 
+
+Provides IRC logs (cloud service)
+<https://botbot.me/freenode/openmrs/>
+<https://wiki.openmrs.org/x/EQAP>
+
+
+# statusbot
+User: statusbot
+[Status service](Cloud-Services-Status)
+
