@@ -32,6 +32,8 @@
   - **Swap**: ??
 
 ### talk.openmrs.org
+(This server is going to be terminated soon)
+
 _Note: Swap enabled_
 - **Hostname:** talk.openmrs.org
 - **IPs:** 188.226.173.54
