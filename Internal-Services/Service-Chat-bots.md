@@ -68,12 +68,14 @@ Provides IRC logs (cloud service)
 
 # statusbot
 User: @statusbot
+
 [Status service](Cloud-Services-Status)
 
 
 # ChanelServ
 User: @ChanServ
 ????
+
 ```
 [15:04] == ChanServ [ChanServ@services.]
 [15:04] ==  realname : Channel Services
