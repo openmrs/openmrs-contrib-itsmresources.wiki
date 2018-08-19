@@ -18,8 +18,7 @@ User: @statusbot
 # ChanelServ
 User: @ChanServ
 
-
-????
+Probably comes from ChanServ bot in freenode. 
 
 ```
 [15:04] == ChanServ [ChanServ@services.]
