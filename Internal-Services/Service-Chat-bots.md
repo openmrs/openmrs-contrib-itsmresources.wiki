@@ -1,6 +1,26 @@
 # License
 No license.
 
+
+
+# Supybot IRC Bot
+@OpenMRSBot
+
+The IRC bot runs on OSUOSL infrastructure. 
+We have limited sudoers access, and we can edit and restart this bot. 
+<https://wiki.openmrs.org/x/vAMjAw>
+
+This bot does a lot of things, including parsing some RSS into IRC. 
+
+To edit its configuration:
+```
+sudo vi /data/openmrs/supybot/OpenMRSBot.conf
+sudo systemctl reload limnoria
+sudo systemctl restart limnoria
+```
+Note that this machine is mostly maintained by Chef. 
+
+
 # Telegram Bot
 
 The Telegram bot runs on Digital Ocean (ndu). 
@@ -27,24 +47,6 @@ $ ssh ndu.openmrs.org
 $ sudo su root -
 # docker start teleirc
 ```
-
-# Supybot IRC Bot
-@OpenMRSBot
-
-The IRC bot runs on OSUOSL infrastructure. 
-We have limited sudoers access, and we can edit and restart this bot. 
-<https://wiki.openmrs.org/x/vAMjAw>
-
-This bot does a lot of things, including parsing some RSS into IRC. 
-
-To edit its configuration:
-```
-sudo vi /data/openmrs/supybot/OpenMRSBot.conf
-sudo systemctl reload limnoria
-sudo systemctl restart limnoria
-```
-Note that this machine is mostly maintained by Chef. 
-
 
 # Scrum Bot
 Managed by darius
