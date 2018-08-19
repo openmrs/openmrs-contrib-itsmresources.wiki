@@ -59,7 +59,7 @@ _Note: We have SSH to this machine, check [Provider-OSUOSL](Provider-OSUOSL)_
 - **Hostname:** openmrs1.osuosl.org
 - **Applications:**
   - SVN
-  - IRC bots
+  - IRC bot
 - **DNS:**
   - svn.openmrs.org
 
