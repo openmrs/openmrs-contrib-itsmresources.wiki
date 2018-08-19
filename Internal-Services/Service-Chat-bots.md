@@ -5,7 +5,7 @@ _Check [Cloud-Service-Chat-bots](Cloud-Service-Chat-bots) for our Cloud Chat Bot
 User: @OpenMRSBot
 
 The IRC bot runs on OSUOSL infrastructure. 
-We have limited sudoers access, and we can edit and restart this bot. 
+We have sudo access, and we can edit and restart this bot. 
 <https://wiki.openmrs.org/x/vAMjAw>
 
 This bot does a lot of things, including parsing some RSS into IRC. 
