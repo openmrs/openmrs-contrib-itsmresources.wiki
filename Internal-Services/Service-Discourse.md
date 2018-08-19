@@ -19,7 +19,6 @@ Forum/mailing list service.
 
 We also have to upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
-```
 
 # How to enable Automatic Badges
 
