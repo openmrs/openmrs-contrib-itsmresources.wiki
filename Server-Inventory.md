@@ -55,7 +55,7 @@ _Note: Swap enabled_
 ## osuosl
 
 ### openmrs1.osuosl.org
-_Note: We have limited SSH to this machine <https://munin.osuosl.org/osuosl.org/openmrs1.osuosl.org/index.html>_
+_Note: We have limited SSH to this machine_
 - **Hostname:** openmrs1.osuosl.org
 - **Applications:**
   - SVN
