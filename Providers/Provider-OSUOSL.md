@@ -5,23 +5,23 @@ IRC bot, SVN, Etherpad, Planet.
 No costs.
 
 ## Access
-We can request ssh access (with limited sudo) to openmrs machine (where the bots and SVN is running). 
+We can request ssh access (with sudo) to openmrs1 machine (where the bot and SVN are running). 
+
 In order to do that, an authorised person should send a request to <support@osuosl.org> and ask for the new user to be added to openmrs LDAP group, providing the following information:
   - Name
   - Email
-  - uid (login name)
+  - login name
   - sshPublicKey
 
-After successfully login to _openmrs1.osuosl.org_, running `sudo -l` should yield that you have access to certain supybot commands.
+After successfully login to _openmrs1.osuosl.org_, you will have to override your password with `passwd`. Running `sudo -l` should yield that you have full sudo access.
 
-The machine is controlled by Chef so, except for the Supybot configuration
+The machine is controlled by Chef so, except for the Supybot configuration. _Do not modify other files_.
 
-Backups for openmrs are present on backup3.osuosl.org and are available on request.
-It is OSL's responsibility to upgrade openmrs and other administrative tasks.
+Backups for openmrs1 are present on backup3.osuosl.org and are available on request.
+It is OSUOSL's responsibility to keep security patches and other administrative tasks.
 
 ## Support
 
-System Uptime & Status: https://munin.osuosl.org/osuosl.org/openmrs.osuosl.org/index.html
 Contacts
 Contact OSUOSL support via e-mail - support@osuosl.org - and reference VM “openmrs1”. Support may also be available via IRC in Freenode channel #osuosl or via telephone at +1-541-737-9900.
 
