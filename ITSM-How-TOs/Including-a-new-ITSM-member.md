@@ -26,6 +26,6 @@
     - jira-administrators
     - confluence-administrators
     - modulus-administrators
-  - Add them to Jetbrains
   - Add them to dockerhub org
   - Add them to bintray org
+  - Add them to jfrog org
