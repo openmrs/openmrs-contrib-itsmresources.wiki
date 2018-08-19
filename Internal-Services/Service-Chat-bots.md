@@ -22,7 +22,7 @@ Note that this machine is mostly maintained by Chef.
 
 
 # Telegram Bot
-User: TelegramBot9
+User: @TelegramBot9
 
 The Telegram bot runs on Digital Ocean (ndu). 
 It replicates the messages in IRC to Telegram. 
@@ -59,7 +59,7 @@ Pascal has access to the box as well
 
 
 # botbot me Bot
-User: [d__d] 
+User: @[d__d] 
 
 Provides IRC logs (cloud service)
 <https://botbot.me/freenode/openmrs/>
@@ -67,6 +67,16 @@ Provides IRC logs (cloud service)
 
 
 # statusbot
-User: statusbot
+User: @statusbot
 [Status service](Cloud-Services-Status)
 
+
+# ChanelServ
+User: @ChanServ
+????
+```
+[15:04] == ChanServ [ChanServ@services.]
+[15:04] ==  realname : Channel Services
+[15:04] ==  server   : services. [Atheme IRC Services]
+[15:04] == End of WHOIS
+```
