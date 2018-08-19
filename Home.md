@@ -32,7 +32,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
-  - [Bintray](Provider-Bintray)
   - [Digital Ocean](Provider-DO)
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
@@ -66,6 +65,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Meeting notes/Etherpad](Service-Etherpad)
 - SaaS/Cloud Services
   - [Maven Repository/Artifactory](Cloud-Services-Artifactory)
+  - [Binary Repository/Bintray](Cloud-Services-Bintray)
   - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
   - [SSL certs](Cloud-SSL-Certs)
