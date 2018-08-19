@@ -28,17 +28,21 @@ WARNING: invalid or improperly written queries can have adverse effects on Disco
 
 Temporarily enabling the Badge Query (SQL) field:
 
+```
 ssh to talk.openmrs.org
-$ ssh -t username@talk.openmrs.org \
-      'sudo /var/discourse/launcher enter web_only'
-root@talk-web-only:/var/www/discourse#  rails c
+sudo -i
+cd /opt/discourse
+launcher enter web'
+rails c
 [1] pry(main)> SiteSetting.enable_badge_sql = true
+```
 
 (go to OpenMRS Talk admin screen for badges, select a badge or create a new one, and you will see a Badge Query (SQL) box as one of the fields)
 
+```
 [2] pry(main)> SiteSetting.enable_badge_sql = false
 [3] pry(main)> exit
-root@talk-web-only:/var/www/discourse# exit
+```
 
 (the SQL box should be hidden again from the badge admin UI)
 
@@ -46,6 +50,7 @@ For example:
 
 /dev/2 badge is automatically assigned to users in the /dev/2 group using the following query:
 
+```
 with higher_groups AS (
   -- users also in groups above target are excluded
   select id from groups where name in ('dev3', 'dev4', 'dev5')
@@ -60,6 +65,7 @@ and not exists (
   where gu1.user_id = gu2.user_id
   and group_id in (select * from higher_groups)
 )
+```
 
 The query needs to return user ID, date badge was assigned (the query uses group assignment date), and a post references (not used in this example, so set to null). Once the query is entered, you should see a link beneath the field to preview the results (make sure it works as expected). You should also see a “Run revocation query” checkbox once the query field is filled in; check the revocation option to automatically remove the badge from users who are not returned by the query.
 
