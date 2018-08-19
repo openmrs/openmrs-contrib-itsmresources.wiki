@@ -1,6 +1,4 @@
-# License
-No license.
-
+_Check [Cloud-Service-Chat-bots](Cloud-Service-Chat-bots) for our Cloud Chat Bots_
 
 
 # Supybot IRC Bot
@@ -57,30 +55,3 @@ Pascal has access to the box as well
 
 <https://github.com/djazayeri/openmrs-contrib-scrumbot>
 
-
-# botbot me Bot
-User: @[d__d] 
-
-Provides IRC logs (cloud service)
-<https://botbot.me/freenode/openmrs/>
-<https://wiki.openmrs.org/x/EQAP>
-
-
-# statusbot
-User: @statusbot
-
-[Status service](Cloud-Services-Status)
-
-
-# ChanelServ
-User: @ChanServ
-
-
-????
-
-```
-[15:04] == ChanServ [ChanServ@services.]
-[15:04] ==  realname : Channel Services
-[15:04] ==  server   : services. [Atheme IRC Services]
-[15:04] == End of WHOIS
-```
