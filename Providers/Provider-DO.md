@@ -1,5 +1,5 @@
 ## Usage
-Discourse (talk), bots.
+Bots.
 
 ## Costs
 We pay full price for the services used.
