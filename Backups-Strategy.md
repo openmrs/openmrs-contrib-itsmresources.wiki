@@ -8,7 +8,6 @@ Files are deleted from filesystem after a successful upload. Cron task logs can 
 
 AWS credentials are unique per server, and should not be shared. That user has only permission to write files under `hostname` folder in S3. 
 
-Exception is discourse; it already has an internal mechanism to generate and upload backups to S3
 
 ## Configuring backups
 
