@@ -15,7 +15,6 @@
   - [Monitoring/Pingdom](Cloud-Services-Alerting)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
   - [SMTP/Email provider](Cloud-Services-Email)
-  - [SSL certs](Cloud-SSL-Certs) (we should be migrating to LetsEncrypt with everything we touch)
   - [Status page](Cloud-Services-Status)
   - [Conference](Cloud-Services-VideoConference)
   - Akismet
