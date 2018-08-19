@@ -1,6 +1,6 @@
 # Location
   - Staging:
-  - Production: talk/DO
+  - Production: Likoma/Jetstream
 
 # License
 No license.
@@ -12,18 +12,13 @@ Forum/mailing list service.
   - <https://talk.openmrs.org>
 
 # How to restart it
-`sudo /var/discourse/./launcher restart app`
+`sudo /opt/discourse/./launcher restart app`
 
 # How to upgrade it
-We use these: https://github.com/discourse/discourse_docker/ for the containers, which we have to upgade periodically.
+
 
 We also have to upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
-Upgrading from the terminal
-```
-$ cd /var/discourse
-$ sudo git pull --rebase
-$ sudo ./launcher rebuild data ; sudo ./launcher rebuild web_only
 ```
 
 # How to enable Automatic Badges
@@ -74,4 +69,4 @@ Badge updates (unless specifically designed to be triggered by something else) a
 
 
 # Logs location
-?
+`/data/discourse/web/log/rails`
