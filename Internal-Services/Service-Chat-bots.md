@@ -35,6 +35,15 @@ We have limited sudoers access, and we can edit and restart this bot.
 
 This bot does a lot of things, including parsing some RSS into IRC. 
 
+To edit its configuration:
+```
+sudo vi /data/openmrs/supybot/OpenMRSBot.conf
+sudo systemctl reload limnoria
+sudo systemctl restart limnoria
+```
+Note that this machine is mostly maintained by Chef. 
+
+
 # Scrum Bot
 Managed by darius
 
