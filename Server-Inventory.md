@@ -55,7 +55,7 @@ _Note: Swap enabled_
 ## osuosl
 
 ### openmrs1.osuosl.org
-_Note: We have limited SSH to this machine_
+_Note: We have SSH to this machine, check [Provider-OSUOSL](Provider-OSUOSL)_
 - **Hostname:** openmrs1.osuosl.org
 - **Applications:**
   - SVN
