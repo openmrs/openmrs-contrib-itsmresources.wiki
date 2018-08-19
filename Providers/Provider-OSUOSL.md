@@ -17,7 +17,7 @@ In order to do that, an authorised person should send a request to <support@osuo
 
 After successfully login to _openmrs1.osuosl.org_, you will have to override your password with `passwd`. Running `sudo -l` should yield that you have full sudo access.
 
-The machine is controlled by Chef so, except for the Supybot configuration. _Do not modify other files_.
+The machine is controlled by Chef so, except for the Supybot configuration. _Do not modify other files or any other configuration_.
 
 Backups for openmrs1 are present on backup3.osuosl.org and are available on request.
 It is OSUOSL's responsibility to keep security patches and other administrative tasks.
