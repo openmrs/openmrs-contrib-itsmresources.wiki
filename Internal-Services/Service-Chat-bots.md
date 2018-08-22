@@ -53,6 +53,7 @@ User: @omrs-scrum-bot
   - This is a digitalocean box of Darius’s, and he has credentials). Pascal should have credentials too. 
   - occasionally this bot crashes and needs to be restarted (we haven’t debugged why, or prioritized this)
   - to (re)start: ssh root@104.131.56.36 and then ./update-web.sh
+  - there are some discussions to move it to jetstream
 
 
 <https://github.com/djazayeri/openmrs-contrib-scrumbot>
