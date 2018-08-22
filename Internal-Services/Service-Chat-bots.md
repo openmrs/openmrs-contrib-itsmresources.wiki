@@ -50,8 +50,10 @@ $ sudo su root -
 # Scrum Bot
 User: @omrs-scrum-bot
 
-Managed by darius
-Pascal has access to the box as well
+  - This is a digitalocean box of Darius’s, and he has credentials). Pascal should have credentials too. 
+  - occasionally this bot crashes and needs to be restarted (we haven’t debugged why, or prioritized this)
+  - to (re)start: ssh root@104.131.56.36 and then ./update-web.sh
+
 
 <https://github.com/djazayeri/openmrs-contrib-scrumbot>
 
