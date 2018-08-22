@@ -56,5 +56,18 @@ User: @omrs-scrum-bot
   - there are some discussions to move it to jetstream
 
 
+```
+[21:24] == omrs-scrum-bot [~nodebot@104.131.56.36]
+[21:24] ==  realname : nodeJS IRC client
+[21:24] ==  channels : #openmrs
+[21:24] ==  server   : orwell.freenode.net [Amsterdam, NL, EU]
+[21:24] == End of WHOIS
+[21:24] == omrs-scrum-bot [~nodebot@104.131.56.36]
+[21:24] ==  realname : nodeJS IRC client
+[21:24] ==  channels : #openmrs
+[21:24] ==  server   : orwell.freenode.net [Amsterdam, NL, EU]
+[21:24] == End of WHOIS
+```
+
 <https://github.com/djazayeri/openmrs-contrib-scrumbot>
 
