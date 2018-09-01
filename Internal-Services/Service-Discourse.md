@@ -19,6 +19,31 @@ Forum/mailing list service.
 
 We also have to upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
+# Troubleshooting
+
+## Emails are not being sent
+
+If <https://talk.openmrs.org/admin/email/sent> doesn't show any email sent, send a test email from <https://talk.openmrs.org/admin/email>. If that doesn't work, it's probably a problem with the SMTP server or configuration. 
+
+If the test email arrives, it might be sidekiq paused. <https://talk.openmrs.org/sidekiq/scheduler> will have a huge warning letting you know that sidekiq is paused. 
+
+Following <https://meta.discourse.org/t/sidekiq-stopped-working/26479>, do:
+
+```
+$ ssh talk.openmrs.org
+$ sudo /opt/discourse/./laucher enter web
+$ rails c
+==> Sidekiq.paused? 
+(it should return true)
+==> Sidekiq.unpause!
+(it should return true)
+==> Sidekiq.paused? 
+(it should return false)
+==> quit
+exit
+```
+
+<https://talk.openmrs.org/admin/email/sent> should now have a lot of recent activity. 
 
 # How to enable Automatic Badges
 
