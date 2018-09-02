@@ -72,4 +72,7 @@ docker-compose up -d
 
 Several different users are administrators.
 
-New users can be created by administrators from <http://openmrs.org/wp-admin/user-new.php>. For the purpose of adding Release Notes you need to assign a new user the Author role.
+New users can be created by administrators from <http://openmrs.org/wp-admin/user-new.php>. 
+For the purpose of adding Release Notes you need to assign a new user the Author role.
+
+To remove access, leave as 'No Role assigned'.
