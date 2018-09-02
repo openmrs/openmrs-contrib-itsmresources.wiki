@@ -71,7 +71,16 @@ XXLarge |  44  | 120 GB | 480 GB
 
 When creating new servers, default to Small size unless there are specific requirements for a different size.
 
+
+SUSPENDED instances will be charged 0.75 SUs per vCPU_core-hour (75%).
+STOPPED instances will be charged 0.50 SUs per vCPU_core-hour (50%).
+SHELVED isntances will not consume SUs as a shelved instance is removed from the hypervisor and placed into storage, freeing the resource for other users.
+
+
 ## Resources
 
 * [Jetstream Wiki](https://iujetstream.atlassian.net/wiki/display/JWT/Jetstream+Public+Wiki)
 * [OpenStack](https://www.openstack.org)-based environment for managing virtual machines and cloud resources.
+* <http://wiki.jetstream-cloud.org/XSEDE+Service+Units+and+Jetstream>
+* <http://wiki.jetstream-cloud.org/Jetstream+Allocations>
+* <http://wiki.jetstream-cloud.org/Instance+management+actions>
