@@ -11,11 +11,12 @@ Forum/mailing list service.
 # How to access it
   - <https://talk.openmrs.org>
 
+> To perform several of the operations on Talk listed below (upgrade Talk, access sidekiq, edit badges), you must be an [admin on Talk](https://talk.openmrs.org/about).
+
 # How to restart it
 `sudo /opt/discourse/./launcher restart app`
 
 # How to upgrade it
-
 
 We also have to upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
