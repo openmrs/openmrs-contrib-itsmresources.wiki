@@ -20,7 +20,7 @@ Using docker
 
 # Logs location
 
-??
+Docker logs
 
 # Backup restoring
 Instructions from [PRD->STG](https://issues.openmrs.org/browse/ITSM-4137):
@@ -48,7 +48,7 @@ docker-compose up --no-deps -d mysql
 
 docker exec -it wordpressstg_mysql_1 bash
 mysql -u root -p
-# use production root password
+# use production root password, in .env
 
 use mysql;
 update user set password=PASSWORD("<staging root password>") where User='root' and Host="%";
