@@ -20,7 +20,7 @@ You can now go to ansible:
   - Add the following variable to the host: `backup_tag: 'configured'`
 
 
-*** Exception are talk/discourse and wordpress/site. They are configured to upload their backups straight to S3, bucket openmrs-talk-backups and openmrs-site-backups.
+*** Exception is talk/discourse. It's are configured to upload their backups straight to S3, bucket openmrs-talk-backups.
 
 ## Download and verify backups
   - Login to [AWS console](Provider-AWS), search for 'S3'
