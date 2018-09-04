@@ -38,10 +38,12 @@ easier and more reliable deployment.
 ## Setup
 
 * Initially, a Google Sheet plugin in SurveyMonkey was used to export the SurveyMonkey results into a Google sheet under the infrastructure@ account.
-* Then, Zapier was used to create a SurveyMonkey zap to copy any new survey responses to the bottom of the spreadsheet and then a webhook called to perform a GET to /ping on the quiz grader server.
+* Then, Zapier was used to create a SurveyMonkey zap to copy any new survey responses to the bottom of the spreadsheet and then a webhook called to perform a GET to /ping on the quiz grader server. (Check LP for creds)
 * Using the OpenMRS Google account, a Google API service account was created for the quiz grader to access the Sheets API. The key for this account was downloaded in JSON format and included in the config for the node app.
 * The API key for `openmrsbot` user on Talk is used for access to OpenMRS Talk.
 
+
+It's deployed as a docker-compose app, so check [How-to-debug-docker-compose-application](How-to-debug-docker-compose-application) and where to find the configuration. 
 
 Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey` were changed to production values.
 
@@ -87,34 +89,14 @@ Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey
 ```
 
 ## Checking logs
+Docker logs as usual.
 
-Logs are rotated monthly are located in
-`/opt/openmrs-contrib-quizgrader/app/logs/`.
-
-To view the latest logs:
+To view the latest logs inside the container:
 
 ```bash
 $ sudo less /opt/openmrs-contrib-quizgrader/app/logs/quizgrader.log
 ```
 
-## Restarting if stopped
-
-By default, the docker container is designed to always restart itself
-(so should survive a reboot). If it died for some reason, check the
-logs for evidence of bugs and restart the service:
-
-```bash
-$ sudo su - root
-$ cd /opt/openmrs-contrib-quizgrader
-$ docker-compose down
-$ docker-compose up -d
-```
-
-Verify the service is listening by examining the tail of the log:
-
-```bash
-$ tail app/logs/quizgrader.log
-```
 
 ## Troubleshooting
 
