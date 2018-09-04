@@ -40,20 +40,8 @@ easier and more reliable deployment.
 * Initially, a Google Sheet plugin in SurveyMonkey was used to export the SurveyMonkey results into a Google sheet under the infrastructure@ account.
 * Then, Zapier was used to create a SurveyMonkey zap to copy any new survey responses to the bottom of the spreadsheet and then a webhook called to perform a GET to /ping on the quiz grader server.
 * Using the OpenMRS Google account, a Google API service account was created for the quiz grader to access the Sheets API. The key for this account was downloaded in JSON format and included in the config for the node app.
-* The API key for openmrsbot on Talk is used for access to OpenMRS Talk.
-* thika.openmrs.org was created in Jetstream TACC cluster as an Ubuntu 16.04 LTS server with Docker.
+* The API key for `openmrsbot` user on Talk is used for access to OpenMRS Talk.
 
-```bash
-$ cd /opt
-$ sudo git clone https://github.com/bmamlin/openmrs-contrib-quizgrader
-$ cd openmrs-contrib-quizgrader
-$ sudo docker-compose run --rm app npm install
-$ cd app
-$ sudo mkdir logs
-$ sudo mkdir config
-```
-
-The quiz grader configuration was placed into `/opt/openmrs-contrib-quizgrader/app/config/default.json`.
 
 Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey` were changed to production values.
 
