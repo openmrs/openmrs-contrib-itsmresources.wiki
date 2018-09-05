@@ -5,7 +5,6 @@
   - Confluence ServiceRocket plugins: renewed yearly with ServiceRocket
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
   - [Crowd](Service-ID-Crowd): renewed yearly with Atlassian
-  - [Podcasts Storage/spreaker](Cloud-Services-Podcasts)
 
 # Paid
   - [Domain registrar](Cloud-Domains)
