@@ -17,7 +17,3 @@
   - [Conference](Cloud-Services-VideoConference)
   - Akismet
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
-  - Infrastructure providers
-    - AWS
-    - Digital ocean
-    - MediaTemple
