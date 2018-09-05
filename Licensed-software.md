@@ -6,7 +6,6 @@
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
   - [Crowd](Service-ID-Crowd): renewed yearly with Atlassian
   - [Podcasts Storage/spreaker](Cloud-Services-Podcasts)
-  - [IntelliJ (JetBrains)](Licenses-IntelliJ\(JetBrains\))
 
 # Paid
   - [Domain registrar](Cloud-Domains)
