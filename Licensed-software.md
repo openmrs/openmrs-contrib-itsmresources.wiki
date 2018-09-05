@@ -14,8 +14,12 @@
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Monitoring/Pingdom](Cloud-Services-Alerting)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
-  - [SMTP/Email provider](Cloud-Services-Email)
+  - [SMTP](Cloud-Services-Email)
   - [Status page](Cloud-Services-Status)
   - [Conference](Cloud-Services-VideoConference)
   - Akismet
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
+  - Infrastructure providers
+    - AWS
+    - Digital ocean
+    - MediaTemple
