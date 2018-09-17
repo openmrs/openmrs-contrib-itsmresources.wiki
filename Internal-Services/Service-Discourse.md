@@ -32,7 +32,7 @@ Following <https://meta.discourse.org/t/sidekiq-stopped-working/26479>, do:
 
 ```
 $ ssh talk.openmrs.org
-$ sudo /opt/discourse/./laucher enter web
+$ sudo /opt/discourse/./launcher enter web
 $ rails c
 ==> Sidekiq.paused? 
 (it should return true)
