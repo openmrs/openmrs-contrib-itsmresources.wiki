@@ -28,3 +28,6 @@ docker-compose restart id-web
 Add `LOG_LEVEL=trace` to the docker environment variables. Omitting this will force it to only at the `info` level.
 
 # Logs location
+```
+/data/docker/volumes/id_id-logs/_data
+```
