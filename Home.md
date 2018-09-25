@@ -64,7 +64,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [RSS/Planet](Service-Planet)
   - [Meeting notes/Etherpad](Service-Etherpad)
 - SaaS/Cloud Services
-  - [Maven Repository/Artifactory](Cloud-Services-Artifactory)
+  - [Maven Repository/Artifactory/Jfrog](Cloud-Services-Artifactory)
   - [Binary Repository/Bintray](Cloud-Services-Bintray)
   - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
