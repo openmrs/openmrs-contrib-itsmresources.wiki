@@ -35,7 +35,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Digital Ocean](Provider-DO)
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
-  - [MediaTemple](Provider-MediaTemple)
 - OpenMRS environments and related servers
   - [OpenMRS environments](Openmrs-test-servers)
   - [OCL](OpenConcept-Lab)
@@ -103,5 +102,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Modulus](Service-Modulus)
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
+    - [MediaTemple](Provider-MediaTemple)
   - Obsolete Software Licenses for developers
     - [IntelliJ (JetBrains)](Licenses-IntelliJ-\(JetBrains\))
