@@ -16,7 +16,7 @@ Redirects, which can be utilized by maven:
 # User management
 User management is not integrated with OpenMRS ID and must be done manually on the Artifactory. Here are some guidelines:
 
-1. Users can request an account via helpdesk after getting some thumbs up votes on a thread talk.
+1. Users can request an account via helpdesk if they will be releasing something outside Bamboo.
 2. Users can be added by admins from <https://openmrs.jfrog.io/openmrs/webapp/#/admin/security/users>
 3. User names should match OpenMRS IDs.
 4. Admins should have a dedicated admin account with "-admin" suffix and use a regular account for deployment purposes.
