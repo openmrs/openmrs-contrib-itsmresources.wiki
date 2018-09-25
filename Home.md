@@ -20,6 +20,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Notify new OpenMRS release](New-OpenMRS-release)
   - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
   - [Grant access to Bamboo](Grant-Bamboo-Access)
+  - [Grant access to maven repository/jfrog](Grant-JFrog-Access)
   - [New ITSM member](Including-a-new-ITSM-member)
   - [Allow user to SSH into a VM](Setup-SSH-Access)
   - [Provision new machine](Provision-new-machine)
