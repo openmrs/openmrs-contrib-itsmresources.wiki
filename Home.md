@@ -6,32 +6,36 @@ _Documentation here is private, and should be used for docs we need if our syste
 
 _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans, outage register and any public documentation._
 
-
-- [Backups strategy](Backups-Strategy)
-- [Disaster recovery plan](Disaster-recovery-plan)
-- [Guidelines for New Servers](Guidelines-for-New-Servers)
-- [Monitoring and alerting overview](Monitoring-and-alerting-overview)
-- [Licensed/paid software](Licensed-software)
-- [Server Inventory](Server-Inventory)
-- ITSM How-TOs
-  - [Create new user (if ID doesn't work)](Create-new-user)
-  - [Reset password of a user](Reset-User's-password)
-  - [Grant admin to a user](Grant-Admin)
-  - [Notify new OpenMRS release](New-OpenMRS-release)
-  - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
-  - [Grant access to Bamboo](Grant-Bamboo-Access)
-  - [Grant access to maven repository/jfrog](Grant-JFrog-Access)
-  - [Grant access to Wordpress/Website](Grant-Wordpress-Access)
-  - [New ITSM member](Including-a-new-ITSM-member)
-  - [Allow user to SSH into a VM](Setup-SSH-Access)
-  - [Provision new machine](Provision-new-machine)
-  - [Upgrade atlassian product](Upgrade-atlassian-product)
-  - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
-  - [How to debug docker-compose application](How-to-debug-docker-compose-application)
+- How-TOs
+  - Community requests
+    - [Create new user (if ID doesn't work)](Create-new-user)
+    - [Reset password of a user](Reset-User's-password)
+    - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
+    - [Grant access to Bamboo](Grant-Bamboo-Access)
+    - [Grant access to maven repository/jfrog](Grant-JFrog-Access)
+    - [Grant access to Wordpress/Website](Grant-Wordpress-Access)
+    - [Grant OpenMRS email access](Grant-email-access)
+    - [Setting shared access a Gmail account](Access-to-shared-Gmail-account)
+    - [Notify new OpenMRS release](New-OpenMRS-release)
+  - Admin access
+    - [Grant admin to a user](Grant-Admin)
+    - [New ITSM member](Including-a-new-ITSM-member)
+  - Infrastructure
+    - [Allow user to SSH into a VM](Setup-SSH-Access)
+    - [Provision new machine](Provision-new-machine)
+    - [Upgrade atlassian product](Upgrade-atlassian-product)
+    - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
+    - [How to debug docker-compose application](How-to-debug-docker-compose-application)
+    - [Scheduling an outage](Scheduling-an-outage)
+    - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
+- Overview
+  - [Backups strategy](Backups-Strategy)
+  - [Disaster recovery plan](Disaster-recovery-plan)
+  - [Guidelines for New Servers](Guidelines-for-New-Servers)
+  - [Monitoring and alerting overview](Monitoring-and-alerting-overview)
+  - [Licensed/paid software](Licensed-software)
+  - [Server Inventory](Server-Inventory)
   - [/dev/x stages for developers](Dev-stages-for-developers)
-  - [Scheduling an outage](Scheduling-an-outage)
-  - [Setting shared access to Gmail](Access-to-shared-Gmail-account)
-  - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Infrastructure Providers
   - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
