@@ -37,7 +37,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Server Inventory](Server-Inventory)
   - [/dev/x stages for developers](Dev-stages-for-developers)
 - Infrastructure Providers
-  - [AWS](Provider-AWS)
   - [Digital Ocean](Provider-DO)
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
@@ -70,6 +69,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Meeting notes/Etherpad](Service-Etherpad)
 - SaaS/Cloud Services
   - [Maven Repository/Artifactory/Jfrog](Cloud-Services-Artifactory)
+  - [Static Files storage/S3](Provider-AWS)
   - [Binary Repository/Bintray](Cloud-Services-Bintray)
   - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
