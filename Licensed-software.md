@@ -1,4 +1,4 @@
-# Free Licensed on-prem
+# Free Onprem Licensed applications
   - [Wiki/Confluence](Service-Confluence): renewed yearly with Atlassian
   - [Issues/JIRA](Service-JIRA): renewed yearly with Atlassian
   - Zephyr(JIRA plugin): renewed yearly with Atlassian
