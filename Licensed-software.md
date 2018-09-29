@@ -1,4 +1,4 @@
-# Free
+# Free Licensed on-prem
   - [Wiki/Confluence](Service-Confluence): renewed yearly with Atlassian
   - [Issues/JIRA](Service-JIRA): renewed yearly with Atlassian
   - Zephyr(JIRA plugin): renewed yearly with Atlassian
@@ -6,7 +6,7 @@
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
   - [Crowd](Service-ID-Crowd): renewed yearly with Atlassian
 
-# Paid
+# Paid Cloud applications
   - [Domain registrar](Cloud-Domains)
   - [DNS](Cloud-Services-DNS)
   - [Helpdesk](Cloud-Services-Helpdesk)
@@ -17,3 +17,4 @@
   - [Conference](Cloud-Services-VideoConference)
   - Akismet
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
+  - [AWS S3](Static-Files-storage---AWS-S3)
