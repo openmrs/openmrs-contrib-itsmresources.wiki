@@ -9,7 +9,6 @@ Go to <https://openmrs.signin.aws.amazon.com/console> to access AWS Console.
 
 Several different users have full admin access:
   - Burke
-  - Chagara
   - Cintia
   - Pascal
   - Paul (also has access to the root account)
