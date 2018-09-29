@@ -1,5 +1,6 @@
 ## Usage
 Used for backups and static websites storage (S3/Glacier only, with CDN).
+We do not use AWS for anything else. 
 
 ## Costs
 We pay full price for the services used.
