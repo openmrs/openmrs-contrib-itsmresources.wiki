@@ -69,7 +69,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Meeting notes/Etherpad](Service-Etherpad)
 - SaaS/Cloud Services
   - [Maven Repository/Artifactory/Jfrog](Cloud-Services-Artifactory)
-  - [Static Files storage/AWS S3](Static-Files-storage-AWS-S3)
+  - [Static Files storage/AWS S3](Static-Files-storage---AWS-S3)
   - [Binary Repository/Bintray](Cloud-Services-Bintray)
   - [DNS](Cloud-Services-DNS)
   - [Domain registrar](Cloud-Domains)
