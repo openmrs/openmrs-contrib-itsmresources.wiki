@@ -33,7 +33,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Disaster recovery plan](Disaster-recovery-plan)
   - [Guidelines for New Servers](Guidelines-for-New-Servers)
   - [Monitoring and alerting overview](Monitoring-and-alerting-overview)
-  - [Licensed/paid software](Licensed-software)
+  - [Licensed/paid software and Services](Licensed-software)
   - [Server Inventory](Server-Inventory)
   - [/dev/x stages for developers](Dev-stages-for-developers)
 - Infrastructure Providers
