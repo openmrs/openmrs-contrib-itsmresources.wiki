@@ -7,9 +7,10 @@
 Agents are using ansible and puppet. Both are in this repository. Follow the readme in both to update machines.
 
 Bamboo server machine has OpenStack security group configured to only accept the IPs from bamboo agents.
-Agent authentication is currently disabled.
 
 Users are managed in [Bamboo Server](https://ci.openmrs.org/admin/user/viewUsers.action), with no integration whatoever with OpenMRS ID or crowd.
+
+Bamboo artefacts are stored in S3. 
 
 # License
 Free license renewed every year.
