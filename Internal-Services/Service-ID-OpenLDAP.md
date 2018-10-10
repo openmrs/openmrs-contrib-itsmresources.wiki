@@ -61,9 +61,12 @@ If you restart crowd and there's a certificate problem when attempting to login,
 If the certificate is expired:
   - SSH to ldap.openmrs.org
   - go to `/etc/letsencrypt/archive/ako.openmrs.org` and update all the links (files with a `1`) to the new version: 
-    - $ ln -fs fullchain4.pem fullchain1.pem
-    - $ ln -fs privkey4.pem privkey1.pem
-    - $ ln -fs fullchain4.pem fullchain1.pem
+```
+ln -fs chain4.pem chain1.pem
+ln -fs privkey4.pem privkey1.pem
+ln -fs chain4.pem chain1.pem
+ln -fs cert4.pem cert1.pem
+```
   - reboot the machine
 
 That's caused by our inability to reconfigure the ldap certificates after we already initialised the database. 
