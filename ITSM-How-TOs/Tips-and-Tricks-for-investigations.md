@@ -10,7 +10,7 @@
 
 `\n~.` as in `<enter> tilde dot`
 
-## Find big folders and files
+## Running out of disk
 
 ```
 # Find biggest folders
@@ -18,4 +18,10 @@ du -sh /*
 
 # and search inside that folder
 du -a /var | sort -n -r | head -n 10
+
+
+# remove old kernels
+apt autoremove
 ```
+
+
