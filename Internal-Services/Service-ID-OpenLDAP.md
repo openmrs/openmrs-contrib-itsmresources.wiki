@@ -62,10 +62,13 @@ If the certificate is expired:
   - SSH to ldap.openmrs.org
   - go to `/etc/letsencrypt/archive/ako.openmrs.org` and update all the links (files with a `1`) to the new version: 
 ```
-ln -fs chain4.pem chain1.pem
-ln -fs privkey4.pem privkey1.pem
-ln -fs chain4.pem chain1.pem
-ln -fs cert4.pem cert1.pem
+VERSION=5
+ln -fs chain${VERSION}.pem chain1.pem
+ln -fs privkey${VERSION}.pem privkey1.pem
+ln -fs chain${VERSION}.pem chain1.pem
+ln -fs cert${VERSION}.pem cert1.pem
+
+ls -l
 ```
   - reboot the machine
 
