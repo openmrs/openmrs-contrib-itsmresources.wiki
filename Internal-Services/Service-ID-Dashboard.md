@@ -5,7 +5,7 @@
 No license.
 
 # Description of the service
-ID Dashboard allows user creation.  It allows SSO for talk and atlas (atlas is not working, helpdesk we stopped using it). 
+ID Dashboard allows user creation.  It allows SSO for talk (atlas is not working, helpdesk we stopped using it). 
 
 It keeps a copy of users in OpenLDAP and MongoDB. When modifying a user via formage, it will update both MongoDB and OpenLDAP. 
 
