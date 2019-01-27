@@ -94,3 +94,6 @@ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "cn=confluence-users,ou=gr
 # creds in LP
 
 ```
+
+## Rename user
+Check [Rename user](Rename-user) docs. 
