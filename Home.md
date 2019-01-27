@@ -10,6 +10,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - Community requests
     - [Create new user (if ID doesn't work)](Create-new-user)
     - [Reset password of a user](Reset-User's-password)
+    - [Rename a user](Rename-user)
     - [Grant access to new users (JIRA/Confluence)](Grant-Access-new-users)
     - [Grant access to Bamboo](Grant-Bamboo-Access)
     - [Grant access to maven repository/jfrog](Grant-JFrog-Access)
