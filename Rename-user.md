@@ -1,6 +1,6 @@
 There's no easy way to rename a user from crowd or jira. The steps described below worked and history was preserved for talk and JIRA. 
 
-We have to hack it straight to LDAP. Make sure to copy the output of these commands to the relevant JIRA ticket. It's recommended to do a backup before. 
+We have to hack it straight to LDAP. Make sure to copy the output of these commands to the relevant JIRA ticket. It's recommended to do a backup before (check [LDAP docs](Service-ID-OpenLDAP) for details). 
 
 
 
@@ -19,14 +19,18 @@ $ docker exec -it ldap_ldap_1 bash
 
 # list current data
 $ USER="<current username>"
-$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "uid=${USER},ou=users,dc=openmrs,dc=org" 
+$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "uid=${USER},ou=users,dc=openmrs,dc=org"
+# creds in LP 
 
 $ ldapmodify -D "cn=admin,dc=openmrs,dc=org" -W -f /root/modify-user-<current username>.ldif
+# creds in LP 
 
 # list new data
 $ USER="<new username>"
 $ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "uid=${USER},ou=users,dc=openmrs,dc=org" 
+# creds in LP 
 ```
+
 
 ## Step 2: Rename in formage
 
