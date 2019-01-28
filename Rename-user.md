@@ -4,12 +4,7 @@ We have to hack it straight to LDAP. Make sure to copy the output of these comma
 
 ## Step 0: Ensure user access
 
-Make sure the user is in formage. Ask the user to login again or reset their password if that's not the case. 
-
-Take printscreens of recent activity for JIRA, wiki and Talk for the user. 
-
-Login to formage and retrieve their password hash. Save somewhere. 
-Replace it with a password you know. 
+Take printscreens of recent activity for JIRA, wiki and Talk for the user.  
 
 
 ## Step 1: modify LDAP
@@ -49,8 +44,4 @@ Login to [formage](https://id.openmrs.org/panel/model/user) and edit the user to
 
 Login to talk, ID, JIRA and Wiki with the new username. Check recent activity for talk, JIRA and wiki. 
 In talk, disconnect all other active logins. 
-
-## Step 4: Recover old password
-
-In formage, edit the user password to the old hash. 
 
