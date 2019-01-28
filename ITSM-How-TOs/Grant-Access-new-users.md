@@ -25,3 +25,6 @@ Chances are it's going to timeout several times. Just keep retrying, it will eve
 The changes will be immediate if the user logs out and logs back in **Please advise users to do so**. Otherwise, it will in effect within up to 30 minutes.
 
 Please use [formage](https://id.openmrs.org/panel/model/user/) to make these changes. It has a hook to update LDAP. See [Service-ID-Dashboard](Service-ID-Dashboard) for details. Crowd only holds a cached copy of the LDAP directory, so favor formage over it.
+
+# Troubleshooting
+If the user doesn't show up in formage, just ask them to login again to [ID](https://id.openmrs.org) from a new device or anonymous windows. If they cannot do that, if you attempt to send the reset email, it should show up in formage again. 
