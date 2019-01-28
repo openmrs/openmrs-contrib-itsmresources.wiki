@@ -46,6 +46,8 @@ Login to [formage](https://id.openmrs.org/panel/model/user) and edit the user to
 
 Login to talk, ID, JIRA and Wiki with the new username. 
 
+In talk, disconnect all other active logins. 
+
 ## Step 4: Recover old password
 
 In formage, edit the user password to the old hash. 
