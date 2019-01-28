@@ -2,8 +2,11 @@ There's no easy way to rename a user from crowd or jira. The steps described bel
 
 We have to hack it straight to LDAP. Make sure to copy the output of these commands to the relevant JIRA ticket. It's recommended to do a backup before (check [LDAP docs](Service-ID-OpenLDAP) for details). 
 
-## Step 0: Ensure they are in formage
-Ask the user to login again or reset their password. 
+## Step 0: Ensure user access
+
+Make sure the user is in formage. Ask the user to login again or reset their password if that's not the case. 
+
+Take printscreens of recent activity for JIRA, wiki and Talk for the user. 
 
 Login to formage and retrieve their password hash. Save somewhere. 
 Replace it with a password you know. 
@@ -44,8 +47,7 @@ Login to [formage](https://id.openmrs.org/panel/model/user) and edit the user to
 
 ## Step 3: Verify access
 
-Login to talk, ID, JIRA and Wiki with the new username. 
-
+Login to talk, ID, JIRA and Wiki with the new username. Check recent activity for talk, JIRA and wiki. 
 In talk, disconnect all other active logins. 
 
 ## Step 4: Recover old password
