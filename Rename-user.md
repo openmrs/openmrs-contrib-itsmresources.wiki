@@ -4,7 +4,7 @@ We have to hack it straight to LDAP. Make sure to copy the output of these comma
 
 ## Step 0: Register user access
 
-Take printscreens of recent activity for JIRA, wiki and Talk for the user.  
+Take printscreens of recent activity for JIRA, wiki and Talk for the user. Also all LDAP groups. 
 
 
 ## Step 1: modify LDAP
