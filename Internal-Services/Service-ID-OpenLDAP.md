@@ -54,9 +54,12 @@ If the docker container is refusing to start, a easy solution can be:
 
 ## Certificate expired
 
-If you restart crowd and there's a certificate problem when attempting to login, the ldap might be using an old certificate:
+If you restart crowd and there's a certificate problem when attempting to login, the ldap might be using an old certificate. 
+To verify the certificate, you can use:
 
 ```echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text```
+
+The expire date will be on the output. 
 
 If the certificate is expired:
   - SSH to ldap.openmrs.org
