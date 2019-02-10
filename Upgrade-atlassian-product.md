@@ -1,6 +1,6 @@
   - Schedule the outage as usual
   - Start maintenance in status.io and pause alerts in pingdom 
-  - Change version and MD5 variables in host_var files
+  - Change version and checksum variables in host_var files (e.g. in OSX ```openssl dgst -sha256```)
   - Stop service manually on host
   - Take a backup of database (from inside the docker container) and copy it to the host
   - Move installation folder: `$ mv /opt/bamboo /opt/bamboo-6.2.2`
