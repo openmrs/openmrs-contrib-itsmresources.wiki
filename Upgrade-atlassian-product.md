@@ -2,7 +2,7 @@
   - Start maintenance in status.io and pause alerts in pingdom 
   - Change version and checksum variables in host_var files (e.g. in OSX ```openssl dgst -sha256 <file.tgz>```)
   - Stop service manually on host
-  - Take a backup of database (from inside the docker container) and copy it to the host
+  - Ensure there's a database backup
   - Move installation folder: `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/production --limit lobi.openmrs.org --tags docker,bamboo site.yml```  
   - If it's bamboo, check if all agents are connected. If they are not, restart the agents. 
