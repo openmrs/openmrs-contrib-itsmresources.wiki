@@ -31,27 +31,6 @@
   - **Automation**: Partial Ansible. 
   - **Swap**: ??
 
-### talk.openmrs.org
-(This server is going to be terminated soon)
-
-_Note: Swap enabled_
-- **Hostname:** talk.openmrs.org
-- **IPs:** 188.226.173.54
-- **OS:** Ubuntu 14.04 LTS
-- **Applications:**
-  - Discourse
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 2
-  - **Memory**: 2GB
-  - **Storage**: 40GB
-- **Configuration**:
-  - **Backup**: Configured on application
-  - **Provisioner**: Manual
-  - **Automation**: Partial Ansible. 
-  - **Swap**: ??
-
 ## osuosl
 
 ### openmrs1.osuosl.org
