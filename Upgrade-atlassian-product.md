@@ -4,7 +4,7 @@
   - Go to ansible and change version and checksum variables in host_var files
   - Stop service manually on host
   - Ensure there's a database backup
-  - Move installation folder: `$ mv /opt/bamboo /opt/bamboo-6.2.2`
+  - Move installation folder: e.g. `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/prod-tier1 --limit lobi.openmrs.org --tags bamboo site.yml```  
   - If it's bamboo, check if all agents are connected. If they are not, restart the agents. 
   - Commit and push ansible changes to github
