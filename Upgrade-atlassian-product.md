@@ -1,11 +1,12 @@
   - Schedule the outage as usual
   - Start maintenance in status.io and pause alerts in pingdom 
-  - Change version and checksum variables in host_var files (e.g. in OSX ```openssl dgst -sha256 <file.tgz>```)
+  - Download file locally and generate checksum  (e.g. in OSX ```openssl dgst -sha256 <file.tgz>```)
+  - Go to ansible and change version and checksum variables in host_var files
   - Stop service manually on host
   - Ensure there's a database backup
   - Move installation folder: `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/prod-tier1 --limit lobi.openmrs.org --tags bamboo site.yml```  
   - If it's bamboo, check if all agents are connected. If they are not, restart the agents. 
   - Commit and push ansible changes to github
-  - Remove old bamboo installation folder
+  - Remove old installation folder
   - Stop maintenance in status.io and unpause alerts in pingdom 
