@@ -83,8 +83,8 @@ That's caused by our inability to reconfigure the ldap certificates after we alr
 ## Find user groups
 
 If you want to check if a user belongs to a group in LDAP, there's a bunch of way:
-  - Check formage (not working for most users), as mongodb has a copy of it. 
-  - Crowd. It might timeout
+  - Check formage as mongodb has a copy of users created since January/2019 
+  - Crowd. It might timeout.
   - JIRA or Wiki user management screen (if they've already logged in, as the groups are only loaded on those occasions)
   - Straight in LDAP
 
