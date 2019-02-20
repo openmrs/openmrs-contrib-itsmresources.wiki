@@ -1,4 +1,4 @@
-Every application should be configured to generate daily backup tar/zip files and store them in `/opt/backups` folder; make sure the user `backup-s3` can read and write those files.
+Applications are configured to generate daily backup tar/zip files and store them in `/opt/backups` folder; make sure the user `backup-s3` can read and write those files.
 
 Every day at 4am UTC, a cron task ran by user `backup-s3` will upload all files in `/opt/backups` to AWS S3 (`s3://openmrs-backups/<hostname>`), server-side encrypted with AWS KMS.
 S3 is configured to archive to glacier after 30 days, and delete after 6 months
@@ -9,7 +9,7 @@ Files are deleted from filesystem after a successful upload. Cron task logs can 
 AWS credentials are unique per server, and should not be shared. That user has only permission to write files under `hostname` folder in S3. 
 
 
-## Configuring backups
+## Configuring automatic backups
 
 Make sure the [terraform stack](https://github.com/openmrs/openmrs-contrib-itsm-terraform) as either 'has_backup=true' or has module "backup-user". When applying the stack, you should receive the AWS backup credentials for that server.
 
@@ -18,7 +18,6 @@ You can now go to ansible:
   - Add AWS credentials to host vars (make sure they are encrypted in `vars`
   - Deploy the other cron tasks or relevant tasks to generate files in `/opt/backups`
   - Add the following variable to the host: `backup_tag: 'configured'`
-
 
 *** Exception is talk/discourse. It's are configured to upload their backups straight to S3, bucket openmrs-talk-backups.
 
@@ -37,7 +36,14 @@ In [datadog](https://app.datadoghq.com/infrastructure/map?fillby=avg%3Acpuutiliz
   - Profit!
 
 ### Using AWS CLI
-  - Generate IAM role
+  - On [AWS console](Provider-AWS), create a new key pair for your user. Go to [IAM Users](https://console.aws.amazon.com/iam/home#/users) -> {Your User} -> Security Credentials -> Create access key. Download the csv file, and keep it safe!
+  - On AWS console, go to S3 -> 'openmrs-backup'. Find the file you want to download. Note that 'order by' just orders current folder, use 'Search' if you need more files
+  - Install aws cli on a machine with the backups
+  `pip install awscli`
+  - Run 'aws configure' on the machine containing the file(s) to be backed up. Add the access key created before, and region 'us-west-2'.
+  - Run aws cli to upload files to the s3 bucket. For example:
+  `aws s3 cp s3://openmrs-backup/nexus/backup-2016-09-03.tgz .` to download a file.
+  - After the download, please deactivate the access key from the amazon console. You should always activate an access key every time there's a desire to upload something and deactivate it afterwards.
 
 ## Uploading manual backups
 
