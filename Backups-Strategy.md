@@ -3,18 +3,18 @@
 
 ### From AWS Console
   - Login to [AWS console](Provider-AWS), search for 'S3'
-  - Open either _openmrs-backup_ (automated backups) or _openmrs-manual-backup_ (manual backups) 
+  - Open either _openmrs-backups_ (automated backups) or _openmrs-manual-backup_ (manual backups) 
   - Identify the file you want and Download file
   - Profit!
 
 ### Using AWS CLI
   - On [AWS console](Provider-AWS), create a new key pair for your user. Go to [IAM Users](https://console.aws.amazon.com/iam/home#/users) -> {Your User} -> Security Credentials -> Create access key. Download the csv file, and keep it safe!
-  - On AWS console, go to S3 -> 'openmrs-backup'. Find the file you want to download. Note that 'order by' just orders current folder, use 'Search' if you need more files
+  - On AWS console, go to S3 -> 'openmrs-backups'. Find the file you want to download. Note that 'order by' just orders current folder, use 'Search' if you need more files
   - Install aws cli on a machine with the backups
   `pip install awscli`
   - Run 'aws configure' on the machine containing the file(s) to be backed up. Add the access key created before, and region 'us-west-2'.
   - Run aws cli to upload files to the s3 bucket. For example:
-  `aws s3 cp s3://openmrs-backup/nexus/backup-2016-09-03.tgz .` to download a file.
+  `aws s3 cp s3://openmrs-backups/ako/ldap_config-2019-02-20_00-00-01.tar.gz .` to download a file.
   - After the download, please deactivate the access key from the amazon console. You should always activate an access key every time there's a desire to upload something and deactivate it afterwards.
 
 ## Uploading Backups
