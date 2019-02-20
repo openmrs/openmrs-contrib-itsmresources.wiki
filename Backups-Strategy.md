@@ -22,18 +22,24 @@ You can now go to ansible:
 
 *** Exception is talk/discourse. It's are configured to upload their backups straight to S3, bucket openmrs-talk-backups.
 
-## Download and verify backups
-  - Login to [AWS console](Provider-AWS), search for 'S3'
-  - Download file
-  - Profit!
+## Monitoring
 
 In [datadog](https://app.datadoghq.com/infrastructure/map?fillby=avg%3Acpuutilization&sizeby=avg%3Anometric&groupby=backup&nameby=name&nometrichosts=false&tvMode=false&nogrouphosts=false&palette=green_to_orange&paletteflip=false), you can group machines by their backup condition:
   - non-applicable (no state to have a backup)
   - bootstrapped (scripts to upload to S3 in place, applications not yet configured to generate tar files)
   - configured (backups working as expected)
 
+## Downloading backups
 
-## How to upload manual backups
+### From AWS Console
+  - Login to [AWS console](Provider-AWS), search for 'S3'
+  - Download file
+  - Profit!
+
+### Using AWS CLI
+  - Generate IAM role
+
+## Uploading manual backups
 
 For all manually uploaded backups, use S3 bucket _openmrs-manual-backup_.
 
