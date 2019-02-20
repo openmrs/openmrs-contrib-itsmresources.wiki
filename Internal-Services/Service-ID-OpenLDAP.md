@@ -29,12 +29,12 @@ Via ansible/docker compose apps.
 Check [Backups-Strategy](Backups-Strategy) to understand how to download or upload backups files from/to AWS S3.
 
     - Stop your OpenLDAP server (`docker-compose stop ldap`)
-    - Make a copy of LDAP config directory (`/etc/ldap/slapd.d` from inside docker, `/data/docker/volumes/ldap_config` from the host) and LDAP data directory (`/var/lib/ldap` from inside docker, `/data/docker/volumes/ldap_database` from the host) to your backup directory as a tarball
+    - Make a copy of LDAP config directory (`/data/docker/volumes/ldap_config`) and LDAP data directory (`/data/docker/volumes/ldap_database`) to your backup directory
     - Start OpenLDAP server (`docker-compose start ldap`)
 
 #### Restore
     - Stop your OpenLDAP server (`docker-compose stop ldap`)
-    - Replace the contents of LDAP config directory (`/etc/ldap/slapd.d` from inside docker, `/data/docker/volumes/ldap_config` from the host) and LDAP data directory (`/var/lib/ldap` from inside docker, `/data/docker/volumes/ldap_database` from the host) with the contents extracted
+    - Replace the contents of LDAP config directory (`/data/docker/volumes/ldap_config`) and LDAP data directory (`/data/docker/volumes/ldap_database`) with the contents extracted
     - Start OpenLDAP server (`docker-compose start ldap`)
 
 * Using slapcat/slapadd is not recommended and can lead to inconsistencies. 
