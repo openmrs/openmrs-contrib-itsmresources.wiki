@@ -1,16 +1,6 @@
 _Check [Service-Chat-bots](Service-Chat-bots) for our hosted Chat Bots_
 
 
-# botbot me
-User: @[d__d] 
-
-Archive for IRC logs
-
-<https://botbot.me/freenode/openmrs/>
-
-<https://wiki.openmrs.org/x/EQAP>
-
-
 # statusbot
 User: @statusbot
 
