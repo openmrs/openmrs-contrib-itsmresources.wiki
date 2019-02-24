@@ -7,7 +7,7 @@
   - Grant access to helpdesk (Burke, Pascal, Suranga and Jeffrey can do that)
   - Grant access to Lastpass creds
   - Access to wordpress
-  - Included in itsm group in github (access to ITSM and bamboo-agent repositories)
+  - Allow permission to person in the ITSM github repository (this one)
   - Deploy their SSH key to relevant servers
   - Add their GPG pub key to terraform and ansible repositories (check readme)
   - Add their user to AWS
