@@ -4,7 +4,7 @@
   - Include their email on relevant mailing lists
     - infrastructure
   - Make their GApps (as super admin)
-  - Grant access to helpdesk (Burke, Pascal, Suranga and Jeffrey can do that)
+  - Grant access to helpdesk (Burke, Pascal, Cintia and Jeffrey can do that)
   - Grant access to Lastpass creds
   - Access to wordpress
   - Allow permission to person in the ITSM github repository (this one)
