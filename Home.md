@@ -76,6 +76,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Domain registrar](Cloud-Domains)
   - [SSL certs](Cloud-SSL-Certs)
   - [SMTP/Email provider](Cloud-Services-Email)
+  - [SurveyMonkey/Survey provider](Cloud-Services-Surveys)
   - [Helpdesk](Cloud-Services-Helpdesk)
   - [Git hosting](Cloud-Services-Git-hosting)
   - [CI/Travis](Cloud-Services-CI)
