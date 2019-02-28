@@ -13,8 +13,7 @@
   - [Monitoring/Pingdom](Cloud-Services-Alerting)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
   - [SMTP](Cloud-Services-Email)
-  - [Conference](Cloud-Services-VideoConference)
-  - Akismet
+  - Akismet (anti-spam)
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
   - [AWS S3](Static-Files-storage---AWS-S3)
   - SurveyMonkey
