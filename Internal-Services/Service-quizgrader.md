@@ -19,11 +19,13 @@ automatically granted the Smart Developer badge.
 
 The /dev/1 quiz is administered using a
 [SurveyMonkey](https://surveymonkey.com/) survey. SurveyMonkey is
-connected to [Zapier](https://zapier.com/) through a plugin. A zap
-in Zapier is configured to copy any new entry into a Google
-Spreadsheet owned by infrastructure@. A Google API service account
-was created for the quiz grader with privilege to access the Google
-Sheets API. The spreadsheet is shared with this service account and
+connected to [Zapier](https://zapier.com/) through a plugin. 
+
+A zap in Zapier is configured to copy any new entry into a Google
+Spreadsheet owned by infrastructure@. 
+
+A Google API service account was created for the quiz grader with privilege to access the Google Sheets API. 
+The spreadsheet is shared with this service account and
 the quiz grader is configured to use the account to have read/write
 access to the spreadsheet. A row near the top of the spreadsheet is
 used as a key against which to grade responses. The grade for each
@@ -38,7 +40,8 @@ easier and more reliable deployment.
 ## Setup
 
 * Initially, a Google Sheet plugin in SurveyMonkey was used to export the SurveyMonkey results into a Google sheet under the infrastructure@ account.
-* Then, Zapier was used to create a SurveyMonkey zap to copy any new survey responses to the bottom of the spreadsheet and then a webhook called to perform a GET to /ping on the quiz grader server. (Check LP for creds)
+* Then, Zapier (Check LP for creds) was used to create a SurveyMonkey zap to copy any new survey responses to the bottom of the spreadsheet.
+* Every day, zapier is configured to perform a GET to /ping on the quiz grader server 
 * Using the OpenMRS Google account, a Google API service account was created for the quiz grader to access the Sheets API. The key for this account was downloaded in JSON format and included in the config for the node app.
 * The API key for `openmrsbot` user on Talk is used for access to OpenMRS Talk.
 
