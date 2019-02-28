@@ -13,7 +13,6 @@
   - [Monitoring/Pingdom](Cloud-Services-Alerting)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
   - [SMTP](Cloud-Services-Email)
-  - [Status page](Cloud-Services-Status)
   - [Conference](Cloud-Services-VideoConference)
   - Akismet
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
