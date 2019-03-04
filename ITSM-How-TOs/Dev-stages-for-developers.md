@@ -6,5 +6,7 @@ When someone is assigned to a dev stage in Talk, badges are automatically update
 
 <https://wiki.openmrs.org/x/goMgBQ>
 
-# dev/null -> /dev/1
+# dev/null -> Smart developer
 Check [quizgrader](Service quizgrader)
+
+# Smart developer -> /dev/1
