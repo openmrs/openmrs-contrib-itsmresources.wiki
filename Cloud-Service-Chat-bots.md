@@ -1,5 +1,6 @@
 _Check [Service-Chat-bots](Service-Chat-bots) for our hosted Chat Bots_
 
+_Check <https://wiki.openmrs.org/x/vAMjAw> for more details on bots_
 
 # statusbot
 User: @statusbot
