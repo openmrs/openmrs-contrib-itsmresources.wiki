@@ -18,6 +18,10 @@ sudo systemctl restart limnoria
 ```
 Note that this machine is mostly maintained by Chef. 
 
+There was an attempt to dockerise it: [PR-28](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/pull/28/files)
+
+[ITSM-4143](https://issues.openmrs.org/browse/ITSM-4143)
+
 
 # Telegram Bot
 User: @TelegramBot9
