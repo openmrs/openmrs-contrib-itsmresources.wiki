@@ -17,7 +17,7 @@ sudo systemctl reload limnoria
 sudo systemctl restart limnoria
 ```
 Note that this machine is mostly maintained by Chef. 
-
+<https://issues.openmrs.org/browse/ITSM-4143> to move to Jetstream
 
 
 # Telegram Bot
