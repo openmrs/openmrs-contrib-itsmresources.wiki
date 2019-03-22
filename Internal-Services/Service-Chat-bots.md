@@ -21,8 +21,8 @@ sudo systemctl restart limnoria
 Note that this machine is mostly maintained by Chef. 
 [ITSM-4143](https://issues.openmrs.org/browse/ITSM-4143) to move to Jetstream. 
 
-Some [generated docs](https://github.com/isears/openmrs-contrib-ansible-docker-compose/blob/4f9fe823e13a38677a38367fc6d5542c937875cc/files/irc-bot/README.md)
-
+Some [generated docs](https://github.com/isears/openmrs-contrib-ansible-docker-compose/blob/4f9fe823e13a38677a38367fc6d5542c937875cc/files/irc-bot/README.md) and [conf
+](https://github.com/isears/openmrs-contrib-ansible-docker-compose/blob/4f9fe823e13a38677a38367fc6d5542c937875cc/files/irc-bot/OpenMRSBot.conf)
 
 # Telegram Bot
 User: @TelegramBot9
