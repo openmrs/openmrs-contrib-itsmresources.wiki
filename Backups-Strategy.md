@@ -17,6 +17,14 @@
   `aws s3 cp s3://openmrs-backups/ako/ldap_config-2019-02-20_00-00-01.tar.gz . && aws s3 cp s3://openmrs-backups/ako/ldap_database-2019-02-20_00-00-01.tar.gz .` to download those files.
   - After the download, please deactivate the access key from the amazon console. You should always activate an access key every time there's a desire to upload something and deactivate it afterwards.
 
+### Applying backups
+
+If using the backups docker image, stop the containers, copy backups to `/opt/backups` and run:
+
+```
+docker-compose run --rm backup bash restore.sh 2017-09-27_00-00-01
+```
+
 ## Uploading Backups
 
 ### Uploading manual backups
@@ -44,13 +52,6 @@ You can now go to ansible:
 
 *** Exception is talk/discourse. It's are configured to upload their backups straight to S3, bucket openmrs-talk-backups.
 
-## Applying backups
-
-If using the backups docker image, stop the containers, copy backups to `/opt/backups` and run:
-
-```
-docker-compose run --rm backup bash restore.sh 2017-09-27_00-00-01
-```
 
 ## Backup Strategy
 Applications are configured to generate daily backup tar/zip files and store them in `/opt/backups` folder; make sure the user `backup-s3` can read and write those files.
