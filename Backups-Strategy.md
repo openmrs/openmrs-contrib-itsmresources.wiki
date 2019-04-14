@@ -19,7 +19,7 @@
 
 ### Applying backups
 
-If using the backups docker image, stop the containers, copy backups to `/opt/backups` and run:
+If using the backups docker image, stop the containers (`docker-compose down -v`), copy backups to `/opt/backups` and run:
 
 ```
 docker-compose run --rm backup bash restore.sh 2017-09-27_00-00-01
