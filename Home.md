@@ -96,6 +96,8 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Guides/Floss](Cloud-Services-Guides)
   - [Password Manager/LastPass](Cloud-Services-Password-manager)
   - [Google Analytics](Cloud-Services-Analytics)
+  - [Google Docs](Cloud-docs)
+  - [Google Calendar](Cloud-calendar)
   - [Mailing list archive](Cloud-Services-Mailing-List-Archive)
 - Obsolete docs:
   - Old how-tos:
