@@ -7,6 +7,12 @@ User: @statusbot
 
 [Status service](Cloud-Services-Status)
 
+# logbot
+User: @globbot
+
+Logbot user to create logs
+[https://freenode.logbot.info/openmrs/]
+
 
 # ChanelServ
 User: @ChanServ
