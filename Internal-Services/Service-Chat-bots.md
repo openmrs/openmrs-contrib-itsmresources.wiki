@@ -45,6 +45,8 @@ The steps taken to create and configure this bot are in /root/README. From these
     -d --restart=always --volumes-from=teleirc-data openmrs/teleirc
 ```
 
+Configuration available in `/var/teleirc`. If adding or renaming a channel, you might have to change configuration and follow instructions on the docker logs. 
+
 To restart if it stopped:
 ```
 $ ssh ndu.openmrs.org
