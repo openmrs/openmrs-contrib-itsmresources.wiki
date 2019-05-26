@@ -28,7 +28,7 @@ docker-compose run --rm backup bash restore.sh 2017-09-27_00-00-01
 
 If it's SQL files for mysql, ensure the database is empty and run:
 ```
-gunzip -c <file>.sql.gz | mysql -u root <database>
+gunzip -c <file>.sql.gz | pv | mysql -u root <database>
 ```
 
 ----
