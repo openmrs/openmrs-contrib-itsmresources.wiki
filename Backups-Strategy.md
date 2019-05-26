@@ -1,13 +1,14 @@
 
-## Downloading backups
+## Restoring backups
 
-### From AWS Console
+### Downloading it
+#### From AWS Console
   - Login to [AWS console](Provider-AWS), search for 'S3'
   - Open either _openmrs-backups_ (automated backups) or _openmrs-manual-backup_ (manual backups) 
   - Identify the file you want and Download file
   - Profit!
 
-### Using AWS CLI
+#### Using AWS CLI
   - On [AWS console](Provider-AWS), create a new key pair for your user. Go to [IAM Users](https://console.aws.amazon.com/iam/home#/users) -> {Your User} -> Security Credentials -> Create access key. Download the csv file, and keep it safe!
   - On AWS console, go to S3 -> 'openmrs-backups'. Find the file you want to download. Note that 'order by' just orders current folder, use 'Search' if you need more files
   - Install aws cli on a machine with the backups
@@ -25,7 +26,14 @@ If using the backups docker image, stop the containers (`docker-compose down -v`
 docker-compose run --rm backup bash restore.sh 2017-09-27_00-00-01
 ```
 
-## Uploading Backups
+If it's SQL files for mysql, ensure the database is empty and run:
+```
+gunzip -c <file>.sql.gz | mysql -u root <database>
+```
+
+
+
+## Creating Backups
 
 ### Uploading manual backups
 
