@@ -31,7 +31,7 @@ If it's SQL files for mysql, ensure the database is empty and run:
 gunzip -c <file>.sql.gz | mysql -u root <database>
 ```
 
-
+----
 
 ## Creating Backups
 
