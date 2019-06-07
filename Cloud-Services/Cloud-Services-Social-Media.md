@@ -1,4 +1,5 @@
 <https://twitter.com/OpenMRS>
+<https://twitter.com/OpenMRS_Talk>
 
 <https://www.facebook.com/OpenMRS>
 
