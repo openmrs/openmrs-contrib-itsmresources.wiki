@@ -53,37 +53,6 @@ docker-compose logs -f
 We know that we cannot restart our LDAP containers. 
 <https://issues.openmrs.org/browse/ITSM-4134>
 
-If the docker container is refusing to start, a easy solution can be:
-  - copy the data from the old volumes (check backup procedure)
-  - destroy containers and volumes (`docker-compose down -v`)
-  - start docker containers (`docker-compose up -d`)
-  - apply the restore procedure
-
-## Certificate expired
-
-If you restart crowd and there's a certificate problem when attempting to login, the ldap might be using an old certificate. 
-To verify the certificate, you can use:
-
-```echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text```
-
-The expire date will be on the output. 
-
-If the certificate is expired:
-  - SSH to ldap.openmrs.org
-  - go to `/etc/letsencrypt/archive/ako.openmrs.org` and update all the links (files with a `1`) to the new version: 
-```
-VERSION=5
-ln -fs chain${VERSION}.pem chain1.pem
-ln -fs privkey${VERSION}.pem privkey1.pem
-ln -fs chain${VERSION}.pem chain1.pem
-ln -fs cert${VERSION}.pem cert1.pem
-
-ls -l
-```
-  - reboot the machine
-
-That's caused by our inability to reconfigure the ldap certificates after we already initialised the database. 
-
 ## Find user groups
 
 If you want to check if a user belongs to a group in LDAP, there's a bunch of way:
