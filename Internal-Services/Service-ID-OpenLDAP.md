@@ -49,10 +49,6 @@ docker-compose logs -f
 
 # Troubleshooting
 
-## LDAP refusing to start
-We know that we cannot restart our LDAP containers. 
-<https://issues.openmrs.org/browse/ITSM-4134>
-
 ## Find user groups
 
 If you want to check if a user belongs to a group in LDAP, there's a bunch of way:
