@@ -18,6 +18,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Grant OpenMRS email access](Grant-email-access)
     - [Setting shared access a Gmail account](Access-to-shared-Gmail-account)
     - [Notify new OpenMRS release](New-OpenMRS-release)
+    - [Provide yourkit license](Grant-yourkit-license)
   - Admin access
     - [Grant admin to a user](Grant-Admin)
     - [New ITSM member](Including-a-new-ITSM-member)
@@ -45,7 +46,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [OpenMRS environments](Openmrs-test-servers)
   - [OCL](OpenConcept-Lab)
   - [OpenHIM](OpenHIM)
-- On premises Services
+- Onprem Services (hosted by us)
   - [OpenMRS Website/Wordpress](Services-Website)
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
