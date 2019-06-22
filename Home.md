@@ -45,7 +45,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
 - OpenMRS environments and related servers
   - [OpenMRS environments](Openmrs-test-servers)
   - [OCL](OpenConcept-Lab)
-  - [OpenHIM](OpenHIM)
 - Onprem Services (hosted by us)
   - [OpenMRS Website/Wordpress](Services-Website)
   - [Wiki/Confluence](Service-Confluence)
@@ -111,6 +110,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Obsolete services](Obsolete-Services):
     - [Maven repository/Nexus](Service-Nexus)
     - [Modulus](Service-Modulus)
+    - [OpenHIM](OpenHIM)
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
     - [MediaTemple](Provider-MediaTemple)
