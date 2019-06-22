@@ -21,8 +21,8 @@ The /dev/1 quiz is administered using a
 [SurveyMonkey](https://surveymonkey.com/) survey. SurveyMonkey is
 connected to [Zapier](https://zapier.com/) through a plugin. 
 
-A zap in Zapier is configured to copy any new entry into a Google
-Spreadsheet owned by infrastructure@. 
+A zap in Zapier is configured to copy any new entry into a [Google
+Spreadsheet](https://docs.google.com/spreadsheets/u/5/d/1jDhxGzmZPA3kNEAMMgdrbIMqnY94rVLUGdVULWi6wgg/edit?ouid=114094110290960673431&usp=sheets_home&ths=true) owned by infrastructure@. 
 
 A Google API service account was created for the quiz grader with privilege to access the Google Sheets API. 
 The spreadsheet is shared with this service account and
