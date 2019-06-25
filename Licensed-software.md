@@ -16,5 +16,5 @@
   - Akismet (anti-spam)
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
   - [AWS S3](Static-Files-storage---AWS-S3)
-  - SurveyMonkey
+  - SurveyMonkey (due to required integration with zappier)
   - Github (due to private repos)
