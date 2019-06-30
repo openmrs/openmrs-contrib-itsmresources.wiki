@@ -17,6 +17,12 @@ It keeps a copy of users in OpenLDAP and MongoDB. When modifying a user via form
   - <https://id.openmrs.org/panel/> -> Formage
 
 
+# Troubleshooting
+User not in formage:
+
+Ask the user to to login again to ID, using anonymous mode or a new device. 
+
+<https://talk.openmrs.org/t/fixed-itsm-4118-users-not-in-formage/21296>
 
 # How to restart it
 
