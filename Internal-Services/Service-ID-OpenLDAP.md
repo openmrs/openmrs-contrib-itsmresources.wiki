@@ -49,6 +49,15 @@ docker-compose logs -f
 
 # Troubleshooting
 
+## Crowd cannot connect to LDAP. 
+Check certificate to see if it has expired:
+
+```
+echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text
+```
+
+Do a docker-compose down/up -d to restart containers and pick new certificate. 
+
 ## Find user groups
 
 If you want to check if a user belongs to a group in LDAP, there's a bunch of way:
