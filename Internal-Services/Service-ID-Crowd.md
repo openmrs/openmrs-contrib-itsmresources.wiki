@@ -6,6 +6,7 @@ Free license renewed every year.
 
 # Description of the service
 Interface between OpenLDAP and Atlassian products.
+It maintain a cache of ldap in memory/database. 
 
 # How to access it
 <https://crowd.openmrs.org/>
