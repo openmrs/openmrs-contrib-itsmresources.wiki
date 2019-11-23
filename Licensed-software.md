@@ -1,8 +1,10 @@
 # Free Onprem Licensed applications
+
+They should all have _infrastructure@openmrs.org_ as the primary contact for tech and billing. 
+
   - [Wiki/Confluence](Service-Confluence): renewed yearly with Atlassian
   - [Issues/JIRA](Service-JIRA): renewed yearly with Atlassian
-  - Zephyr(JIRA plugin): renewed yearly with Atlassian
-  - Confluence ServiceRocket plugins: renewed yearly with ServiceRocket
+  - Multiple plugins via Atlassian Marketplace
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
   - [Crowd](Service-ID-Crowd): renewed yearly with Atlassian
 
