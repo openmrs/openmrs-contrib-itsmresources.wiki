@@ -14,6 +14,9 @@
 ## Digital Ocean
 
 ### ndu.openmrs.org
+
+Currently powered off. 
+
 - **Hostname:** ndu.openmrs.org
 - **IPs:** 104.236.202.124
 - **OS:** Ubuntu 16.04 LTS
