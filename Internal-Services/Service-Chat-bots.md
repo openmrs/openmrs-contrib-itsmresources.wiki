@@ -27,33 +27,10 @@ Some [generated docs](https://github.com/isears/openmrs-contrib-ansible-docker-c
 # Telegram Bot
 User: @TelegramBot9
 
-The Telegram bot runs on Digital Ocean (ndu). 
+The Telegram bot runs on mokolo.  
 It replicates the messages in IRC to Telegram. 
 
-The steps taken to create and configure this bot are in /root/README. From these instructions:
-
-```
-# cd /opt
-# git clone https://github.com/FruitieX/teleirc
-# cd teleirc
-# docker build -t openmrs/teleirc extras
-# docker run --name=teleirc-data \
-    -v /var/teleirc:/home/teleirc/.teleirc \
-    openmrs/teleirc echo 'data teleirc'
-# docker run --rm --volumes-from=teleirc-data openmrs/teleirc teleirc --genconfig
-# docker run --name=teleirc -p 9090:9090 \
-    -d --restart=always --volumes-from=teleirc-data openmrs/teleirc
-```
-
-Configuration available in `/var/teleirc`. If adding or renaming a channel, you might have to change configuration and follow instructions on the docker logs. 
-
-To restart if it stopped:
-```
-$ ssh ndu.openmrs.org
-$ sudo su root -
-# docker start teleirc
-```
-
+It's fully automated via ansible, and changes can be made via PRs at [openmrs-contrib-ansible-docker-compose](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files/teleirc).
 # Scrum Bot
 User: @omrs-scrum-bot
 
