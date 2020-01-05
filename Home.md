@@ -39,7 +39,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Server Inventory](Server-Inventory)
   - [/dev/x stages for developers](Dev-stages-for-developers)
 - Infrastructure Providers
-  - [Digital Ocean](Provider-DO)
   - [Jetstream](Provider-Jetstream)
   - [OSUOSL](Provider-OSUOSL)
 - OpenMRS environments and related servers
@@ -114,5 +113,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
     - [MediaTemple](Provider-MediaTemple)
+    - [Digital Ocean](Provider-DO)
   - Obsolete Software Licenses for developers
     - [IntelliJ (JetBrains)](Licenses-IntelliJ-\(JetBrains\))
