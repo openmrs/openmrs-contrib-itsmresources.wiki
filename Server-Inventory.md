@@ -11,29 +11,6 @@
 
 # Production
 
-## Digital Ocean
-
-### ndu.openmrs.org
-
-Currently powered off. 
-
-- **Hostname:** ndu.openmrs.org
-- **IPs:** 104.236.202.124
-- **OS:** Ubuntu 16.04 LTS
-- **Applications:**
-  - Chat Bots
-- **DNS:**
-  - None
-- **Specifications**:
-  - **CPU**: 1
-  - **Memory**: 0.5GB
-  - **Storage**: 20GB
-- **Configuration**:
-  - **Backup**: NA.
-  - **Provisioner**: Manual
-  - **Automation**: Partial Ansible. 
-  - **Swap**: ??
-
 ## osuosl
 
 ### openmrs1.osuosl.org
