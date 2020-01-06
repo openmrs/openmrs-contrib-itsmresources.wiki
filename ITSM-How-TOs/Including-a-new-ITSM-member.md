@@ -17,6 +17,7 @@
     - crowd-administrators
     - jira-administrators
     - confluence-administrators
-  - Add them to dockerhub org
+  - Add them to dockerhub orgs
   - Add them to bintray org
   - Add them to jfrog org
+  - Add them as admin to Slack
