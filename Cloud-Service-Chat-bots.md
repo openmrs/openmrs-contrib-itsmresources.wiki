@@ -11,7 +11,7 @@ User: @statusbot
 User: @globbot
 
 Logbot user to create logs
-[https://freenode.logbot.info/openmrs/]
+<https://freenode.logbot.info/openmrs/>
 
 
 # ChanelServ
