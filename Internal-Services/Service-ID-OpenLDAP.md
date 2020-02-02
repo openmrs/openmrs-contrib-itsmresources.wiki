@@ -23,7 +23,7 @@ docker-compose restart ldap
 # How to setup
 Via ansible/docker compose apps. 
 
-# Backups and restores
+# Production backups and restores
 
 #### Backup
 
@@ -39,6 +39,35 @@ Check [Backups-Strategy](Backups-Strategy) to understand how to download or uplo
     - Start OpenLDAP server (`docker-compose start ldap`)
 
 * Using slapcat/slapadd is not recommended and can lead to inconsistencies. 
+
+# Copying data from production to staging:
+
+In production:
+
+```
+# Generate data for users and groups only
+
+$ docker exec -it openldap bash
+$$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "ou=groups,dc=openmrs,dc=org" > /tmp/groups.ldif
+$$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "ou=users,dc=openmrs,dc=org"   > /tmp/users.ldif
+$$ exit
+
+$ docker cp openldap:/tmp/groups.ldif /tmp
+$ docker cp openldap:/tmp/users.ldif /tmp
+```
+
+Copy those files to your machine using SCP, and copy them over to staging. 
+
+```
+# in staging, in a bootstrapped and empty ldap:
+
+time ldapmodify -w ${LDAP_ADMIN_PASSWORD} -D "cn=admin,dc=openmrs,dc=org"  -a -f /tmp/users.ldif
+time ldapmodify -w ${LDAP_ADMIN_PASSWORD}  -D "cn=admin,dc=openmrs,dc=org"  -a -f /tmp/groups.ldif
+
+ldappasswd -x -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -S "uid=atlas,ou=system,dc=openmrs,dc=org" -a "atlas"
+ldappasswd -x -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -S "uid=omrsid,ou=system,dc=openmrs,dc=org" -a "omrsid"
+ldappasswd -x -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -S "uid=crowd,ou=system,dc=openmrs,dc=org" -a "crowd"
+```
 
 # Logs
 ``` shell
@@ -70,12 +99,11 @@ If you want to check if a user belongs to a group in LDAP, there's a bunch of wa
 ```
 ssh ldap.openmrs.org
 sudo -i
-docker exec -it ldap_ldap_1 bash
+docker exec -it openldap bash
 SEARCH_USER=<username>
-ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "cn=jira-users,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
-ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "cn=jira-trunk-developer,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
-ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -W -b "cn=confluence-users,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
-# creds in LP
+ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "cn=jira-users,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
+ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "cn=jira-trunk-developer,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
+ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "cn=confluence-users,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
 
 ```
 
