@@ -40,7 +40,7 @@ Check [Backups-Strategy](Backups-Strategy) to understand how to download or uplo
 
 * Using slapcat/slapadd is not recommended and can lead to inconsistencies. 
 
-# Copying data from production to staging:
+# Copying data from production to staging
 
 In production:
 
