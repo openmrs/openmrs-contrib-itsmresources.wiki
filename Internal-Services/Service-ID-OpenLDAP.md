@@ -61,6 +61,8 @@ Copy those files to your machine using SCP, and copy them over to staging.
 ```
 # in staging, in a bootstrapped and empty ldap:
 
+docker exec -it openldap bash
+
 time ldapmodify -w ${LDAP_ADMIN_PASSWORD} -D "cn=admin,dc=openmrs,dc=org"  -a -f /tmp/users.ldif
 time ldapmodify -w ${LDAP_ADMIN_PASSWORD}  -D "cn=admin,dc=openmrs,dc=org"  -a -f /tmp/groups.ldif
 
