@@ -44,7 +44,17 @@ $ rails c
 exit
 ```
 
-<https://talk.openmrs.org/admin/email/sent> should now have a lot of recent activity. 
+<https://talk.openmrs.org/admin/email/sent> should now have a lot of recent activity.  
+
+If that doesn't work, you can try:
+```
+cd /opt/discourse
+./launcher rebuild web
+./launcher rebuild data
+```
+
+It will cause outages, but it usually works. 
+
 
 # How to enable Automatic Badges
 
