@@ -85,10 +85,10 @@ docker-compose logs -f
 Check certificate to see if it has expired:
 
 ```
-echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text
+echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text | fgrep -A2 "Validity"
 ```
 
-Do a docker-compose down/up -d to restart containers and pick new certificate. 
+Do a `docker restart openldap` to restart the container and pick new certificate. Check the crontab to identify why that wasn't done automatically. 
 
 ## Find user groups
 
