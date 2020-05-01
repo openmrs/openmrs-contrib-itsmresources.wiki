@@ -26,11 +26,12 @@ Ask the user to to login again to ID, using anonymous mode or a new device.
 <https://talk.openmrs.org/t/fixed-itsm-4118-users-not-in-formage/21296>
 
 ## After network interruption, ID returns 504 on login
+
 Seems to have happened twice. 
-If there was a network interruption, just restart ID. Should cover it. 
+You can see in nginx logs that the backend just never return the requests for POSTs. 
+There are no obvious errors in ID logs. 
 
-There are no obvious errors on logs. 
-
+If there was a network interruption, just restart ID. 
 
 # How to restart it
 
