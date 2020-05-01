@@ -18,10 +18,19 @@ It keeps a copy of users in OpenLDAP and MongoDB. When modifying a user via form
 
 
 # Troubleshooting
-User not in formage, it means the user didn't login to ID since Jan/2019. 
+
+## User not in Formage
+It means the user didn't login to ID since Jan/2019. 
 Ask the user to to login again to ID, using anonymous mode or a new device. 
 
 <https://talk.openmrs.org/t/fixed-itsm-4118-users-not-in-formage/21296>
+
+## After network interruption, ID returns 504 on login
+Seems to have happened twice. 
+If there was a network interruption, just restart ID. Should cover it. 
+
+There are no obvious errors on logs. 
+
 
 # How to restart it
 
