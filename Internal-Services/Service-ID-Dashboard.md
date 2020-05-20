@@ -67,6 +67,10 @@ db.users.find({ $and: [ {createdAt: { $exists : true }},{inLDAP: true} ]}).size(
 
 # Count users with CreateAt field that exists in LDAP starting with letter A
 db.users.find({ $and: [ {username:{$regex: /^a/}},{createdAt: { $exists : true }},{inLDAP: true} ]}).size()
+
+
+# Find all groups in mongodb
+for (i=0; i < db.groups.find().size(); i++) { text +=  " " + db.groups.find()[i].groupName }
 ```
 
 # Logs location
