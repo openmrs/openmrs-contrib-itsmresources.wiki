@@ -28,7 +28,8 @@ Some [generated docs](https://github.com/isears/openmrs-contrib-ansible-docker-c
 # IRC/Telegram/Slack Bridge
 
 We use the docker image for [matterbridge](https://github.com/42wim/matterbridge) running on mokolo.
-This replicates messages between IRC, Telegram, and the general chat on Slack.
+This replicates messages between IRC, Telegram, and the general chat on Slack. Messages from travis-ci or 
+automatic short-link generation within IRC are suppressed to avoid noise (especially in Slack).
 
 It's fully automated via ansible and changes can be made via PRs at [openmrs-contrib-ansible-docker-compose](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files/matterbridge).
 
