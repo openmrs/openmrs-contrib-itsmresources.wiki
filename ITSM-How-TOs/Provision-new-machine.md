@@ -13,6 +13,8 @@ _Note: Guidelines in [here](Guidelines-for-New-Servers)_
         - `./build plan docs && ./build apply docs`
 
 At this point, machine will be only accessible using root/[terraform private key](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/conf/provisioning/ssh)
+
+`ssh -i conf/provisioning/ssh/terraform-api.key  root@<server>.openmrs.org`
    
 ## Ansible (first run)
   - Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible).
