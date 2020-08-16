@@ -1,4 +1,4 @@
-#### *OpenMRS Infrastructure and ITSM docs*
+#### _OpenMRS Infrastructure and ITSM docs_
 
 _Read [this](How-To-Update-this-wiki) before updating this wiki._
 
@@ -45,7 +45,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [OpenMRS environments](Openmrs-test-servers)
   - [OCL](OpenConcept-Lab)
 - Onprem Services (hosted by us)
-  - [OpenMRS Website/Wordpress](Services-Website)
+  - [OpenMRS Website/Wordpress](Service-Website)
   - [Wiki/Confluence](Service-Confluence)
   - [Issues/JIRA](Service-JIRA)
   - [CI/Bamboo](Service-Bamboo)
@@ -61,6 +61,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
   - [Quizgrader](Service-quizgrader)
+  - [Shields](Service-Shields)
   - [Implementation ID](Service-Implementation-ID)
 - PaaS Services
   - [Static pages and resources](Service-Static-Assets)
@@ -84,7 +85,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Alerting/Pingdom](Cloud-Services-Alerting)
   - [Alerting and Monitoring/Datadog](Cloud-Services-Monitoring)
   - [Chat/IRC-Telegram](Cloud-Services-Chat)
-    - [Cloud Chat bots](Cloud-Service-Chat-bots)
+    - [Cloud Chat bots](Cloud-Services-Chat-bots)
   - [Social media](Cloud-Services-Social-Media)
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
   - [Video storage/Youtube](Cloud-Services-Video)
@@ -115,4 +116,4 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [MediaTemple](Provider-MediaTemple)
     - [Digital Ocean](Provider-DO)
   - Obsolete Software Licenses for developers
-    - [IntelliJ (JetBrains)](Licenses-IntelliJ-\(JetBrains\))
+    - [IntelliJ (JetBrains)](<Licenses-IntelliJ-(JetBrains)>)
