@@ -6,7 +6,7 @@
   - Ensure there's a database backup
   - Move installation folder: e.g. `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/prod-tier2 --limit lobi.openmrs.org --tags bamboo site.yml```  
-  - If it's bamboo, check if all agents are connected. If they are not, restart the agents. 
+  - If it's bamboo, check if all agents are connected. If they are not, restart the agents. `service bamboo-agent1 restart`
   - Commit and push ansible changes to github
   - Remove old installation folder
   - Stop maintenance in status.io and unpause alerts in pingdom 
