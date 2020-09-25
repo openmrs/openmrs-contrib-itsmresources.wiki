@@ -2,7 +2,7 @@
   - Start maintenance in status.io and pause alerts in pingdom 
   - Download file locally and generate checksum  (e.g. in OSX ```openssl dgst -sha256 <file.tgz>```)
   - Go to ansible and change version and checksum variables in host_var files
-  - Stop service manually on host
+  - Stop service manually on host `service bamboo stop`
   - Ensure there's a database backup
   - Move installation folder: e.g. `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/prod-tier2 --limit lobi.openmrs.org --tags bamboo site.yml```  
