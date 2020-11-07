@@ -19,7 +19,7 @@ service jira restart
 # Logs location
 
 ```
-/data/jira_home/logs/atlassian*.log
+/data/jira_home/log/atlassian*.log
 ```
 
 # Backup restoring
