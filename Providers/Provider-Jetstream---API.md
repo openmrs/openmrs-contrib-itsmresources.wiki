@@ -24,6 +24,8 @@ Before you can successfully use the API, you will need to configure
 the settings in a `jetstream.env` file. The parts you will need to
 provide are:
 
+Check <https://iujetstream.atlassian.net/wiki/spaces/JWT/pages/39682064/Setting+up+openrc.sh> and lastpass for more info
+
 * project-name = **TG-ASC160035**
 * username = your TACC portal username (probably same as XSEDE portal)
 * password = your TACC portal password (NOT your XSEDE password)
