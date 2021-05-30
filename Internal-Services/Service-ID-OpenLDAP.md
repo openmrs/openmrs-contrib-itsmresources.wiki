@@ -17,7 +17,7 @@ OpenLDAP is dockerized. It listens on 127.0.0.1:689. It's only accessible from a
 
 ``` shell
 cd /root/docker/ldap
-docker-compose restart ldap
+docker-compose restart openldap
 ```
 
 # How to setup
