@@ -70,6 +70,6 @@ _/data/bamboo_home/logs_
     - `du -sh /home/bamboo-agent/.nvm`
   - Clean docker space
     - Stop containers running: `docker kill $(docker ps -q)`
-    - Prune docker data `docker system prune -a`
+    - Prune docker data `docker system prune -a --volumes`
 
 
