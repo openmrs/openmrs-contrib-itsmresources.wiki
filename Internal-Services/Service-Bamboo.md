@@ -1,7 +1,7 @@
 # Location
   - Production:
     - Server: lobi/Jetstream
-    - Agents: xindi, yue, yokobue and yak/Jetstream
+    - Agents: yue, yokobue and yak/Jetstream
 
 # Setup
 Agents are using ansible and puppet. Both are in this repository. Follow the readme in both to update machines.
