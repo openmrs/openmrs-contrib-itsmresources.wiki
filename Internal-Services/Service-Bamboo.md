@@ -59,3 +59,17 @@ _/data/bamboo_home/logs_
 /home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
 
+# Troubleshooting
+
+## Agents running out of disk
+
+  - Remove older kernels with `apt autoremove`
+  - Remove older log files in `/home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log.*`
+  - Check cache files and delete:
+    - `du -sh /home/bamboo-agent/.cache`
+    - `du -sh /home/bamboo-agent/.nvm`
+  - Clean docker space
+    - Stop containers running: `docker kill $(docker ps -q)`
+    - Prune docker data `docker system prune -a`
+
+
