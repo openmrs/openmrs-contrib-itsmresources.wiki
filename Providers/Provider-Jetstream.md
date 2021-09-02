@@ -18,9 +18,10 @@ OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the
 Access requires that you have an IU XSEDE account, have been added to the OpenMRS Jetstream project through that portal (by Burke), and you have established working credentials at the TACC Portal. See below for details on these steps.
 
 * Burke (Principal Investigator for Jetstream account)
-* Pascal
-* Cintia
-* Mayank
+* Cintia (cinitadr)
+* Pascal (psbrandt)
+* Ray Ma (omrsray)
+* Ian (ibacher)
 
 ### Enrolling in Jetstream
 
