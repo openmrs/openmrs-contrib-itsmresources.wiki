@@ -44,7 +44,7 @@ In order to provision new machines, you need to add the provision ssh key (conf/
 
 ## Support
 
-The Jetstream team provides 24/7 support of cloud services. E-mail help@xsede.org with any issues, identifying yourself as a member of the OpenMRS team (Project TG-ASC170002).
+The Jetstream team provides 24/7 support of cloud services. Use <https://portal.xsede.org>, identifying yourself as a member of the OpenMRS team (Project TG-ASC170002).
 
 ## Working with Jetstream resources
 
