@@ -45,7 +45,6 @@ easier and more reliable deployment.
 * Using the OpenMRS Google account, a Google API service account was created for the quiz grader to access the Sheets API. The key for this account was downloaded in JSON format and included in the config for the node app.
 * The API key for `openmrsbot` user on Talk is used for access to OpenMRS Talk.
 
-
 It's deployed as a docker-compose app, so check [How-to-debug-docker-compose-application](How-to-debug-docker-compose-application) and where to find the configuration. 
 
 Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey` were changed to production values.
@@ -94,16 +93,26 @@ Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey
 ## Checking logs
 Docker logs as usual.
 
-To view the latest logs inside the container:
+To view the latest logs (from the host):
 
 ```bash
-$ sudo less /opt/openmrs-contrib-quizgrader/app/logs/quizgrader.log
+# docker exec $(docker ps -f name=quizgrader -q) cat logs/quizgrader.log | less
 ```
 
+## Continuous Integration
+
+The quizgrader docker image is hosted on Docker Hub at 
+[openmrsinfra/quizgrader](https://hub.docker.com/repository/docker/openmrsinfra/quizgrader).
+This image used to be automatically rebuilt automatically by Docker Hub whenever the
+[openmrs/openmrs-contrib-quizgrader](https://github.com/openmrs/openmrs-contrib-quizgrader)
+repository was changed; however, Docker Hub took away automatic builds. Until we get around to
+adding a [build and push docker image](https://github.com/marketplace/actions/build-and-push-docker-images)
+GitHub Action, any changes to the quizgrader must be manually deployed by building the image and
+deploying it manually (pushing to openmrsinfra/quizgrader on Docker Hub and then redeploying on the server).
 
 ## Troubleshooting
 
 Burke Mamlin (@burke) created the quiz grader, which will explain
 why it's so lame.
 
-Source is availabe at https://github.com/bmamlin/openmrs-contrib-quizgrader
+Source is availabe at https://github.com/openmrs/openmrs-contrib-quizgrader
