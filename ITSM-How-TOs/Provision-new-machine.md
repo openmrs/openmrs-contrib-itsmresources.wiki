@@ -23,7 +23,13 @@ At this point, machine will be only accessible using root/[terraform private key
   - If the machine should have backups, add to _backups_ group and add outputs from terraform as _aws_ variables in host_var file.
   - Secrets should go to `vault` file, and should be encrypted using `ansible-vault`
   - Commit and push changes to github
-  - Modify terraform variable `use_ansible` to true, and run `./build plan <machine>` and `./build apply <machine>`. For some reason, the first runs can fail on datadog. 
+
+To run ansible you can either:
+
+ a) Modify terraform variable `use_ansible` to true, and run `./build plan <machine>` and `./build apply <machine>`. For some reason, the first runs can fail on datadog
+
+or
+ b) Run ansible locally with `$ ansible-playbook -vv -i inventories/prod-tier2 --limit yak.openmrs.org --user root --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
 
 ## Monitoring
 - Verify alerts in datadog
