@@ -32,6 +32,26 @@ or
 
  b) Run ansible locally with `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user root --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
 
+
+## Running terraform after running ansible
+
+In certain cases, terraform will attempt to ssh (as root) into machines. When ansible runs, it disables root SSH access. 
+
+To run terrafomr, ssh into the machine and temporary enable Root SSH access:
+
+```
+$ sudo vi /etc/ssh/sshd_config
+
+# edit line
+PermitRootLogin No
+# to 
+PermitRootLogin Yes
+
+$ service sshd restart
+```
+
+After running terraform, undo this manual change. 
+
 ## Monitoring
 - Verify alerts in datadog
 - Add monitoring in pingdom and status.io (only if production)
