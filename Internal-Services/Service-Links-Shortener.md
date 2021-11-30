@@ -1,5 +1,5 @@
 # Location
-  - Production: voi/XSEDE
+  - Production: mua/Jetstream
 
 
 # License
@@ -14,7 +14,6 @@ This is a replacement for <http://go.openmrs.org> google shortener.
 
 # How to access it
   - <http://om.rs/admin/>
-  - <http://redirect.openmrs.org>
 
 # How to restart it
 It's a dockerised app, so check [How-to-debug-docker-compose-application](How-to-debug-docker-compose-application)
