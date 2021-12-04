@@ -20,6 +20,20 @@ Forum/mailing list service.
 
 We also have to upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
+Occasionally, changes in Discourse will not be upgradeable from the web UI and you will see a message like this:
+
+> You are running an old version of the Discourse image.<br>
+> Upgrades via the web UI are disabled until you run the latest image.
+
+When this happens, Discourse must be upgraded from the command line using:
+
+```pre
+$ ssh talk.openmrs.org
+$ sudo -i
+# cd /opt/discourse/
+# ./launcher rebuild web
+```
+
 # Troubleshooting
 
 ## Emails are not being sent
