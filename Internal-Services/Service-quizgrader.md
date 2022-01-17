@@ -47,6 +47,24 @@ easier and more reliable deployment.
 
 It's deployed as a docker-compose app, so check [How-to-debug-docker-compose-application](How-to-debug-docker-compose-application) and where to find the configuration. 
 
+Here's the script (added via Extensions > Apps Script) on the Google spreadsheet:
+
+```javascript
+function triggerQuizGrader() {
+  const options = {
+    method: 'GET',
+    followRedirects: true,
+    muteHttpExceptions: true,
+    contentType: 'application/json',
+  };
+
+  const response = UrlFetchApp.fetch('http://quizgrader.openmrs.org/ping', options);
+  if (response.getResponseCode() == 204) {
+    // Logger.log('Successful GET request');
+  }
+}
+```
+
 Here's a sample config. `spreadsheetId`, `googleKey`, `apiUsername`, and `apiKey` were changed to production values.
 
 ```json
@@ -110,6 +128,8 @@ This image is automatically rebuilt and pushed to Docker Hub by a
 [GitHub action](https://github.com/openmrs/openmrs-contrib-quizgrader/blob/master/.github/workflows/deploy-to-docker-hub.yml).
 
 ## Troubleshooting
+
+* If there are ungraded responses in the [/dev/1 quiz spreadsheet](https://docs.google.com/spreadsheets/d/1OTYN14fsiHlGn-0QciTt9WbRG4y7YIIfHvY1EmgfqUQ/edit?usp=sharing), sending a request to quizgrader's `/ping` endpoint should trigger it to grade any ungraded entries: `curl -i https://quizgrader.openmrs.org/ping`
 
 Burke Mamlin (@burke) created the quiz grader, which will explain
 why it's so lame.
