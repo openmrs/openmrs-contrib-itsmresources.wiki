@@ -14,11 +14,15 @@ Forum/mailing list service.
 > To perform several of the operations on Talk listed below (upgrade Talk, access sidekiq, edit badges), you must be an [admin on Talk](https://talk.openmrs.org/about).
 
 # How to restart it
-`sudo /opt/discourse/./launcher restart app`
+```pre
+$ sudo -i
+# cd /opt/discourse/
+# ./launcher restart web
+```
 
 # How to upgrade it
 
-We also have to upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
+Upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
 Occasionally, changes in Discourse will not be upgradeable from the web UI and you will see a message like this:
 
@@ -32,6 +36,15 @@ $ ssh talk.openmrs.org
 $ sudo -i
 # cd /opt/discourse/
 # ./launcher rebuild web
+```
+
+At least 2-3 times per year, we should update the data container as well to keep from falling behind:
+
+```pre
+$ ssh talk.openmrs.org
+$ sudo -i
+# cd /opt/discourse/
+# ./launcher rebuild data
 ```
 
 # Troubleshooting
@@ -68,7 +81,6 @@ cd /opt/discourse
 ```
 
 It will cause outages, but it usually works. 
-
 
 # How to enable Automatic Badges
 
