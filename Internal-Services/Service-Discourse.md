@@ -63,8 +63,8 @@ exit
 If that doesn't work, you can try:
 ```
 cd /opt/discourse
-./launcher rebuild web
 ./launcher rebuild data
+./launcher rebuild web
 ```
 
 It will cause outages, but it usually works. 
