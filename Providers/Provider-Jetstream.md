@@ -11,7 +11,7 @@ OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the
 
 * [Terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform)
 * The Jetstream web interface is used for ephemeral (short-term) services. Since we are almost exclusively using persistent servers, all interaction with Jetstream is via their API.
-* Burke has created a Docker-based [CLI (command line client) tool](https://github.com/bmamlin/jetstream-api-cli) that simplifies API access and allows you to run the CLI with only Docker installed natively.
+* Burke has created a Docker-based [CLI (command line client) tool](https://github.com/bmamlin/jetstream-api-cli) that simplifies API access and allows you to run the CLI with only Docker installed natively. There's also a separate [CLI for Jetstream2](https://github.com/bmamlin/jetstream2-api-cli).
 
 ## Access
 
