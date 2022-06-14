@@ -9,3 +9,5 @@ https://ci.openmrs.org/admin/user/viewUsers.action
 
 At the very end, you can add a new user.
 Make sure to grant 'bamboo-admin' group, otherwise they cannot do anything
+
+We need to be more vigilant about adding Bamboo accounts and require approvals from some other user to validate such requests at least.
