@@ -1,8 +1,6 @@
-# Location
-  - Staging: dschang/XSEDE
-  - Production: bafoussam/XSEDE
 
 # License
+Deprecated
 No license (in-house).
 
 # Description of the service

@@ -1,9 +1,3 @@
-# Location
-  - QA: narok/Jetstream
-  - Staging: nakuru/Jetstream
-  - Production: nairobi/Jetstream
-  - Demo: nakuru/Jetstream
-
 # License
 
 # Description of the service

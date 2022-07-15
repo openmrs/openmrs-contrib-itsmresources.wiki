@@ -1,7 +1,3 @@
-# Hosts
-  - DNS provider
-  - campo/Jetstream
-
 # License
 No license.
 

@@ -1,6 +1,3 @@
-# Location
-  - Production: ambam/Jetstream
-
 # License
 Free license renewed every year.
 

@@ -1,7 +1,3 @@
-# Location
-
-  - Production: melong/Jetstream
-
 # License
 Free license renewed every year.
 

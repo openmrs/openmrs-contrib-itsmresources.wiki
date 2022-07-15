@@ -1,6 +1,22 @@
 Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and technologies.
+  - Deprecated how-tos:
+    - [Changing "IT on call"](Changing-IT-on-Call)
+    - [Move IP in XSEDE](Move-IP)
+    - [Upgrading ubuntu 12.04 to 16.04](Upgrading-ubuntu-12.04-to-16.04)
+    - [Whitelisting IP addresses](Whitelist-IP)
+    - [Desired Servers](Desired-Servers)
+    - [Changing On-call](Changing-on-call)
+
+  - Obsolete Providers
+    - [XSEDE](Provider-XSEDE)
+    - [MediaTemple](Provider-MediaTemple)
+    - [Digital Ocean](Provider-DO)
+  - Obsolete Software Licenses for developers
+    - [IntelliJ (JetBrains)](<Licenses-IntelliJ-(JetBrains)>)
+
 
 # External
+- [Mailing list archive](Cloud-Services-Mailing-List-Archive)
 - Blip tv <http://openmrs.blip.tv>
 - Adobe connect <https://connect.iu.edu/omrsu>: <https://talk.openmrs.org/t/adobe-flash-security-issues-and-openmrs-response/2441/14>
 - Public Google groups
@@ -12,6 +28,7 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 
 
 # Internal
+- [Code quality/Sonar](Service-Sonar)
 - Openmrs labs <https://wiki.openmrs.org/x/rxIz>
 - Forum/PhPBB <https://forum.openmrs.org>
 - ListServer (email listing)
@@ -20,3 +37,6 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 - FishEye+Crucible <http://source.openmrs.org/>
 - Firefox search plugin <https://wiki.openmrs.org/x/cYBs>
 - DTE in osuosl <https://wiki.openmrs.org/x/wgw3AQ>
+- [Maven repository/Nexus](Service-Nexus)
+- [Modulus](Service-Modulus)
+- [OpenHIM](OpenHIM)

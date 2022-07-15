@@ -1,7 +1,3 @@
-# Location
-
-  - Production: menji/Jetstream
-
 # License
 Free license renewed every year.
 

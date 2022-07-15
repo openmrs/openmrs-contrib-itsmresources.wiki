@@ -1,7 +1,3 @@
-# Location
-  - Production: mua/Jetstream
-
-
 # License
 No license.
 

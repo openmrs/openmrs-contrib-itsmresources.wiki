@@ -1,8 +1,6 @@
 ## License
 MPL 2.0
 
-## Server
-mokolo.openmrs.org
 
 # OpenMRS Quiz Grader
 

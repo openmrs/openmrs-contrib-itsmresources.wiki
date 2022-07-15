@@ -1,8 +1,7 @@
 _Note: this service has been migrated to [Artifactory](Cloud-Services-Artifactory) and was down_
 
 # Location
-  - Staging: douala/XSEDE
-  - Production: bamenda/XSEDE
+  Deprecated
 
 # License
 No license.

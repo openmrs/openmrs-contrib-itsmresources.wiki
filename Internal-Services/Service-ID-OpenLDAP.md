@@ -1,7 +1,3 @@
-# Location
-  - Production: ako/Jetstream
-  - Staging: ruiru/Jetstream
-
 # License
 No license.
 

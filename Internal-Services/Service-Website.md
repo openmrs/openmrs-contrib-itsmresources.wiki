@@ -1,7 +1,3 @@
-# Location
-  - Staging: kisumu/Jetstream
-  - Production: mua/Jetstream
-
 # License
 Open source
 
@@ -11,8 +7,6 @@ Main website
 # How to access it
   - <https://openmrs.org>
   - <https://openmrs.org/admin>
-
-  - <https://site-stg.openmrs.org> 
 
 
 # How to restart it

@@ -1,6 +1,3 @@
-# Location
-  - Production: voi/Jetstream
-
 # License
 No license (in-house).
 
@@ -13,6 +10,7 @@ Setup and installation is on the README file.
 
 # How to access it
   - <https://atlas.openmrs.org>
+  - <https://atlas-stg.openmrs.org>
 
-# How to restart it
-It's a dockerised app, so check [How-to-debug-docker-compose-application](How-to-debug-docker-compose-application)
+# Support and logs
+Check <https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/How-to-debug-docker-compose-application>

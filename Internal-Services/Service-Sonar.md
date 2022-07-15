@@ -1,6 +1,5 @@
 # Location
-  - Staging: None
-  - Production: banyo
+  Deprecated
 
 # License
 No license.

@@ -1,7 +1,3 @@
-# Location
-  - Staging: lamu/jetstream
-  - Production: watamu/jetstream
-
 # License
 No license (in-house).
 
@@ -12,14 +8,5 @@ In-house made software to upload and download Openmrs Addons. WIP.
   - <https://addons.openmrs.org/>
   - <https://addons-stg.openmrs.org/>
 
-# How to restart it
-
-
-# How to upgrade it
-
-
-# How to setup
-
-
-# Logs location
-
+# Support and logs
+Check <https://github.com/openmrs/openmrs-contrib-itsmresources/wiki/How-to-debug-docker-compose-application>

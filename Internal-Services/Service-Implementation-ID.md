@@ -1,6 +1,3 @@
-# Hosts
-  - Mokolo/Jetstream
-
 # License
 In house. 
 <https://github.com/openmrs/openmrs-contrib-implementationid>

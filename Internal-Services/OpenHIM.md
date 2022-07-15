@@ -1,11 +1,8 @@
-# Location
-  - Production: meru/Jetstream
-
 
 # License
 
 # Description of the service
-
+Deprecated. 
 
 # How to access it
   - <https://openhim.openmrs.org>

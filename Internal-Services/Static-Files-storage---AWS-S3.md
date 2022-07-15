@@ -13,6 +13,7 @@ Several different users have full admin access:
   - Cintia
   - Pascal
   - Paul (also has access to the root account)
+  - Ian
 
 Other users can be included to execute S3 operations (like Rafal's user).
 

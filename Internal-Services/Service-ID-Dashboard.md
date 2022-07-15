@@ -1,6 +1,3 @@
-# Location
-  - Production: bagaroi/Jetstream
-
 # License
 No license.
 
