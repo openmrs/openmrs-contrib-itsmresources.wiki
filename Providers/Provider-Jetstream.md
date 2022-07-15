@@ -1,6 +1,6 @@
 ## Background
 
-[Jetstream](http://jetstream-cloud.org) is an [NSF-funded grant](https://itnews.iu.edu/articles/2014/nsf-awards-iu-6.6-million-to-build-jetstream,-a-cloud-for-science-and-engineering-research-.php) providing cloud-based computing using [OpenStack](https://www.openstack.org) that is led by [Indiana University’s Pervasive Technology Institute](https://pti.iu.edu). Cloud services are hosted at IU (Indiana University in Indianapolis, Indiana USA) and TACC (Texas Advanced Computing Center in Austin, Texas USA).
+[Jetstream](https://js2.jetstream-cloud.org/project/) is an [NSF-funded grant](https://itnews.iu.edu/articles/2014/nsf-awards-iu-6.6-million-to-build-jetstream,-a-cloud-for-science-and-engineering-research-.php) providing cloud-based computing using [OpenStack](https://www.openstack.org) that is led by [Indiana University’s Pervasive Technology Institute](https://pti.iu.edu). Cloud services are hosted at IU (Indiana University in Indianapolis, Indiana USA) and TACC (Texas Advanced Computing Center in Austin, Texas USA).
 
 ## Costs
 No costs.
@@ -61,16 +61,7 @@ Follow [Provider Jetstream - CLI](Provider-Jetstream---CLI)
 Follow [Provider Jetstream - API](Provider-Jetstream---API)
 
 ### VM Sizes
-Sizes from the [Jetstream wiki](https://iujetstream.atlassian.net/wiki/x/G4AKAQ):
-
-Name    | CPUs |  RAM   |  Disk
-------- | ---- | ------ | ------
-Tiny    |   1  |   2 GB |   8 GB
-Small   |   2  |   4 GB |  20 GB
-Medium  |   6  |  16 GB |  60 GB
-Large   |  10  |  30 GB | 120 GB
-XLarge  |  24  |  60 GB | 240 GB
-XXLarge |  44  | 120 GB | 480 GB
+Sizes from the [Jetstream wiki](https://docs.jetstream-cloud.org/general/vmsizes/)
 
 When creating new servers, default to Small size unless there are specific requirements for a different size.
 
