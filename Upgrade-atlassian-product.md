@@ -21,7 +21,7 @@ $ /usr/sbin/backup-upload.sh <machine name>
 ```
 
   - Stop service manually on host `service bamboo stop`
-  - Ensure there's a database backup
+  - Ensure there's a database backup. Check [backups](Backups-Strategy#applying-backups) docs for more info
   - Move installation folder: e.g. `$ mv /opt/bamboo /opt/bamboo-6.2.2`
   - ```$ ansible-playbook -i inventories/prod-tier2 --limit lobi.openmrs.org --tags bamboo site.yml```  
   - If it's bamboo, check if all agents are connected. If they are not, restart the agents. `service bamboo-agent1 restart`
