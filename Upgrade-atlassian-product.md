@@ -6,7 +6,7 @@
   - Generate a `home` backup
 ```
 # From the machine running the app , as root
-$ /usr/sbin/pack-app-home-folders.sh lobi
+$ /usr/sbin/pack-app-home-folders.sh <machine name>
 # file will be available in /opt/backups
 ```
   - Generate mysql backup
@@ -15,6 +15,11 @@ $ /usr/sbin/pack-app-home-folders.sh lobi
 $ /home/backup-s3/mysqldump.sh bamboo '%F'
 # file will be available in /opt/backups
 ```
+  - If you'd like to upload either of them to S3, as the backup-s3 user
+```
+$ /usr/sbin/backup-upload.sh <machine name>
+```
+
   - Stop service manually on host `service bamboo stop`
   - Ensure there's a database backup
   - Move installation folder: e.g. `$ mv /opt/bamboo /opt/bamboo-6.2.2`
