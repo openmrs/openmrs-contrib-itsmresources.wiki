@@ -39,3 +39,4 @@ Ansible.
 
 # Logs location
 _/opt/crowd/apache-tomcat/logs/_
+_/data/crowd_home/logs_
