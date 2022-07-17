@@ -35,6 +35,11 @@ gunzip -c <file>.sql.gz | pv | mysql -u root <database>
 
 ## Creating Backups
 
+To generate docker backups from stopped containers:
+```
+docker-compose run --rm backup bash /code/backup.sh 2017-09-27_00-00-01
+```
+
 ### Uploading manual backups
 
 For all manually uploaded backups, use S3 bucket _openmrs-manual-backup_.
