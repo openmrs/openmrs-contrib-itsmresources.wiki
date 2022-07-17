@@ -18,4 +18,4 @@ They should all have _infrastructure@openmrs.org_ as the primary contact for tec
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
   - [AWS S3](Static-Files-storage---AWS-S3)
   - SurveyMonkey (due to required integration with zappier)
-  - Github (due to private repos) - to be deprecated
+  - MailChimp (marketing campaigns) 
