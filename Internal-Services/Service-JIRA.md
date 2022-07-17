@@ -16,6 +16,8 @@ service jira restart
 
 ```
 /data/jira_home/log/atlassian-jira.log
+
+/opt/jira/logs
 ```
 
 # Backup restoring
