@@ -7,7 +7,10 @@ LDAP. To be accessed by the ID Dashboard and Crowd.
 
 # How to access it
 
-OpenLDAP is dockerized. It listens on 127.0.0.1:689. It's only accessible from ambam and baragoi machines. 
+OpenLDAP is dockerized. It listens on 127.0.0.1:689. It's only accessible from some machines, configured in terraform. 
+
+This setup is pretty fragile, particularly related to letesencrypt certificates. 
+
 
 # How to restart it
 
