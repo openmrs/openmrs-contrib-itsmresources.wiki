@@ -62,6 +62,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Chat bots](Service-Chat-bots)
   - [Quizgrader](Service-quizgrader)
   - [Shields](Service-Shields)
+  - [RadarProxy](Service-RadarProxy)
   - [Implementation ID](Service-Implementation-ID)
 - PaaS Services
   - [Static pages and resources](Service-Static-Assets)
