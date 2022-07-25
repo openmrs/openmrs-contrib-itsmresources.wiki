@@ -17,6 +17,11 @@ to easily generate badges for OpenMRS Bamboo plans. The repo is automatically bu
 a docker container on any commit and this is used by OpenMRS infrastructure to host at
 shields.openmrs.org.
 
+## Testing
+
+You can test if shields is working with a call like [https://shields.openmrs.org/plan/TRUNK/MASTER](https://shields.openmrs.org/plan/TRUNK/MASTER) (should display a small graphical box with status 
+of TRUNK plan build).
+
 ## Troubleshooting
 
 ### Shields are grey and show status unknown
