@@ -1,6 +1,6 @@
 ## Requests
 
-Direct requests for an `@openmrs.org` email address to the [[Requesting an OpenMRS email](https://wiki.openmrs.org/x/bwAXD) wiki page.
+Direct requests for an `@openmrs.org` email address to the [Requesting an OpenMRS email](https://wiki.openmrs.org/x/bwAXD) wiki page.
 
 ## Granting email
 
