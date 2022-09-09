@@ -14,7 +14,7 @@ _Note: Guidelines in [here](Guidelines-for-New-Servers)_
 
 At this point, machine will be only accessible using root/[terraform private key](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/conf/provisioning/ssh)
 
-`ssh -i conf/provisioning/ssh/terraform-api.key  root@<server>.openmrs.org`
+`ssh -i conf/provisioning/ssh/terraform-api.key  ubuntu@<server>.openmrs.org`
    
 ## Ansible (first run)
   - Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible).
@@ -30,7 +30,7 @@ To run ansible you can either:
 
 or
 
- b) Run ansible locally with `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user root --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
+ b) Run ansible locally with `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user ubuntu --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
 
 
 ## Running terraform after running ansible
