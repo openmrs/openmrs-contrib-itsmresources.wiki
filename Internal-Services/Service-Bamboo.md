@@ -54,6 +54,15 @@ _/data/bamboo_home/logs_
 /home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
 ```
 
+### Increasing agent storage
+
+* Disable the bamboo agent in bamboo, so it doesn’t run any builds
+* In terraform, change the `vm.tf` file to temporary allow destroying the data volume
+* Change the size volume for that instance in the variables file
+* Terraform plan/apply should destroy the volume, create a new one, and attach it to the VM
+* Fix your data volume to have the folders you want (e.g., rerunning puppet), and reenable the agent
+* Update VM terraform docs via `./build.rb docs && ./build.rb plan docs && ./build.rb apply docs` to ensure [Terraform'd VMs - OpenMRS community infrastructure](https://docs.openmrs.org/infrastructure/vms.html) is updated.
+
 # Troubleshooting
 
 ## Agents running out of disk
