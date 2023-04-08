@@ -20,27 +20,27 @@ $ sudo -i
 
 Upgrade the actual software here reasonably often (about weekly): https://talk.openmrs.org/admin/upgrade
 
-Occasionally, changes in Discourse will not be upgradeable from the web UI and you will see a message like this:
+At least 3-4 times per year, we should update the and web and data containers from the command line to keep from falling behind in the data layer (database and backend libraries and backend security updates). While rebuilding from the command line, the web application will be unavailable, so plan for 10-20 minutes of downtime when upgrading this way:
+
+```pre
+$ ssh talk.openmrs.org
+$ sudo -i
+# cd /opt/discourse/
+# ./launcher stop web && ./launcher rebuild data && ./launcher rebuild web && ./launcher cleanup
+```
+
+Occasionally, changes in Discourse will not be upgradeable from the web UI either because the upgrade fails or you see a message like this:
 
 > You are running an old version of the Discourse image.<br>
 > Upgrades via the web UI are disabled until you run the latest image.
 
-When this happens, Discourse must be upgraded from the command line using:
+When this happens, Discourse must be upgraded from the command line. If you want to have less downtime, you can defer rebuilding the data container (but if you are upgrading from the command line and going to have some downtime, it's probably worth rebuilding both web and data containers as mentioned above instead of using this shortcut):
 
 ```pre
 $ ssh talk.openmrs.org
 $ sudo -i
 # cd /opt/discourse/
 # ./launcher rebuild web
-```
-
-At least 2-3 times per year, we should update the data container as well to keep from falling behind:
-
-```pre
-$ ssh talk.openmrs.org
-$ sudo -i
-# cd /opt/discourse/
-# ./launcher rebuild data
 ```
 
 # Troubleshooting
@@ -53,10 +53,10 @@ If the test email arrives, it might be sidekiq paused. <https://talk.openmrs.org
 
 Following <https://meta.discourse.org/t/sidekiq-stopped-working/26479>, do:
 
-```
+```pre
 $ ssh talk.openmrs.org
-$ sudo /opt/discourse/./launcher enter web
-$ rails c
+$ sudo /opt/discourse/launcher enter web
+# rails c
 ==> Sidekiq.paused? 
 (it should return true)
 ==> Sidekiq.unpause!
@@ -69,11 +69,12 @@ exit
 
 <https://talk.openmrs.org/admin/email/sent> should now have a lot of recent activity.  
 
-If that doesn't work, you can try:
-```
-cd /opt/discourse
-./launcher rebuild data
-./launcher rebuild web
+If that doesn't work, you can try rebuilding the app:
+```pre
+$ ssh talk.openmrs.org
+$ sudo -i
+# cd /opt/discourse/
+# ./launcher stop web && ./launcher rebuild data && ./launcher rebuild web && ./launcher cleanup
 ```
 
 It will cause outages, but it usually works. 
@@ -86,20 +87,19 @@ WARNING: invalid or improperly written queries can have adverse effects on Disco
 
 Temporarily enabling the Badge Query (SQL) field:
 
-```
-ssh to talk.openmrs.org
-sudo -i
-cd /opt/discourse
-launcher enter web'
-rails c
+```pre
+$ ssh to talk.openmrs.org
+$ sudo /opt/discourse/launcher enter web
+# rails c
 [1] pry(main)> SiteSetting.enable_badge_sql = true
 ```
 
 (go to OpenMRS Talk admin screen for badges, select a badge or create a new one, and you will see a Badge Query (SQL) box as one of the fields)
 
-```
+```pre
 [2] pry(main)> SiteSetting.enable_badge_sql = false
 [3] pry(main)> exit
+# exit
 ```
 
 (the SQL box should be hidden again from the badge admin UI)
@@ -108,7 +108,7 @@ For example:
 
 /dev/2 badge is automatically assigned to users in the /dev/2 group using the following query:
 
-```
+```sql
 with higher_groups AS (
   -- users also in groups above target are excluded
   select id from groups where name in ('dev3', 'dev4', 'dev5')
