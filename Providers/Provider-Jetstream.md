@@ -1,17 +1,19 @@
 ## Background
 
-[Jetstream](https://js2.jetstream-cloud.org/project/) is an [NSF-funded grant](https://itnews.iu.edu/articles/2014/nsf-awards-iu-6.6-million-to-build-jetstream,-a-cloud-for-science-and-engineering-research-.php) providing cloud-based computing using [OpenStack](https://www.openstack.org) that is led by [Indiana University’s Pervasive Technology Institute](https://pti.iu.edu). Cloud services are hosted at IU (Indiana University in Indianapolis, Indiana USA) and TACC (Texas Advanced Computing Center in Austin, Texas USA).
+[Jetstream2](https://jetstream-cloud.org/) is an [NSF-funded grant](https://itnews.iu.edu/articles/2014/nsf-awards-iu-6.6-million-to-build-jetstream,-a-cloud-for-science-and-engineering-research-.php) providing cloud-based computing using [OpenStack](https://www.openstack.org) that is led by [Indiana University’s Pervasive Technology Institute](https://pti.iu.edu). Cloud services are hosted at IU (Indiana University in Indianapolis, Indiana USA).
 
 ## Costs
 No costs.
 
 ## Usage
 
-OpenMRS is the benefit of a gracious donation of a Jetstream allocation from the Jetstream team. We are in the process of migrating OpenMRS services from IU XSEDE and other sites into Jetstream.
+OpenMRS is the benefit of a gracious donation of a Jetstream2 allocation from the Jetstream2 team.
 
 * [Terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform)
-* The Jetstream web interface is used for ephemeral (short-term) services. Since we are almost exclusively using persistent servers, all interaction with Jetstream is via their API.
-* Burke has created a Docker-based [CLI (command line client) tool](https://github.com/bmamlin/jetstream-api-cli) that simplifies API access and allows you to run the CLI with only Docker installed natively. There's also a separate [CLI for Jetstream2](https://github.com/bmamlin/jetstream2-api-cli).
+* The Jetstream2 web interface is used for ephemeral (short-term) services. Since we are almost exclusively using persistent servers, all interaction with Jetstream is via their API.
+  * [Jetstream2 Horizon website](https://js2.jetstream-cloud.org/)
+  * [Jetstream2 Exosphere website](https://jetstream2.exosphere.app/exosphere/home)
+* Burke has created a Docker-based [CLI (command line client) tool](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/cli) that simplifies API access and allows you to run the CLI with only Docker installed natively.
 
 ## Access
 
@@ -23,9 +25,9 @@ Access requires that you have an IU XSEDE account, have been added to the OpenMR
 * Ray Ma (omrsray)
 * Ian (ibacher)
 
-### Enrolling in Jetstream
+### Enrolling in Jetstream2
 
-If you have spoken with the infra team and we have agreed that you need Jetstream access, begin by signing up for an XSEDE User Portal account. In order to be granted Jetstream access (the ability to spin up VMs), you need to have one of these accounts. Browse to the [XSEDE User Portal account creation page](https://www.xsede.org/web/xup/my-xsede?p_p_id=58&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_58_struts_action=%2Flogin%2Fcreate_account), enter your information (tips for specific fields below), and submit.
+If you have spoken with the infra team and we have agreed that you need Jetstream access, begin by signing up for an XSEDE User Portal account. In order to be granted Jetstream access (the ability to spin up VMs), you need to have one of these accounts. Browse to the [XSEDE User Portal account creation page](https://identity.access-ci.org/new-user), enter your information (tips for specific fields below), and submit.
 
 * Organization: **OpenMRS**
 * Department: **<ignore>**
@@ -49,7 +51,6 @@ The Jetstream team provides 24/7 support of cloud services. Use <https://portal.
 ## Working with Jetstream resources
 
 * Within Jetstream, **all server names should be in the form `${OS_PROJECT_NAME}-servername`** by Jetstream convention. For OpenMRS, we have used city names from Cameroon and Kenya for most of our server names.
-* All OpenStack **commands work against _either_ IU or TACC, depending on which API is selected**. Burke's CLI tool provides convenient aliases, so you can switch between APIs by simply typing `iu` or `tacc` at the command line. When you issue API commands, you will only see and affect resources within that site.
 
 ### Terraform
 To create permanent machines, follow instructions in <https://github.com/openmrs/openmrs-contrib-itsm-terraform>
@@ -73,7 +74,7 @@ SHELVED isntances will not consume SUs as a shelved instance is removed from the
 
 ## Resources
 
-* [Jetstream Wiki](https://iujetstream.atlassian.net/wiki/display/JWT/Jetstream+Public+Wiki)
+* [Jetstream Wiki](https://docs.jetstream-cloud.org/)
 * [OpenStack](https://www.openstack.org)-based environment for managing virtual machines and cloud resources.
 * <http://wiki.jetstream-cloud.org/XSEDE+Service+Units+and+Jetstream>
 * <http://wiki.jetstream-cloud.org/Jetstream+Allocations>
