@@ -1,4 +1,4 @@
-The following assume you have the CLI client properly configured and you have installed your public key under your username.
+The following assume you have the CLI client properly configured (it is embedded within the [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) repo) and you have installed your public key under your username.
 
 
 ##### Adding your Public Key
@@ -14,15 +14,13 @@ $ nova keypair-add --pub-key /root/.ssh/id_rsa.pub your-username
 #### Listing Servers
 
 ```bash
-$ iu ;# type "iu" or "tacc" first to specify the site to use
-$ nova list
+$ os server list
 ```
 
 #### Creating a New Server
 
 ```bash
-$ iu ;# type "iu" or "tacc" first to specify which site to use
-$ nova boot ${OS_PROJECT_NAME}-servername \
+$ os boot ${OS_PROJECT_NAME}-servername \
     --flavor m1.small \
     --image 87e08a17-eae2-4ce4-9051-c561d9a54bde \
     --key-name your-username \
@@ -34,7 +32,7 @@ $ nova boot ${OS_PROJECT_NAME}-servername \
 
 ```bash
 $ neutron floatingip-create public
-$ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
+$ os floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
 ```
 
 #### Opening HTTP access
@@ -42,15 +40,15 @@ $ nova floating-ip-associate ${OS_PROJECT_NAME}-servername your.ip.number.here
 All ports are blocked by default in Jetstream. The `global-ssh` secgroup opens port 22 and is included in the server creation command above. In order for the server to be accessible on the web (ports 80 and 443), you must add secgroup `global-web` to the new server.
 
 ```bash
-$ nova add-secgroup ${OS_PROJECT_NAME}-severname global-web
+$ os add-secgroup ${OS_PROJECT_NAME}-severname global-web
 ```
 
 #### Server management
 
 ```bash
-$ nova reboot ${OS_PROJECT_NAME}-servername
-$ nova suspend ${OS_PROJECT_NAME}-servername
-$ nova stop ${OS_PROJECT_NAME}-servername
+$ os server reboot ${OS_PROJECT_NAME}-servername
+$ os server suspend ${OS_PROJECT_NAME}-servername
+$ os server stop ${OS_PROJECT_NAME}-servername
 ```
 
 #### Delete a server
@@ -60,5 +58,5 @@ $ nova stop ${OS_PROJECT_NAME}-servername
 > enter key, the server will be gone for good.
 
 ```bash
-$ nova delete ${OS_PROJECT_NAME}-servername
+$ os server delete ${OS_PROJECT_NAME}-servername
 ```
