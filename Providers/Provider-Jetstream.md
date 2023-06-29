@@ -73,6 +73,30 @@ SUSPENDED instances will be charged 0.75 SUs per vCPU_core-hour (75%).
 STOPPED instances will be charged 0.50 SUs per vCPU_core-hour (50%).
 SHELVED isntances will not consume SUs as a shelved instance is removed from the hypervisor and placed into storage, freeing the resource for other users.
 
+## Troubleshooting
+
+Jetstream status [wiki page](https://docs.jetstream-cloud.org/overview/status/) and [Status.io page](https://jetstream.status.io/) should show any status updates.
+
+Jetstream support can be reached via [Matrix](https://matrix.to/#/#jetstream-cloud:matrix.org) (e.g., using Element client via web browser)
+
+### DNS issues
+
+Occasionally, we have seen DNS issues at Jetstream. A temporary workaround can be applied to use Cloudflare's public DNS. DNS changes shoudl be done on each of the servers:
+* `adaba` (Crowd)
+* `mojo` (JIRA)
+* `mota` (Wiki)
+* `worabe` (Bamboo) 
+* `yu` (Bamboo agent)
+* `xiao` (Bamboo agent)
+* `xindi` (Bamboo agent)
+
+1. `sudo resolvectl dns ens3 1.1.1.1`
+2. Restart affected services
+
+When Jestream DNS issues are fixed, changes can be reverted by:
+
+1. `sudo resolvectl revert ens3`
+2. Restart affected services
 
 ## Resources
 
