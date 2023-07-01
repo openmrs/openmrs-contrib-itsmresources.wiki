@@ -81,7 +81,7 @@ Jetstream support can be reached via [Matrix](https://matrix.to/#/#jetstream-clo
 
 ### DNS issues
 
-Occasionally, we have seen DNS issues at Jetstream. A temporary workaround can be applied to use Cloudflare's public DNS. DNS changes shoudl be done on each of the servers:
+Occasionally, we have seen DNS issues at Jetstream. A temporary workaround can be applied to use Cloudflare's public DNS. DNS changes should be done on each of the servers:
 * `adaba` (Crowd)
 * `mojo` (JIRA)
 * `mota` (Wiki)
