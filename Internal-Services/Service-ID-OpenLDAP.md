@@ -16,7 +16,8 @@ This setup is pretty fragile, particularly related to letesencrypt certificates.
 
 ``` shell
 cd /root/docker/ldap
-docker-compose restart openldap
+docker-compose down && \
+  docker-compose up -d
 ```
 
 # How to setup
