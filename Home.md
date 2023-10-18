@@ -30,6 +30,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application)
     - [How to debug docker-compose application](How-to-debug-docker-compose-application)
     - [Scheduling an outage](Scheduling-an-outage)
+    - [How to resize a volume in Jetstream](How-to-resize-a-volume-in-Jetstream)
     - [Tips and Tricks for investigations](Tips-and-Tricks-for-investigations)
 - Overview
   - [Backups strategy](Backups-Strategy)
