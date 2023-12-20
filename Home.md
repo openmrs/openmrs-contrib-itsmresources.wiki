@@ -57,6 +57,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [ID Dashboard + Formage](Service-ID-Dashboard)
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
+  - [SMTP](Smtp)
   - [HTTP Redirects](Service-Redirects)
   - [Links Shortener](Service-Links-Shortener)
   - [Chat bots](Service-Chat-bots)
