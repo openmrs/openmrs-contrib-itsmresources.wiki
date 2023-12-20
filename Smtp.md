@@ -4,7 +4,7 @@ Open-source license.
 # Description of the service
 SMTP used to relay e-mails for `...@id.openmrs.org` aliases to the actual e-mail addresses of our users.
 
-It is exposed publicly at smtp.openmrs.org, but can be used only by unauthenticated clients restricted by IPs to Atlassian servers specified at https://github.com/openmrs/openmrs-contrib-itsm-id/blob/main/postfix/config/clients.cidr so that e-mails from Atlassian JIRA/Wiki reach our users or any authenticated client using credentials stored in SMTP_USERNAME and SMTP_PASSWORD variables in https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/blob/master/files/id-new/.env (e.g. https://id.openmrs.org)
+It is exposed publicly at smtp.openmrs.org, but can be used only by unauthenticated clients restricted by IPs to Atlassian servers specified [here](https://github.com/openmrs/openmrs-contrib-itsm-id/blob/main/postfix/config/clients.cidr) so that e-mails from Atlassian JIRA/Wiki reach our users or any authenticated client using credentials stored in SMTP_USERNAME and SMTP_PASSWORD variables in [.env](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/blob/master/files/id-new/.env) file (e.g. https://id.openmrs.org)
 
 It relays e-mails via the [Mandrillapp SMTP service](Cloud-Services-Email).
 
