@@ -21,9 +21,10 @@ Access requires that you have an IU XSEDE account, have been added to the OpenMR
 
 * Burke (Principal Investigator for Jetstream account)
 * Cintia (cinitadr)
-* Pascal (psbrandt)
-* Ray Ma (omrsray)
 * Ian (ibacher)
+* Pascal (psbrandt)
+* Rafał (rafal)
+* Ray Ma (omrsray)
 
 ### Enrolling in Jetstream2
 
