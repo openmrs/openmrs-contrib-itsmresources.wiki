@@ -53,7 +53,7 @@ The Jetstream team provides 24/7 support of cloud services. Use <https://portal.
 
 ## Working with Jetstream resources
 
-* Within Jetstream, **all server names should be in the form `${OS_PROJECT_NAME}-servername`** by Jetstream convention. For OpenMRS, we have used city names from Cameroon and Kenya for most of our server names.
+* Within Jetstream, **all server names should be in the form `${OS_PROJECT_NAME}-servername`** by Jetstream convention. For OpenMRS, we have used city names from Cameroon, Kenya, then Ethiopia for most of our server names.
 
 ### Terraform
 To create permanent machines, follow instructions in <https://github.com/openmrs/openmrs-contrib-itsm-terraform>
