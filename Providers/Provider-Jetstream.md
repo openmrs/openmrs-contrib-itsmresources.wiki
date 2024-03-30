@@ -25,6 +25,7 @@ Access requires that you have an IU XSEDE account, have been added to the OpenMR
 * Pascal (psbrandt)
 * Rafał (rafal)
 * Ray Ma (omrsray)
+* Scott (scott)
 
 ### Enrolling in Jetstream2
 
@@ -44,7 +45,8 @@ Once your account at XSEDE has been added to the project, you will need to make 
 
 Once you have TACC credentials, you can use Jetstream's OpenStack API. Refer to the next section of this document on API usage.
 
-In order to provision new machines, you need to add the provision ssh key (conf/provisioning/ssh/terraform-api.key.pub) to Horizon (https://iu.jetstream-cloud.org and https://tacc.jetstream-cloud.org/, using "tacc" as the domain and your TACC credentials) with the specific name "TG-ASC170002-terraform-key" under Projects -> Compute -> Key Pairs -> Import Public Key.
+_The following information may be out of date..._
+> In order to provision new machines, you need to add the provision ssh key (conf/provisioning/ssh/terraform-api.key.pub) to Horizon (https://iu.jetstream-cloud.org and https://tacc.jetstream-cloud.org/, using "tacc" as the domain and your TACC credentials) with the specific name "TG-ASC170002-terraform-key" under Projects &rarr; Compute &rarr; Key Pairs &rarr; Import Public Key.
 
 
 ## Support
