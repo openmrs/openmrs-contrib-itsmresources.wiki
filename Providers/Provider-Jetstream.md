@@ -31,7 +31,7 @@ Access requires that you have an IU XSEDE account, have been added to the OpenMR
 
 _(Note: these instructions have been carried forward from XSEDE &rarr; Jestream &rarr; Jetstream2 and may be out of date)_
 
-If you have spoken with the infra team and we have agreed that you need Jetstream access, begin by signing up for an XSEDE User Portal account. In order to be granted Jetstream access (the ability to spin up VMs), you need to have one of these accounts. Browse to the [XSEDE User Portal account creation page](https://identity.access-ci.org/new-user), enter your information (tips for specific fields below), and submit.
+If you have spoken with the infra team and we have agreed that you need Jetstream access, begin by signing up for an [ACCESS-CI (XSEDE)](https://access-ci.org/) User Portal account. In order to be granted Jetstream access (the ability to spin up VMs), you need to have one of these accounts. Browse to the [XSEDE User Portal account creation page](https://identity.access-ci.org/new-user), enter your information (tips for specific fields below), and submit.
 
 * Organization: **OpenMRS**
 * Department: **<ignore>**
