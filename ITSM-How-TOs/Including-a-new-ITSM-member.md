@@ -1,10 +1,9 @@
-  - Ask them to join telegram chat <https://om.rs/infra>
+  - Make sure they have an @openmrs.org email address (use their OpenMRS ID as username if creating one)
+  - Ask them to join Slack chat
   - Ask them to register on [XSEDE portal and TACC](Provider-Jetstream)
-  - Raise a support ticket in [OSUOSL](Provider-OSUOSL) to be added to OpenMRS group in LDAP
   - Include their email on relevant mailing lists
     - infrastructure
   - Make their GApps (as super admin)
-  - Grant access to helpdesk (Burke, Pascal, Cintia and Jeffrey can do that)
   - Grant access to 1Password creds
   - Access to wordpress
   - Allow permission to person in the ITSM github repository (this one)
@@ -21,3 +20,4 @@
   - Add them to bintray org
   - Add them to jfrog org
   - Add them as admin to Slack
+  - Raise a support ticket in [OSUOSL](Provider-OSUOSL) to be added to OpenMRS group in LDAP
