@@ -54,6 +54,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Atlas](Service-Atlas)
   - [Addons](Service-Addons)
   - [ID](Service-ID)
+    - [Keycloak + Postfix](Service-ID-Keycloak)
     - [ID Dashboard + Formage](Service-ID-Dashboard)
     - [OpenLDAP](Service-ID-OpenLDAP)
     - [Crowd](Service-ID-Crowd)
