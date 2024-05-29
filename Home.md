@@ -98,7 +98,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Binary Storage/Sourceforge](Cloud-Services-Binary-Storage)
   - [Translations/Transifex](Cloud-Services-Translations)
   - [Guides/Floss](Cloud-Services-Guides)
-  - [Password Manager/LastPass](Cloud-Services-Password-manager)
+  - [Password Manager/1Password](Cloud-Services-Password-manager)
   - [Google Analytics](Cloud-Services-Analytics)
   - [Google Docs](Cloud-docs)
   - [Google Calendar](Cloud-calendar)
