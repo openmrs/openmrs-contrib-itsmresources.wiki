@@ -45,8 +45,7 @@ Once your account at XSEDE has been added to the project, you will need to make 
 
 Once you have TACC credentials, you can use Jetstream's OpenStack API. Refer to the next section of this document on API usage.
 
-_The following information may be out of date..._
-> In order to provision new machines, you need to add the provision ssh key (conf/provisioning/ssh/terraform-api.key.pub) to Horizon (https://iu.jetstream-cloud.org and https://tacc.jetstream-cloud.org/, using "tacc" as the domain and your TACC credentials) with the specific name "TG-ASC170002-terraform-key" under Projects &rarr; Compute &rarr; Key Pairs &rarr; Import Public Key.
+> In order to provision new machines, you need to import the provision ssh key (conf/provisioning/ssh/terraform-api.key.pub) in Jetstream (https://js2.jetstream-cloud.org/project/key_pairs) with the specific name "TG-ASC170002-terraform-key" under Projects &rarr; Compute &rarr; Key Pairs &rarr; Import Public Key.
 
 
 ## Support

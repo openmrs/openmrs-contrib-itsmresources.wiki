@@ -2,19 +2,21 @@ _Note: Guidelines in [here](Guidelines-for-New-Servers)_
 
 ## Terraform
   - Use [terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform) to provision new machine. 
-    - `./build create <machine>` to start new terraform stack. 
+    - `./build.rb create <machine>` to start new terraform stack. 
     - Review `variables.tf` file. 
       - Make sure `use_ansible` is false to start with. 
       - Change variable _has_backup_ to true if the machine should have backups, and uncomment `outputs.tf`. Check [Backups Strategy](Backups-Strategy) for details.
       - Check the DNS aliases. Each application/port publicly accessible should be using a different DNS record, as we aim to only use port 443 for all our web applications.
-      - Run terraform using `./build plan <machine>` and `./build apply <machine>`
+      - Run terraform using `./build.rb plan <machine>` and `./build.rb apply <machine>`
       - Update documentation:
-        - `./build docs`
-        - `./build plan docs && ./build apply docs`
+        - `./build.rb docs`
+        - `./build.rb plan docs && ./build.rb apply docs`
 
 At this point, machine will be only accessible using root/[terraform private key](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/conf/provisioning/ssh)
 
-`ssh -i conf/provisioning/ssh/terraform-api.key  ubuntu@<server>.openmrs.org`
+> If the `./build.rb apply <machine>` command produces timeout errors, first confirm if you're able to ssh to the machine by the running the next command. A similar timeout error might be caused by ssh port `22` being blocked by the ISP. Try connecting to a different network and run terraform again or connect manually.
+
+`ssh -i conf/provisioning/ssh/terraform-api.key ubuntu@<server>.openmrs.org`
    
 ## Ansible (first run)
   - Add machine to relevant inventory file and create host var files in [ansible](https://github.com/openmrs/openmrs-contrib-itsmresources/tree/master/ansible).
@@ -26,11 +28,12 @@ At this point, machine will be only accessible using root/[terraform private key
 
 To run ansible you can either:
 
- a) Modify terraform variable `use_ansible` to true, and run `./build plan <machine>` and `./build apply <machine>`. For some reason, the first runs can fail on datadog
+ a) Modify terraform variable `use_ansible` to true, and run `./build.rb plan <machine>` and `./build.rb apply <machine>`. For some reason, the first runs can fail on datadog
 
 or
 
- b) Run ansible locally with `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user ubuntu --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
+ b) Run ansible locally with: 
+ `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user ubuntu --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
 
 
 ## Running terraform after running ansible
