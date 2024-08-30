@@ -88,8 +88,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Status page](Cloud-Services-Status)
   - [Alerting/Pingdom](Cloud-Services-Alerting)
   - [Alerting and Monitoring/Datadog](Cloud-Services-Monitoring)
-  - [Chat/IRC-Telegram](Cloud-Services-Chat)
-    - [Cloud Chat bots](Cloud-Services-Chat-bots)
   - [Social media](Cloud-Services-Social-Media)
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
   - [Video storage/Youtube](Cloud-Services-Video)
