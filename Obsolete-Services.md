@@ -40,3 +40,5 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 - [Maven repository/Nexus](Service-Nexus)
 - [Modulus](Service-Modulus)
 - [OpenHIM](OpenHIM)
+- [Chat/IRC-Telegram](Cloud-Services-Chat)
+  - [Cloud Chat bots](Cloud-Services-Chat-bots)
