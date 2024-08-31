@@ -93,16 +93,18 @@ Do a `cd /root/docker/ldap; docker-compose down; docker-compose up -d` to update
 ## Find user groups
 
 If you want to check if a user belongs to a group in LDAP, there's a bunch of way:
-  - Check formage as mongodb has a copy of users created since January/2019 
-  - Crowd. It might timeout.
-  - JIRA or Wiki user management screen (if they've already logged in, as the groups are only loaded on those occasions)
+  - Check formage as mongodb has a copy of users created since January/2019, if they've logged in legacy ID
   - Straight in LDAP
 
 
 ```
 ssh ldap.openmrs.org
 sudo -i
-docker exec -it openldap bash
+
+# check the name of the openldap container
+docker ps
+docker exec -it ldap_openldap_1 bash # for example, ldap-stg_openldap_1 is the name of the LDAP container 
+
 SEARCH_USER=<username>
 ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "cn=jira-users,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
 ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "cn=jira-trunk-developer,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
