@@ -103,7 +103,7 @@ sudo -i
 
 # check the name of the openldap container
 docker ps
-docker exec -it ldap_openldap_1 bash # for example, ldap-stg_openldap_1 is the name of the LDAP container 
+docker exec -it ldap_openldap_1 bash # for example, ldap_openldap_1 is the name of the LDAP container 
 
 SEARCH_USER=<username>
 ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "cn=jira-users,ou=groups,dc=openmrs,dc=org" | fgrep $SEARCH_USER
