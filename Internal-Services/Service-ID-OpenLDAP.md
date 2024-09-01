@@ -80,7 +80,7 @@ In staging, import data.
 ```
 # in staging, in a bootstrapped and empty ldap:
 
-docker exec -it openldap bash
+docker exec -it ldap-prod-copy_openldap_1 bash
 
 time ldapmodify -w ${LDAP_ADMIN_PASSWORD} -D "cn=admin,dc=openmrs,dc=org"  -a -f /tmp/users.ldif
 time ldapmodify -w ${LDAP_ADMIN_PASSWORD}  -D "cn=admin,dc=openmrs,dc=org"  -a -f /tmp/groups.ldif
