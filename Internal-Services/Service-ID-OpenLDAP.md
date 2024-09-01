@@ -56,8 +56,17 @@ $ docker cp openldap:/tmp/groups.ldif /tmp
 $ docker cp openldap:/tmp/users.ldif /tmp
 ```
 
-Copy those files to your machine using SCP, and copy them over to staging. 
+Copy those files to your machine using SCP to your machine and later to staging. 
 
+```
+$ scp -O adaba.openmrs.org:/tmp/groups.ldif groups.ldif
+$ scp -O adaba.openmrs.org:/tmp/users.ldif users.ldif
+
+$ scp -O groups.ldif gode.openmrs.org:/tmp/groups.ldif
+$ scp -O users.ldif gode.openmrs.org:/tmp/users.ldif 
+```
+
+In staging, import data. 
 ```
 # in staging, in a bootstrapped and empty ldap:
 
