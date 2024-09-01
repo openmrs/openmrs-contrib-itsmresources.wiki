@@ -67,6 +67,8 @@ $ docker cp openldap:/tmp/users.ldif /tmp
 $ scp -O adaba.openmrs.org:/tmp/groups.ldif groups.ldif
 $ scp -O adaba.openmrs.org:/tmp/users.ldif users.ldif
 
+## Open both files and remove the first entry, related to top level groups and users
+
 # Copy data into staging machine
 $ scp -O groups.ldif gode.openmrs.org:/tmp/groups.ldif
 $ scp -O users.ldif gode.openmrs.org:/tmp/users.ldif 
