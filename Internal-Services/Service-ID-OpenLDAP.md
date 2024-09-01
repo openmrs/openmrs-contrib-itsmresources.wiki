@@ -52,18 +52,28 @@ $$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b 
 $$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "ou=users,dc=openmrs,dc=org"   > /tmp/users.ldif
 $$ exit
 
+
+```
+
+Copy those files from the production docker container into staging docker container. 
+
+```
+
+# Copy data from docker container into production machine
 $ docker cp openldap:/tmp/groups.ldif /tmp
 $ docker cp openldap:/tmp/users.ldif /tmp
-```
 
-Copy those files to your machine using SCP to your machine and later to staging. 
-
-```
+# Copy data into your local machine from production machine
 $ scp -O adaba.openmrs.org:/tmp/groups.ldif groups.ldif
 $ scp -O adaba.openmrs.org:/tmp/users.ldif users.ldif
 
+# Copy data into staging machine
 $ scp -O groups.ldif gode.openmrs.org:/tmp/groups.ldif
 $ scp -O users.ldif gode.openmrs.org:/tmp/users.ldif 
+
+# Copy data from staging machine into staging docker container
+$ docker cp /tmp/groups.ldif ldap-prod-copy_openldap_1:/tmp/groups.ldif 
+$ docker cp /tmp/users.ldif ldap-prod-copy_openldap_1:/tmp/users.ldif 
 ```
 
 In staging, import data. 
