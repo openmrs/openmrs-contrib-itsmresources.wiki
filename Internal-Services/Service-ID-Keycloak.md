@@ -37,19 +37,23 @@ docker-compose down && \
 # How to setup
 Via ansible/docker compose apps. 
 
+Staging realm was copied from production, see details in the [README file](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/blob/master/files/id-stg/README.md)
+
+
 # Production backups and restores
 
 #### Backup
 
-Check [Backups-Strategy](Backups-Strategy) to understand how to download or upload backups files from/to AWS S3.
+Instead of using postgres backups, we are using exporting from production (using the keycloak admin UI) and modifying it for staging. 
 
-TODO: describe steps to generate a new backup of Keycloak here
+TBC: how prod realm should be exported
 
 #### Restore
 
-TODO: need to describe steps how to restore Keycloak db from backup here
+In staging, just destroy the containers; that will import the realm from the exported file. 
 
-* Using slapcat/slapadd is not recommended and can lead to inconsistencies. 
+TBC: how prod realm should be imported. 
+
 
 # Logs
 ``` shell
@@ -60,4 +64,4 @@ docker-compose logs -f
 
 # Troubleshooting
 
-TBD
+Nothing yet known. 
