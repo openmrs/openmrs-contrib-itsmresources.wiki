@@ -74,8 +74,8 @@ $ scp -O groups.ldif gode.openmrs.org:/tmp/groups.ldif
 $ scp -O users.ldif gode.openmrs.org:/tmp/users.ldif 
 
 # Copy data from staging machine into staging docker container
-$ docker cp /tmp/groups.ldif ldap-prod-copy_openldap_1:/tmp/groups.ldif 
-$ docker cp /tmp/users.ldif ldap-prod-copy_openldap_1:/tmp/users.ldif 
+$ docker cp /tmp/groups.ldif ldap-stg_openldap_1:/tmp/groups.ldif 
+$ docker cp /tmp/users.ldif ldap-stg_openldap_1:/tmp/users.ldif 
 ```
 
 In staging, import data. 
