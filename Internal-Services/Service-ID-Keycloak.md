@@ -26,6 +26,8 @@ resets for Atlassian services (wiki, issues, etc.).
 Keycloak is dockerized and is hosted at https://id-new.openmrs.org/ until 
 OpenMRS ID legacy software is retired.
 
+Use https://id-new.openmrs.org/admin to access the `master` realm
+
 # How to restart it
 
 ``` shell
