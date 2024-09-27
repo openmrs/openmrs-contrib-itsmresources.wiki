@@ -9,7 +9,7 @@ LDAP. To be accessed by the ID (keycloak and legacy)
 
 OpenLDAP is dockerized. It listens on 127.0.0.1:689. It's only accessible from some machines, configured in terraform. 
 
-This setup is pretty fragile, particularly related to letesencrypt certificates. 
+This setup is pretty fragile, particularly related to letesencrypt certificates. There's a letscrypt renewal hook script that will add read permission to all users on the key, and also restart the containers. 
 
 
 # How to restart it
@@ -150,6 +150,10 @@ ldapwhoami -D "uid=omrsid,ou=users,dc=openmrs,dc=org" -W
 >> input password
 ```
 
+If a configuration needs to be changed, use the config user:
+```
+ldapmodify -w ${LDAP_CONFIG_ADMIN_PASSWORD} -D "cn=admin,cn=config"  -a -f <file>.ldif
+```
 
 ## Rename user
 Check [Rename user](Rename-user) docs. 
