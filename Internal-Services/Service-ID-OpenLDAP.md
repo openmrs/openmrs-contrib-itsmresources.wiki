@@ -102,7 +102,7 @@ docker-compose logs -f
 
 # Troubleshooting
 
-## Crowd cannot connect to LDAP. 
+## ID cannot connect to LDAP. 
 Check certificate to see if it has expired:
 
 ```
