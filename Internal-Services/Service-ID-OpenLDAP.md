@@ -143,7 +143,7 @@ To investigate data:
 ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "dc=openmrs,dc=org"
 
 ## see all config
-ldapsearch -LLL -D "cn=admin,cn=config" -w ${LDAP_ADMIN_PASSWORD} -b "cn=config"
+ldapsearch -LLL -D "cn=admin,cn=config" -w ${LDAP_CONFIG_ADMIN_PASSWORD} -b "cn=config"
 
 ## test user creds
 ldapwhoami -D "uid=omrsid,ou=users,dc=openmrs,dc=org" -W
