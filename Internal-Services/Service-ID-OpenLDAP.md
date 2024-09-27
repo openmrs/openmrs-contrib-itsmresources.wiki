@@ -3,7 +3,7 @@ No license.
 
 # Description of the service
 
-LDAP. To be accessed by the ID Dashboard and Crowd. 
+LDAP. To be accessed by the ID (keycloak and legacy)
 
 # How to access it
 
