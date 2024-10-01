@@ -45,7 +45,6 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [OSUOSL](Provider-OSUOSL)
 - OpenMRS environments and related servers
   - [OpenMRS environments](Openmrs-test-servers)
-  - [OCL](OpenConcept-Lab)
 - Onprem Services (hosted by us)
   - [OpenMRS Website/Wordpress](Service-Website)
   - [Wiki/Confluence](Service-Confluence)
@@ -99,4 +98,4 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Google Analytics](Cloud-Services-Analytics)
   - [Google Docs](Cloud-docs)
   - [Google Calendar](Cloud-calendar)
-- [Obsolete services](Obsolete-Services):
+- [Obsolete services](Obsolete-Services) <- 
