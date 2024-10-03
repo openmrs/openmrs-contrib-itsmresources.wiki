@@ -20,6 +20,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Setting shared access a Gmail account](Access-to-shared-Gmail-account)
     - [Notify new OpenMRS release](New-OpenMRS-release)
     - [Provide yourkit license](Grant-yourkit-license)
+    - [Grant access to bulk upload X-Ray test cases](Grant-User-Ability-to-Bulk-Upload-X%E2%80%90Ray-Test-Cases)
   - Admin access
     - [Grant admin to a user](Grant-Admin)
     - [New ITSM member](Including-a-new-ITSM-member)
