@@ -66,4 +66,5 @@ docker-compose logs -f
 
 # Troubleshooting
 
-Nothing yet known. 
+After doing LDAP/user federation changes, the connection to LDAP starts failing for about 5 minutes. 
+If you search for a user and it returns a suspicious error on JSON, just wait 5 minutes to see if the problem will go away by itself. 
