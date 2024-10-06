@@ -15,7 +15,7 @@ This setup is pretty fragile, particularly related to letesencrypt certificates.
 # How to restart it
 
 ``` shell
-cd /root/docker/ldap
+cd /root/docker/ldap-new
 docker-compose down && \
   docker-compose up -d
 ```
@@ -29,14 +29,14 @@ Via ansible/docker compose apps.
 
 Check [Backups-Strategy](Backups-Strategy) to understand how to download or upload backups files from/to AWS S3.
 
-    - Stop your OpenLDAP server (`docker-compose stop ldap`)
+    - Stop your OpenLDAP server (`docker-compose stop <ldap>`)
     - Make a copy of LDAP config directory (`/data/docker/volumes/ldap_config`) and LDAP data directory (`/data/docker/volumes/ldap_database`) to your backup directory
-    - Start OpenLDAP server (`docker-compose start ldap`)
+    - Start OpenLDAP server (`docker-compose start <ldap>`)
 
 #### Restore
-    - Stop your OpenLDAP server (`docker-compose stop ldap`)
+    - Stop your OpenLDAP server (`docker-compose stop <ldap>`)
     - Replace the contents of LDAP config directory (`/data/docker/volumes/ldap_config`) and LDAP data directory (`/data/docker/volumes/ldap_database`) with the contents extracted
-    - Start OpenLDAP server (`docker-compose start ldap`)
+    - Start OpenLDAP server (`docker-compose start <ldap>`)
 
 * Using slapcat/slapadd is not recommended and can lead to inconsistencies. 
 
@@ -47,7 +47,7 @@ In production:
 ```
 # Generate data for users and groups only
 
-$ docker exec -it openldap bash
+$ docker exec -it <openldap> bash
 $$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "ou=groups,dc=openmrs,dc=org" > /tmp/groups.ldif
 $$ ldapsearch -LLL -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -b "ou=users,dc=openmrs,dc=org"   > /tmp/users.ldif
 $$ exit
@@ -60,8 +60,8 @@ Copy those files from the production docker container into staging docker contai
 ```
 
 # Copy data from docker container into production machine
-$ docker cp openldap:/tmp/groups.ldif /tmp
-$ docker cp openldap:/tmp/users.ldif /tmp
+$ docker cp <openldap>:/tmp/groups.ldif /tmp
+$ docker cp <openldap>:/tmp/users.ldif /tmp
 
 # Copy data into your local machine from production machine
 $ scp -O adaba.openmrs.org:/tmp/groups.ldif groups.ldif
@@ -95,7 +95,7 @@ ldappasswd -x -D "cn=admin,dc=openmrs,dc=org" -w ${LDAP_ADMIN_PASSWORD} -S "uid=
 
 # Logs
 ``` shell
-cd /root/docker/ldap
+cd /root/docker/ldap-new
 docker-compose logs -f
 ```
 
@@ -109,7 +109,7 @@ Check certificate to see if it has expired:
 echo -n | openssl s_client -showcerts -connect ldap.openmrs.org:636 2>/dev/null | sed -n -e '/BEGIN\ CERTIFICATE/,/END\ CERTIFICATE/ p' | openssl x509 -text | fgrep -A2 "Validity"
 ```
 
-Do a `cd /root/docker/ldap; docker-compose down; docker-compose up -d` to update certificates. 
+Do a `cd /root/docker/ldap-new; docker-compose down; docker-compose up -d` to update certificates. 
 
 ## Find user groups
 
