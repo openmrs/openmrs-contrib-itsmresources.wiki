@@ -1,5 +1,4 @@
- - Admin Groups for Dashboard: dashboard-administrators
- - Admin Groups for Crowd: crowd-administrators
+
  - Admin Group for JIRA: jira-administrators
  - Admin Group for Confluence: confluence-administrators
  - Admin Group for Atlas: atlas-administrators
