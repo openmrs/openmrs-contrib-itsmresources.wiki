@@ -28,5 +28,5 @@ Please use formage <https://id.openmrs.org/panel/model/user/> to make these chan
 ## Standalone systems
 
   - Talk/discourse uses authentication from OpenMRS ID, but admin is granted from within the system
-  - Bamboo has local users, completely isolated from OpenMRS ID. Just create a local user
+  - [Bamboo](Grant-Bamboo-Access) has local users, completely isolated from OpenMRS ID. Just create a local user
   - [Wordpress](Grant-Wordpress-Access) has local users, completely isolated from OpenMRS ID 
