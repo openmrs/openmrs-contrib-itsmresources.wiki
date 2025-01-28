@@ -16,7 +16,7 @@ We are now trialing using [Keycloak](Service-ID-Keycloak) to manage our users.
 ![](images/keycloak-user-management/07_adding_role.png)
 ![](images/keycloak-user-management/08_both_roles.png)
 1. Now send the username and temporary password
-Instructions on how to manage users can be found in [](Grant-Admin-to-users)
+Instructions on how to manage users can be found in [how to grant admin to users](Grant-Admin-to-users) and [how to grant access to Jira and Confluence](Grant-Access-new-users)
 
 
 ## Legacy way - Using ID Dashboard
