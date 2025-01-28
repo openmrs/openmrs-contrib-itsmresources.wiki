@@ -10,6 +10,8 @@ For Jira and Confluence, ensure you have access to a user that can [manage user 
  - Admin Group for Confluence: confluence-administrators
  - Admin Group for Atlas: atlas-administrators
 
+  - Add them to talk admin
+
 Bamboo is not connected to OpenmrsID, and rather has local users.
 
 
