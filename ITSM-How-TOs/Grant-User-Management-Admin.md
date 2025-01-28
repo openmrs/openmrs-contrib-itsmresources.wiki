@@ -23,7 +23,3 @@ Instructions on how to manage users can be found in [how to grant admin to users
 
 Until recently, we could manage our LDAP users via [ID Dashboard/Formage](Service-ID-Dashboard). We are moving away from it. In order to access formage, you need to be a member of `dashboard-administrators` LDAP group. 
 
-
-
-
-

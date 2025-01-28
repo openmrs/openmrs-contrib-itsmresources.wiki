@@ -3,26 +3,11 @@
 
 First, ensure you have access to a user that can [manage user permissions](Grant-User-Management-Admin). 
 
- - Admin Group for JIRA: jira-administrators
- - Admin Group for Confluence: confluence-administrators
- - Admin Group for Atlas: atlas-administrators
+ - Admin Group for JIRA: `jira-administrators`
+ - Admin Group for Confluence: `confluence-administrators`
+ - Admin Group for Atlas: `atlas-administrators`
 
-### Keycloak
-
-TBD
-
-
-### Legacy way - ID dashboard and Formage
-
-Use [formage](https://id.openmrs.org/panel/model/user/) to add groups into our users.
-  - Go to https://id.openmrs.org/panel/model/user  and log in (you will need to do this twice).
-  - Enter the user’s OpenMRS ID into the search box
-  - Click the “Edit” button
-  - Go down to the Groups list, it is the last set of fields. Click the “Add Item”, once per group you want to add.
-  - Finally, click the Save button located at the bottom of the page.
-
-Please use formage <https://id.openmrs.org/panel/model/user/> to make these changes. It has a hook to update LDAP. Details in [Service-ID-Dashboard](Service-ID-Dashboard)
-
+Follow the same instructions on how to [grant access via OpenMRS ID/ldap](Grant-Access-new-users)
 
 ## Standalone systems
 

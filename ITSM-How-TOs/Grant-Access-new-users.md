@@ -1,7 +1,28 @@
+
+First, ensure you have access to a user that can [manage user permissions](Grant-User-Management-Admin). 
+
+
 In an effort to reduce spam, we are now requiring new users to request jira/confluence access.
 
 - Group for Confluence: `confluence-users`
 - Groups for JIRA: `jira-trunk-developer` and `jira-users`.
+
+
+### Keycloak
+
+TBD
+
+### Legacy way - ID dashboard and Formage
+
+Use [formage](https://id.openmrs.org/panel/model/user/) to add groups into our users.
+  - Go to https://id.openmrs.org/panel/model/user  and log in (you will need to do this twice).
+  - Enter the user’s OpenMRS ID into the search box
+  - Click the “Edit” button
+  - Go down to the Groups list, it is the last set of fields. Click the “Add Item”, once per group you want to add.
+  - Finally, click the Save button located at the bottom of the page.
+
+Please use formage <https://id.openmrs.org/panel/model/user/> to make these changes. It has a hook to update LDAP. Details in [Service-ID-Dashboard](Service-ID-Dashboard)
+
 
 _**WARNING**: do **not** click on Groups. It will bring the application down_
 
@@ -25,6 +46,6 @@ The changes will be immediate if the user logs out and logs back in **Please adv
 
 Please use [formage](https://id.openmrs.org/panel/model/user/) to make these changes. It has a hook to update LDAP. See [Service-ID-Dashboard](Service-ID-Dashboard) for details.
 
-# Troubleshooting
+#### Troubleshooting
 
 If the user doesn't show up in formage, just ask them to login again to [ID](https://id.openmrs.org) from a new device or anonymous windows. If they cannot do that, if you attempt to send the reset email, it should show up in formage again.
