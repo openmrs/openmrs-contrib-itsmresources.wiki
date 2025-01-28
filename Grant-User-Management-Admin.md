@@ -1,12 +1,11 @@
-# Using Keycloak
+## Using Keycloak
+
+We are now trialing using [Keycloak](Service-ID-Keycloak) to manage our users. 
 
 
-[Keycloak](Service-ID-Keycloak)
 
 
-
-
-# Legacy way - Using ID Dashboard
+## Legacy way - Using ID Dashboard
 
 Until recently, we could manage our LDAP users via [ID Dashboard/Formage](Service-ID-Dashboard). We are moving away from it. 
 
