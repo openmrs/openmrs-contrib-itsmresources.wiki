@@ -22,8 +22,9 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
     - [Provide yourkit license](Grant-yourkit-license)
     - [Grant access to bulk upload X-Ray test cases](Grant-User-Ability-to-Bulk-Upload-X%E2%80%90Ray-Test-Cases)
   - Admin access
-    - [Grant Atlassian admin to a user](Grant-Atlassian-Admin)
     - [New ITSM member](Including-a-new-ITSM-member)
+    - [Grant User Management Admin](Grant-User-Management-Admin)
+    - [Grant Atlassian admin to a user](Grant-Atlassian-Admin)
   - Infrastructure
     - [Allow user to SSH into a VM](Setup-SSH-Access)
     - [Provision new machine](Provision-new-machine)
