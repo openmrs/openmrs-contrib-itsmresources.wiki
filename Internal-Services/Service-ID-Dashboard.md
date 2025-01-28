@@ -2,8 +2,11 @@
 No license.
 
 # Description of the service
-ID Dashboard allows user creation.  It allows SSO for talk (atlas is not working, helpdesk we stopped using it). 
 
+This system is obsolete and being replaced by [Keycloak](Service-ID-Keycloak)
+
+
+ID Dashboard allows user creation.  It allows SSO for talk (atlas is not working, helpdesk we stopped using it). 
 It keeps a copy of users in OpenLDAP and MongoDB. When modifying a user via formage, it will update both MongoDB and OpenLDAP. 
 
 <https://wiki.openmrs.org/x/6YCtBQ>
