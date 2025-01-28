@@ -24,7 +24,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - Admin access
     - [New ITSM member](Including-a-new-ITSM-member)
     - [Grant User Management Admin](Grant-User-Management-Admin)
-    - [Grant Atlassian admin to a user](Grant-Atlassian-Admin)
+    - [Grant admin to a common systems](Grant-Admin-to-users)
   - Infrastructure
     - [Allow user to SSH into a VM](Setup-SSH-Access)
     - [Provision new machine](Provision-new-machine)
