@@ -9,9 +9,8 @@
   - Allow permission to person in the ITSM github repository (this one)
   - Deploy their SSH key to relevant servers
   - Add their GPG pub key to terraform and ansible repositories (check readme)
-  - Add their user to AWS
-  - Add them to talk admin
-  - Follow [this page](Grant-Atlassian-Admin) to grant admin to Atlassian suite
+  - Add their user to AWS account
+  - Follow [this page](Grant-Admin-to-users) to grant admin to common systems
   - Add them to dockerhub orgs
   - Add them to bintray org
   - Add them to jfrog org
