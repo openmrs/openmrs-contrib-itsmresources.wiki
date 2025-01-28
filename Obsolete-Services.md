@@ -6,6 +6,7 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
     - [Whitelisting IP addresses](Whitelist-IP)
     - [Desired Servers](Desired-Servers)
     - [Changing On-call](Changing-on-call)
+    - [Create new user (if ID doesn't work)](Create-new-user)
 
   - Obsolete Providers
     - [XSEDE](Provider-XSEDE)
