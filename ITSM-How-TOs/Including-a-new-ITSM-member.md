@@ -11,11 +11,7 @@
   - Add their GPG pub key to terraform and ansible repositories (check readme)
   - Add their user to AWS
   - Add them to talk admin
-  - Add the following groups in formage (and LDAP by consequence) in [formage](https://id.openmrs.org/panel/model/user) 
-    - dashboard-administrators
-    - crowd-administrators
-    - jira-administrators
-    - confluence-administrators
+  - Follow [this page](Grant-Admin) to grant admin to Atlassian suite
   - Add them to dockerhub orgs
   - Add them to bintray org
   - Add them to jfrog org
