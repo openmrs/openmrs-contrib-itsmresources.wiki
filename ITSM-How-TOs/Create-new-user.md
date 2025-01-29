@@ -1,4 +1,6 @@
-OBSOLETE. 
+OBSOLETE. Use keycloak now. 
+
+--- 
 
 Go to <https://id.openmrs.org/panel/model/user> and choose 'New item'
 
