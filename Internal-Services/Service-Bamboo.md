@@ -65,6 +65,11 @@ _/data/bamboo_home/logs_
 
 # Troubleshooting
 
+## Bamboo files
+
+  - Bamboo is installed under `/opt/bamboo/`
+  - The Bamboo home directory is `/data/bamboo_home/`
+
 ## Agents running out of disk
 
   - Remove older kernels with `apt autoremove`
