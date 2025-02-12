@@ -68,12 +68,22 @@ _/data/bamboo_home/logs_
 ## Agents running out of disk
 
   - Remove older kernels with `apt autoremove`
-  - Remove older log files in `/home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log.*`
+  - Remove older log files in `/data/bamboo-agent/logs/atlassian-bamboo.log.*`
   - Check cache files and delete:
-    - `du -sh /home/bamboo-agent/.cache`
-    - `du -sh /home/bamboo-agent/.nvm`
+    - `du -sh /data/.cache`
+    - `du -sh /data/.nvm`
   - Clean docker space
     - Stop containers running: `docker kill $(docker ps -q)`
     - Prune docker data `docker system prune -a --volumes`
 
+## Maven file permissions
 
+This arises because certain jobs run on Docker will mount the Bamboo agent's Maven cache, causing artifacts to be owned by the wrong user to be written to the cache. Bamboo then will be unable to remove these artifacts.
+
+To diagnose:
+
+  - List all affected files: `find /data/.m2/repository -user root -exec ls -lsad {} \;`
+
+To fix:
+
+  - `sudo chown -R bamboo-agent:bamboo-agent /data/.m2/repository`
