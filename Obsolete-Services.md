@@ -29,6 +29,7 @@ Anything in <https://wiki.openmrs.org/x/FICEBg> should be obsolete pages and tec
 
 
 # Internal
+- [ID Dashboard + Formage](Service-ID-Dashboard)
 - [Code quality/Sonar](Service-Sonar)
 - Openmrs labs <https://wiki.openmrs.org/x/rxIz>
 - Forum/PhPBB <https://forum.openmrs.org>
