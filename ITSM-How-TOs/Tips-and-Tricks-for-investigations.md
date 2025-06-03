@@ -14,7 +14,7 @@
 
 ```
 # Find biggest folders
-du -sh /*
+du -sh /* 2>/dev/null
 
 # and search inside that folder
 du -a /var | sort -n -r | head -n 10
