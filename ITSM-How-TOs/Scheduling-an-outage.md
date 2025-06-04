@@ -2,6 +2,7 @@ From <https://talk.openmrs.org/t/outages-notifications-scheduling/10043>, you sh
   - Preferably on weekends
   - For longer outages, give 2-3 days notice
   - Make sure to add it clearly to talk <https://talk.openmrs.org/c/community/infra>
+  - Create the maintenance in <https://app.status.io/dashboard/534decd528328a247100004b/maintenance>
 
 
 Please sure you have the following before you plan anything:
