@@ -45,8 +45,11 @@ Always use 'su -' instead of 'su', otherwise npm based builds will start failing
 # Logs location
 
 ## Server
-_/data/bamboo_home/logs_
-_/opt/bamboo/logs/catalina.out_
+_/opt/bamboo/logs/catalina.out_ <- service logs
+
+_/data/bamboo_home/logs_ <- application logs
+
+
 
 ## Agents
 
