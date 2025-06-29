@@ -55,6 +55,7 @@ _/data/bamboo_home/logs_ <- application logs
 ```
 /home/bamboo-agent/bamboo-agent/atlassian-bamboo-agent.log  # wrapper logs
 /home/bamboo-agent/bamboo-agent/logs/atlassian-bamboo.log   # agent logs
+/home/bamboo-agent/bamboo-agent/conf/wrapper.conf  <- configuration
 ```
 
 ### Increasing agent storage
