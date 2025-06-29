@@ -46,7 +46,6 @@ Always use 'su -' instead of 'su', otherwise npm based builds will start failing
 
 ## Server
 _/opt/bamboo/logs/catalina.out_ <- service logs
-
 _/data/bamboo_home/logs_ <- application logs
 
 
@@ -69,7 +68,7 @@ _/data/bamboo_home/logs_ <- application logs
 
 # Troubleshooting
 
-## Bamboo files
+## Bamboo server files
 
   - Bamboo is installed under `/opt/bamboo/`
   - The Bamboo home directory is `/data/bamboo_home/`
@@ -85,7 +84,7 @@ _/data/bamboo_home/logs_ <- application logs
     - Stop containers running: `docker kill $(docker ps -q)`
     - Prune docker data `docker system prune -a --volumes`
 
-## Maven file permissions
+## Agents - Maven file permissions
 
 This arises because certain jobs run on Docker will mount the Bamboo agent's Maven cache, causing artifacts to be owned by the wrong user to be written to the cache. Bamboo then will be unable to remove these artifacts.
 
