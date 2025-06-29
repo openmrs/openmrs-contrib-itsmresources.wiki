@@ -12,6 +12,8 @@ _Note: Guidelines in [here](Guidelines-for-New-Servers)_
         - `./build.rb docs`
         - `./build.rb plan docs && ./build.rb apply docs`
 
+You can commit and push terraform code now. 
+
 At this point, machine will be only accessible using root/[terraform private key](https://github.com/openmrs/openmrs-contrib-itsm-terraform/tree/master/conf/provisioning/ssh)
 
 > If the `./build.rb apply <machine>` command produces timeout errors, first confirm if you're able to ssh to the machine by the running the next command. A similar timeout error might be caused by ssh port `22` being blocked by the ISP. Try connecting to a different network and run terraform again or connect manually.
@@ -40,7 +42,7 @@ or
 
 In certain cases, terraform will attempt to ssh (as root) into machines. When ansible runs, it disables root SSH access. 
 
-To run terrafomr, ssh into the machine and temporary enable Root SSH access:
+To run terraform, ssh into the machine and temporary enable Root SSH access:
 
 ```
 $ sudo vi /etc/ssh/sshd_config
@@ -59,3 +61,4 @@ After running terraform, undo this manual change.
 - Verify alerts in datadog
 - Add monitoring in pingdom and status.io (only if production)
 - Add machine to [Server inventory](Server-Inventory) and add its service to this wiki
+
