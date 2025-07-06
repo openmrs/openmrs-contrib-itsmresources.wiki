@@ -10,7 +10,8 @@ It relays e-mails via the [Mandrillapp SMTP service](Cloud-Services-Email).
 
 See https://github.com/openmrs/openmrs-contrib-itsm-id/ for more details on the setup
 
-On schedule, [an updater will attempt to get the new IPs from Atlassian](https://github.com/openmrs/openmrs-contrib-itsm-id/blob/main/postfix/ip_updater.py). It exports some [metrics](https://app.datadoghq.com/monitors/176489191) into datadog
+On schedule, [an updater will attempt to get the new IPs from Atlassian](https://github.com/openmrs/openmrs-contrib-itsm-id/blob/main/postfix/ip_updater.py). In datadog, you can see metrics `atlassian.ip_updater.ip_count` and `atlassian.ip_updater.postfix_reload_success` related to it. HTTP endpoints `/postfix` and `/status` give a bit of insight about it as well
+
 
 
 
