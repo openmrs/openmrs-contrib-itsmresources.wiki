@@ -8,7 +8,11 @@ It is exposed publicly at smtp.openmrs.org, but can be used only by unauthentica
 
 It relays e-mails via the [Mandrillapp SMTP service](Cloud-Services-Email).
 
-See https://github.com/openmrs/openmrs-contrib-itsm-id/ for more details on the setup.
+See https://github.com/openmrs/openmrs-contrib-itsm-id/ for more details on the setup
+
+On schedule, [an updater will attempt to get the new IPs from Atlassian](https://github.com/openmrs/openmrs-contrib-itsm-id/blob/main/postfix/ip_updater.py). It exports some [metrics](https://app.datadoghq.com/monitors/176489191) into datadog
+
+
 
 # How to access it
   - <smtps://smtp.openmrs.org>
