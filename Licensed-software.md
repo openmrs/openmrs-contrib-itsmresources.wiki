@@ -1,9 +1,6 @@
 # Free Onprem Licensed applications
 
 They should all have _infrastructure@openmrs.org_ as the primary contact for tech and billing. 
-
-  - [Wiki/Confluence](Service-Confluence): cloud license, with Atlassian
-  - [Issues/JIRA](Service-JIRA): cloud license, with Atlassian
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
 
 # Paid Cloud applications
