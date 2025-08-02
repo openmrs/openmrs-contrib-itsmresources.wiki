@@ -1,7 +1,7 @@
 # Free Onprem Licensed applications
 
 They should all have _infrastructure@openmrs.org_ as the primary contact for tech and billing. 
-  - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
+  - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian. Login with `infrastructure@openmrs.org` to <https://my.atlassian.com> to generate new licenses when needed
 
 # Paid Cloud applications
   - [Domain registrar](Cloud-Domains)
