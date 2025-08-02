@@ -30,12 +30,14 @@ At this point, machine will be only accessible using root/[terraform private key
 
 To run ansible you can either:
 
- a) Modify terraform variable `use_ansible` to true, and run `./build.rb plan <machine>` and `./build.rb apply <machine>`. For some reason, the first runs can fail on datadog
+ a) Modify terraform variable `use_ansible` to true, and run `./build.rb plan <machine>` and `./build.rb apply <machine>`. It will run the basic ansible (including users)
 
 or
 
  b) Run ansible locally with: 
- `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user ubuntu --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key site.yml`
+ `$ ansible-playbook -vv -i inventories/prod-tier<> --limit <machine>.openmrs.org --user ubuntu --private-key ~/<path-to-terraform-repo>/conf/provisioning/ssh/terraform-api.key --tags basic-os,soe,monitoring site.yml`
+
+You can run regular ansible later locally to deploy the rest of changes
 
 
 ## Running terraform after running ansible
