@@ -11,7 +11,7 @@ They should all have _infrastructure@openmrs.org_ as the primary contact for tec
   - [Domain registrar](Cloud-Domains)
   - [DNS](Cloud-Services-DNS)
   - [Monitoring/Pingdom](Cloud-Services-Alerting)
-  - [Password Manager/LastPass](Cloud-Services-Password-manager)
+  - [Password Manager/1password](Cloud-Services-Password-manager)
   - [SMTP](Cloud-Services-Email)
   - Akismet (anti-spam)
   - [Video Conference/UberConference](Cloud-Services-VideoConference)
