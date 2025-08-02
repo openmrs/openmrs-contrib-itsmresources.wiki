@@ -6,7 +6,6 @@ They should all have _infrastructure@openmrs.org_ as the primary contact for tec
   - [Issues/JIRA](Service-JIRA): renewed yearly with Atlassian
   - Multiple plugins via Atlassian Marketplace
   - [CI/Bamboo](Service-Bamboo): renewed yearly with Atlassian
-  - [Crowd](Service-ID-Crowd): renewed yearly with Atlassian
 
 # Paid Cloud applications
   - [Domain registrar](Cloud-Domains)
