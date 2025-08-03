@@ -64,6 +64,8 @@ docker-compose logs -f
 ```
 
 
+
+
 # Troubleshooting
 
 After doing LDAP/user federation changes, the connection to LDAP starts failing for about 5 minutes. 
