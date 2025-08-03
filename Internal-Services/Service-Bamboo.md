@@ -27,12 +27,13 @@ $ service bamboo restart
 
 If Bamboo Server is down for more than one hour, the agents need to be restarted as well.
 
+
 ## Agents
 
 
 ```
 $ service bambooagent restart
-
+```
 
 Always use 'su -' instead of 'su', otherwise npm based builds will start failing due to https://github.com/npm/npm/issues/7563
 
