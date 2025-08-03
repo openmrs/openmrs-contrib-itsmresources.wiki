@@ -12,6 +12,7 @@ A Keycloak docker container built from the keycloak folder of
 [openmrs-contrib-itsm-id](https://github.com/openmrs/openmrs-contrib-itsm-id) 
 is published within Docker Hub as [openmrsinfra/openmrs-id-keycloak](https://hub.docker.com/r/openmrsinfra/openmrs-id-keycloak).
 
+
 [Postfix](https://www.postfix.org/) is used to relay emails from Atlassian to 
 users' actual email addresses. A postfix docker container built from the 
 postfix folder of [openmrs-contrib-itsm-id](https://github.com/openmrs/openmrs-contrib-itsm-id) 
@@ -20,6 +21,8 @@ Only email from Atlassian email servers to `username@id.openmrs.org`, where
 `username` is a valid OpenMRS ID in LDAP will be forwarded to the corresponding 
 user email within LDAP. This allows account management and self-service password 
 resets for Atlassian services (wiki, issues, etc.).
+
+You can also check postfix info via <https://smtp.openmrs.org/> . It has an automation that will update the IP CIDRs from Atlassian
 
 # How to access it
 
