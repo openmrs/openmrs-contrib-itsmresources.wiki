@@ -23,8 +23,8 @@ There is also cert-manager deployed to create and renew SSL certificates for ngi
 
 The cluster has the following storage classes:
 
-* default for Cinder attached volumes
-* local-path for local storage volumes
+* `default` for Cinder attached volumes
+* `local-path` for local storage volumes
 
 Please note that local storage is limited to worker node disk size (60GB for m3.medium), but it has the best performance.
 
