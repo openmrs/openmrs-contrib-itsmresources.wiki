@@ -63,6 +63,7 @@ _Use [Confluence](https://wiki.openmrs.org/display/ISM/Home) for roadmaps, plans
   - [Shields](Service-Shields)
   - [RadarProxy](Service-RadarProxy)
   - [Implementation ID](Service-Implementation-ID)
+  - [Kubernetes](Kubernetes)
 - PaaS Services
   - [Static pages and resources](Service-Static-Assets)
   - [SVN](Service-SVN)
