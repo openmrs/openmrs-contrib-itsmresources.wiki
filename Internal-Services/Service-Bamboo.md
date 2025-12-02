@@ -92,3 +92,19 @@ To diagnose:
 To fix:
 
   - `sudo chown -R bamboo-agent:bamboo-agent /data/.m2/repository`
+
+## License organisation error
+
+```
+java.lang.IllegalAccessException: Forbidden method invocation: com.atlassian.extras.core.DefaultProductLicense.getOrganisation()
+	at com.atlassian.bamboo.freemarker.allowlist.BambooFreemarkerAllowlistBeansWrapper.invokeMethod(BambooFreemarkerAllowlistBeansWrapper.java:68) ~[atlassian-bamboo-web-11.0.2.jar:?]
+```
+
+Try:
+```
+sudo -s
+rm -r /data/bamboo_home/caches/*
+rm -r /data/bamboo_home/temp/*
+rm -r /opt/bamboo/temp/*
+service bamboo restart
+```
