@@ -47,7 +47,7 @@ $ sudo -i
 
 ## Emails are not being sent
 
-If <https://talk.openmrs.org/admin/email/sent> doesn't show any email sent, send a test email from <https://talk.openmrs.org/admin/email>. If that doesn't work, it's probably a problem with the SMTP server or configuration. 
+If <https://talk.openmrs.org/admin/email-logs> doesn't show any email sent, send a test email from <https://talk.openmrs.org/admin/email>. If that doesn't work, it's probably a problem with the SMTP server or configuration. 
 
 If the test email arrives, it might be sidekiq paused. <https://talk.openmrs.org/sidekiq/scheduler> will have a huge warning letting you know that sidekiq is paused. 
 
@@ -67,7 +67,7 @@ $ sudo /opt/discourse/launcher enter web
 exit
 ```
 
-<https://talk.openmrs.org/admin/email/sent> should now have a lot of recent activity.  
+<https://talk.openmrs.org/admin/email-logs> should now have a lot of recent activity.  
 
 If that doesn't work, you can try rebuilding the app:
 ```pre
