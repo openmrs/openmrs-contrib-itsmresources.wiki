@@ -23,9 +23,10 @@
    - Make sure inventory should have `docker`, `web`, and `web-tls`. If group `backup` is used, the docker data will be stored in '/data', which is a mounted volume - and should be persisted even if the VM is recreated.
 
 ### CI/Deployment
-  - Automatic deployment of new images can be done in two different ways:
-    - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>`, like <https://ci.openmrs.org/browse/DEMO-RD> .
-    - Configure autodeploy using a webhook in Dockerhub, like <https://hub.docker.com/r/openmrs/openmrs-reference-application-distro/~/settings/webhooks/>. The last part of the string will be the token, which can be retrieved in `/root/docker/dockerhub-webhook/.env` on the destination machine.
+  - Automatic deployment of new images can be done in three different ways (first one is preferred):
+    - Create a GitHub Action to deploy to Docker Hub. Get the organization access token (OAT) from the `openmrsci` entry in 1Password for `openmrs` or `openmrsinfra` organization (depending on which org will host). In the docker compose repository, create repository secrets: `DOCKER_USERNAME` with value `openmrs` or `openmrsinfra` (org to host) and `DOCKER_TOKEN` with value of the OAT. Then add `.github/workflows/docker.yml` in repo with contents like [this docker.yml](https://github.com/openmrs/openmrs-contrib-trustbot/blob/main/.github/workflows/docker.yml). Change the "Run tests" step to match your repo's needs for testing. This action will build the docker image on each commit and push to Docker Hub with each version tag of the form `v<major>.<minor>.<maintenance>`.
+    - Create a Bamboo build to execute the `sudo deploy-compose <your-compose>`, like <https://ci.openmrs.org/browse/DEMO-RD> . NOTE: GitHub Actions are preferred over Bamboo, since Atlassian is sunsetting Bamboo by 2029.
+    - Configure autodeploy using a webhook in Docker Hub, like <https://hub.docker.com/r/openmrs/openmrs-reference-application-distro/~/settings/webhooks/>. The last part of the string will be the token, which can be retrieved in `/root/docker/dockerhub-webhook/.env` on the destination machine. NOTE: Autobuilds on Docker Hub unavailable as of April 2027.
    - To restart it (as a one-off) you can use `deploy-compose <your-compose>` whenever desired.
 
 ### Monitoring
