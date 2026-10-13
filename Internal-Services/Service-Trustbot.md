@@ -18,6 +18,8 @@ are configured to add or remove appropriate Keycloak groups.
 Trust slash commands are available within a private channel in Slack, allowing 
 selected community members to grant or revoke trust with a simple command.
 
+For more details, refer to the [trustbot repository](https://github.com/openmrs/openmrs-contrib-trustbot).
+
 ## Source
 
 [openmrs-contrib-trustbot](https://github.com/openmrs/openmrs-contrib-trustbot)
