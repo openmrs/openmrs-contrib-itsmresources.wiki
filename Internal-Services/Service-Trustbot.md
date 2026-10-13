@@ -2,7 +2,7 @@
 
 MPL 2.0
 
-# <img src="../images/trustbot-icon.svg" height="25" /> OpenMRS Trustbot
+# <img src="images/trustbot-icon.svg" height="25" /> OpenMRS Trustbot
 
 ## Description of the service
 
