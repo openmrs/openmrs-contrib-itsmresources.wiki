@@ -12,7 +12,7 @@ By default, this is `webroot`, which uses standard [HTTP-01 challenges](https://
 
 ### DNS-01 / acmedns
 
-To use DNS-01 challenges (necessary, e.g., for servers protected by CloudFlare or where HTTP-01 is otherwise not an option), we provide an ACME DNS server. To use this setup, in the host variables, change `letsencrypt_authenticator` to `acmedns` and `acme_dns_server_url` to `"http://acme-internal.openmrs.org:8080"` which will use DNS-01 to obtain a certificate. Note that the ACME DNS setup will require two Ansible runs to be setup successfully. 
+To use DNS-01 challenges (necessary, e.g., for servers protected by CloudFlare or where HTTP-01 is otherwise not an option), we provide an ACME DNS server. To use this setup, in the `host_vars` for the appropriate server, change `letsencrypt_authenticator` to `acmedns` and `acme_dns_server_url` to `"http://acme-internal.openmrs.org:8080"` which will use DNS-01 to obtain a certificate. Note that the ACME DNS setup will require two Ansible runs to be setup successfully. 
 
 First, a standard run to setup the server and authenticate it with the ACME DNS server. In this run, `ansible-playbook` must be run with `-e acme_dns_register=true`. In the output there will be a step called "Show the CNAME targets to paste into Terraform".  The output will look something like this:
 
