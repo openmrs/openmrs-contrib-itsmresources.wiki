@@ -7,7 +7,7 @@
 In an effort to reduce spam, community members are not instantly granted access to JIRA (issues) and 
 Confluence (our wiki) just for signing up for an OpenMRS ID.
 
-Thanks to [`trustbot`](Services-Trustbot), most users will automatically be granted access after 
+Thanks to [`trustbot`](Service-Trustbot), most users will automatically be granted access after 
 spending some time interacting with the community on OpenMRS Talk.
 
 For those who need accelerated access to JIRA/Confluence and can't wait for trust to be earned, 
