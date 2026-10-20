@@ -18,6 +18,9 @@ are configured to add or remove appropriate Keycloak groups.
 Trust slash commands are available within a private channel in Slack, allowing 
 selected community members to grant or revoke trust with a simple command.
 
+There is a GitHub action on the trustbot repo configured to deploy any tagged 
+versions (tags with "vX.Y.Z" pattern) to Docker Hub as `openmrsinfra/trustbot`.
+
 For more details, refer to the [trustbot repository](https://github.com/openmrs/openmrs-contrib-trustbot).
 
 ## Source
