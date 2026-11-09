@@ -16,4 +16,4 @@ Self signup is managed through a Google Form-based trick, where the
 user enters their email address into a Google Form and submitting the 
 form automatically triggers a signup using an _infrastructure@_ Slack
 account called _OpenMRS Inviter_ (in Slack). See the 
-(openmrs-contrib-slackform)[https://github.com/openmrs/openmrs-contrib-slackform] repository for details.
+[openmrs-contrib-slackform](https://github.com/openmrs/openmrs-contrib-slackform) repository for details.
