@@ -39,7 +39,7 @@ First, ensure you have access to a user that can [manage user permissions](Grant
 
 ### Keycloak
 
-1. Head to [Keycloak admin](https://id-new.openmrs.org/admin/) space and login with an user management admin user (_NOT_ OpenMRS ID)
+1. Head to [Keycloak admin](https://id.openmrs.org/admin/) space and login with an user management admin user (_NOT_ OpenMRS ID)
 2. Change to the In the `OpenMRS` realm
 ![](images/keycloak-add-role/01_login.png)
 1. In the `OpenMRS` realm, go to Users. Add the username desired, and search for it
