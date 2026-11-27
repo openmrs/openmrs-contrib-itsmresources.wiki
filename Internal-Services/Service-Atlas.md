@@ -67,7 +67,7 @@ Each stack's settings are in its `.env`. In openmrs-contrib-ansible-docker-compo
 
 | Secret | What it is | How to rotate it |
 |---|---|---|
-| `GOOGLE_SERVICE_ACCOUNT_KEY` | The JSON key (raw, or base64 on one line) of the environment's Sheets service account | Create a new key for the account in its Google Cloud project, download as json, convert to base64 with `base64 -i openmrs-atlas.json | tr -d '\n'; echo ""` update `.env` using base64 string as value, redeploy, then delete the old key. |
+| `GOOGLE_SERVICE_ACCOUNT_KEY` | The JSON key (raw, or base64 on one line) of the environment's Sheets service account | Create a new key for the account in its Google Cloud project, download as json, convert to base64 with `base64 -i openmrs-atlas.json \| tr -d '\n'; echo ""`, update `.env` using base64 string as value, redeploy, then delete the old key. |
 | `PUBLISH_SECRET` | Shared secret that the Apps Script sends when it asks for a publish | Update `.env` and redeploy, then update the Apps Script's `PUBLISH_SECRET` script property. |
 | `KEYCLOAK_SERVICE_CLIENT_SECRET` | Client secret of the `atlas-service` Keycloak client | Regenerate it in Keycloak, update `.env`, and redeploy. |
 | `MANDRILL_API_KEY` | Atlas's own Mandrill key, allowed only Messages › Send | Create a new key in Mandrill, update `.env`, redeploy, then delete the old key. |
