@@ -114,7 +114,7 @@ On the host, in the stack's folder (`/root/docker/atlas` on `goba`, `/root/docke
 
 ```sh
 docker compose ps                                  # state and health of atlas and backup
-docker compose logs --tail 100 --follow atlas      # the service's logs
+docker compose logs -t --tail 100 --follow atlas   # the service's logs with timestamp (-t)
 docker compose restart atlas                       # restart, same image
 docker compose pull && docker compose up -d        # update to the newest image and restart
 docker compose stop atlas                          # stop (the site answers 502 until started)
