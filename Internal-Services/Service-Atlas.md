@@ -4,24 +4,29 @@ MPL 2.0. The code is at <https://github.com/openmrs/openmrs-contrib-atlas>.
 # Description of the service
 The [OpenMRS Atlas](https://atlas.openmrs.org) is a world map of OpenMRS implementations. Anyone can browse it, search and filter it, and download its public data. People who sign in with their OpenMRS ID can add a site, keep it up to date, share it, and claim a site that has no owner. Owners are reminded by email when a site hasn't been confirmed for 12 months or more.
 
-Atlas 3.0 went live in November 2026 and replaced Atlas 2.0, an Express and MySQL app that ran on goba from 2014. The 2.0 code is kept, unmaintained, on the repository's `2.x` branch.
+- **Atlas 4.0** (November 2026) moved the Atlas from Google Cloud onto OpenMRS infrastructure on Jetstream 2. It now runs as one Docker container per environment, like our other docker-compose apps.
+- **Atlas 3.0** (November 2026) replaced Atlas 2.0, an Express and MySQL app that ran on goba from 2014. The 2.0 code is kept, unmaintained, on the repository's `2.x` branch.
 
-Atlas runs entirely on Google Cloud and Firebase. There are no OpenMRS VMs or Docker containers to look after.
+The data still lives in a Google Sheet, and sign-in is still OpenMRS Keycloak.
 
 # How to access it
 
 | | Production | Staging |
 |---|---|---|
 | Site | <https://atlas.openmrs.org> | <https://atlas-stg.openmrs.org> |
-| Google Cloud project | `openmrs-atlas` | `atlas-stg-513316` |
-| Firebase Hosting site | `openmrs-atlas` | `atlas-stg-513316` |
-| Cloud Run service | `atlas-service` (`us-central1`) | `atlas-service-stg` (`us-central1`) |
-| Public bucket | `gs://openmrs-atlas` | `gs://openmrs-atlas-stg` |
+| Host | `goba` | `gode` |
+| Stack | `/root/docker/atlas` | `/root/docker/atlas-stg` |
+| Compose files | [`files/atlas/`](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files/atlas) | [`files/atlas-stg/`](https://github.com/openmrs/openmrs-contrib-ansible-docker-compose/tree/master/files/atlas-stg) |
+| Image | `openmrsinfra/atlas:production` (also `latest`) | `openmrsinfra/atlas:staging` |
+| Port on the host | `8548` (nginx proxies to it) | `8548` (nginx proxies to it) |
+| Data volume | `atlas_atlas-data`, mounted at `/atlas_data` | `atlas-stg_atlas-data`, mounted at `/atlas_data` |
 | Keycloak | `id.openmrs.org`, realm `openmrs` | `id-stg.openmrs.org`, realm `openmrs` |
 | Data | "OpenMRS Atlas" sheet in the OpenMRS Google Drive | "OpenMRS Atlas (staging)" sheet |
+| Google Cloud project | "OpenMRS Atlas" (`openmrs-atlas`) | "atlas-stg" (`atlas-stg-513316`) |
+| Sheets service account | `atlas-sheets-access@openmrs-atlas.iam.gserviceaccount.com` | `atlas-stg-sheets-access@atlas-stg-513316.iam.gserviceaccount.com` |
 
 - **Admins** are the members of the Keycloak group `atlas-administrators` in that environment's realm. Admins can edit any marker in the Atlas and review claims. They need edit access to the sheet to make direct edits.
-- **Cloud access:** the [Google Cloud console](https://console.cloud.google.com) and [Firebase console](https://console.firebase.google.com), with an account that has a role on the project. Locally, use `gcloud` with the matching `--project`.
+- **Health check:** `curl -s localhost:8548/health` on the host, or `https://atlas.openmrs.org/health`. It answers `{"ok":true,"environment":"production","commit":"…"}`. The commit tells you which build is running.
 - **Public data:**
   - `/data/atlas.json`, `/data/markers.csv` and `/data/markers.geojson`, with no contact details
   - `/rss`, a feed of recent changes
@@ -29,130 +34,183 @@ Atlas runs entirely on Google Cloud and Firebase. There are no OpenMRS VMs or Do
 
 # Architecture
 
-The code, specifications and detailed docs are in [openmrs-contrib-atlas](https://github.com/openmrs/openmrs-contrib-atlas). The [README](https://github.com/openmrs/openmrs-contrib-atlas#readme) gives the overview, and [`infra/README.md`](https://github.com/openmrs/openmrs-contrib-atlas/blob/main/infra/README.md) covers the environments.
+The code, specifications and detailed docs are in [openmrs-contrib-atlas](https://github.com/openmrs/openmrs-contrib-atlas). The [README](https://github.com/openmrs/openmrs-contrib-atlas#readme) gives the overview, and [`infra/README.md`](https://github.com/openmrs/openmrs-contrib-atlas/blob/main/infra/README.md) covers the image, its settings, backups and releases in detail.
 
 ```
- Visitors ──► Firebase Hosting (map site, static) ──/api/**, /marker/**──► Cloud Run service
-                    │                                                    │   │   │
-                    └── /data/*, /rss ──► Cloud Storage bucket ◄─publish─┘   │   └──► Mandrill (email)
-                                                                             │
- Admins ──► Google Sheet (source of truth) ◄──── reads/writes ───────────────┤
-              └─ Apps Script ── "publish" ──► Cloud Run service              └──► Keycloak (sign-in,
- Cloud Scheduler ── nightly publish, daily reminders ──► Cloud Run service          account lookups)
+ Visitors ──► nginx (TLS) ──► atlas container ──► /atlas_data volume (published files, history,
+                                │   │   │           cards, logos) ◄── cron-backup, nightly
+                                │   │   └──► Mandrill (email)
+ Admins ──► Google Sheet ◄──────┘   └──────► Keycloak (sign-in, account lookups)
+              (source of truth)
+              └─ Apps Script ── "publish" ──► atlas container (https://<site>/publish)
 ```
 
 ## The parts
 
 | Part | What it does | Where it runs |
 |---|---|---|
-| **Map site** (`web/`) | A static React and MapLibre GL JS site. Map tiles come from OpenFreeMap. It reads the published data and nothing else directly, and calls the service for anything signed in. | Firebase Hosting. `firebase.json` sends `/api/**` and `/marker/**` to Cloud Run, and `/data/*` and `/rss` to the bucket. |
-| **Service** (`service/`) | A Node 24 and Hono HTTP service. It checks the sheet and publishes the public files, saves every change people make on the site, serves permalink pages and social cards, sends reminder and notice emails, and handles claims. | Cloud Run, running as `atlas-service@<project>.iam.gserviceaccount.com`. Images are in Artifact Registry repository `atlas`. |
-| **Sheet** | The source of truth. Public fields are on the `markers` tab. Private data is on separate tabs (`private`, `pending`, `claims`, `reminders`, `unsubscribed`) that are never published. `changes` logs every edit, and `problems` lists rows that fail validation. | Google Sheets, shared with the service account as an Editor. |
-| **Apps Script** (`apps-script/`) | Bound to the sheet. It logs direct edits and asks the service to publish, at most once a minute. It adds an **Atlas** menu with _Publish now_ and _Force publish_. | Inside the sheet. |
-| **Public bucket** | `atlas.json`, `markers.csv`, `markers.geojson` and `rss.xml`; `history/` (every snapshot, kept 90 days); `cards/` (social card images); `logos/`. | Cloud Storage, readable by everyone. |
-| **Scheduled jobs** | `atlas-nightly-publish` (03:00 UTC) publishes and redraws any missing social cards. `atlas-daily-reminders` (14:00 UTC) sends due reminders, at most 50 emails a day. Both sign in as `atlas-scheduler@`. | Cloud Scheduler, `us-central1`. |
+| **The atlas container** | One Node 24 service that does everything: it serves the map site (React and MapLibre GL JS, with OpenFreeMap tiles) and the published files, with the site's security headers. It also checks the sheet and publishes the public files, saves every change people make on the site, serves permalink pages and social cards, sends emails, handles claims, and runs the daily jobs. | `openmrsinfra/atlas` on Docker Hub, run by the stack on `goba` or `gode`. |
+| **Data volume** | `atlas.json`, `markers.csv`, `markers.geojson` and `rss.xml`; `history/` (every snapshot, kept 90 days); `cards/` (social card images); `logos/`. | A named volume mounted at `/atlas_data`, owned by the container's `node` user (uid 1000). |
+| **Backups** | Archives the data volume every night at 00:00. | The stack's `backup` service (`openmrsinfra/cron-backup`), writing to the host's `BACKUP_DIR` (default `/opt/backups`). |
+| **Daily jobs** | The nightly publish (03:00 UTC) publishes, draws every missing social card, deletes unused logos and prunes history older than 90 days. The reminder job (14:00 UTC) sends due reminders, at most 50 emails a day. | Inside the atlas container, on its own timer. If the container is down when a job is due, that run is skipped and the next one catches up. |
+| **Sheet** | The source of truth. Public fields are on the `markers` tab. Private data is on separate tabs (`private`, `pending`, `claims`, `reminders`, `unsubscribed`) that are never published. `changes` logs every edit, and `problems` lists rows that fail validation. | Google Sheets, shared as an Editor with the environment's service account. |
+| **Apps Script** (`apps-script/`) | Bound to the sheet. It logs direct edits and asks the service to publish, at most once a minute. It adds an **Atlas** menu with _Publish now_ and _Force publish_. Its `SERVICE_URL` script property is the site's address. | Inside the sheet. |
 | **Sign-in** | The public client `atlas` handles sign-in for the site. The confidential client `atlas-service` gives the service read-only account lookups (role `view-users`), to check OpenMRS IDs and find reminder addresses. | OpenMRS Keycloak. |
-| **Email** | Reminders, "still current" links, claim decisions, and notices of new markers and claims to `infrastructure@openmrs.org`, sent from `atlas-noreply@openmrs.org`. | Mandrill, with Atlas's own API key. |
-| **Analytics** | Page views and a few events. Production only. | Google Analytics, with the OpenMRS measurement ID. |
-| **DNS** | `atlas.openmrs.org` and `atlas-stg.openmrs.org` are CNAMEs to their Firebase sites, with the Cloudflare proxy off so Firebase can renew the certificates. | Cloudflare, managed in [openmrs-contrib-itsm-terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform), `manual-dns/openmrs-org.tf`, `atlas_firebase_sites`. |
+| **Email** | Reminders, "still current" links, claim decisions, and notices of new markers and claims to `infrastructure@openmrs.org`, sent from `atlas-noreply@openmrs.org`. Staging emails only the addresses in its `EMAIL_ALLOWLIST`. | Mandrill, with Atlas's own API key. |
+| **Analytics** | Page views and a few events. Built into the production image only. | Google Analytics. |
+| **Proxy and TLS** | Terminates TLS and forwards to port 8548. `client_max_body_size 3m` allows logo uploads of up to 2 MB. | nginx on the host, configured in [openmrs-contrib-itsmresources](https://github.com/openmrs/openmrs-contrib-itsmresources) `ansible/host_vars/<host>/vars`. Certificates come from Let's Encrypt. |
+| **DNS** | `atlas.openmrs.org` is a CNAME to `goba.openmrs.org`, and `atlas-stg.openmrs.org` to `gode.openmrs.org`. | Cloudflare, managed in [openmrs-contrib-itsm-terraform](https://github.com/openmrs/openmrs-contrib-itsm-terraform). |
 
-## Secrets and keys
+## Settings and secrets
 
-All secrets are in **Secret Manager** in each project. Only `atlas-service@` can read them, and the service gets them as environment variables when it is deployed. None of them are ever sent to the browser.
+Each stack's settings are in its `.env`. In openmrs-contrib-ansible-docker-compose it is encrypted with Ansible Vault (`files/atlas/.env`, `files/atlas-stg/.env`). `env.template` there lists the variables, and [`infra/README.md`, Settings](https://github.com/openmrs/openmrs-contrib-atlas/blob/main/infra/README.md#settings) explains each one. The compose file passes each setting to the container by name under `environment:`. A variable that's in `.env` but not listed there never reaches Atlas.
 
 | Secret | What it is | How to rotate it |
 |---|---|---|
-| `atlas-publish-secret` | Shared secret that the Apps Script sends when it asks for a publish | Add a new version, then update the Apps Script's `PUBLISH_SECRET` script property. |
-| `atlas-keycloak-service-secret` | Client secret of the `atlas-service` Keycloak client | Regenerate it in Keycloak, then add a new version. |
-| `atlas-mandrill-api-key` | Atlas's own Mandrill key, allowed only Messages › Send | Create a new key in Mandrill, add a new version, then delete the old key. |
-| `atlas-link-signing-key` | Signs the "still current" and unsubscribe links in emails | Add a new version. Links already sent stop working. |
+| `GOOGLE_SERVICE_ACCOUNT_KEY` | The JSON key (raw, or base64 on one line) of the environment's Sheets service account | Create a new key for the account in its Google Cloud project, update `.env`, redeploy, then delete the old key. |
+| `PUBLISH_SECRET` | Shared secret that the Apps Script sends when it asks for a publish | Update `.env` and redeploy, then update the Apps Script's `PUBLISH_SECRET` script property. |
+| `KEYCLOAK_SERVICE_CLIENT_SECRET` | Client secret of the `atlas-service` Keycloak client | Regenerate it in Keycloak, update `.env`, and redeploy. |
+| `MANDRILL_API_KEY` | Atlas's own Mandrill key, allowed only Messages › Send | Create a new key in Mandrill, update `.env`, redeploy, then delete the old key. |
+| `LINK_SIGNING_KEY` | Signs the "still current" and unsubscribe links in emails | Generate a new one (`openssl rand -base64 32`), update `.env`, and redeploy. Links already sent stop working. |
 
-After adding a secret version, redeploy so the service picks it up. Run the deploy workflow again for that environment (see below).
-
-Add values with `gcloud secrets versions add <name> --project=<project> --data-file=-`, paste the value, and press Ctrl-D. That keeps the value off the command line and out of shell history.
-
-There are no long-lived deploy keys. GitHub Actions deploys as `atlas-deploy@` through Workload Identity Federation. Each project trusts only its own GitHub environment: staging trusts pushes to `main`, and production trusts approved release tags.
-
-The other settings, such as Keycloak URLs, the site URL and the email allowlist, are variables in the GitHub environments `staging` and `production` (repository Settings › Environments). None of them are secret.
+- **Change secrets in the vault file.** Ansible overwrites a `.env` edited by hand on the host at the next deploy.
+- **Production has no `EMAIL_ALLOWLIST` line.** There, an empty value would mean "email no one", and leaving it unset means everyone. Staging's allowlist is a list of addresses separated by commas.
+- **Build settings must match.** `SITE_URL`, `KEYCLOAK_ISSUER` and `KEYCLOAK_CLIENT_ID` are also GitHub environment variables (repository Settings › Environments), because they are built into the map site, along with production's `GA_ID`. Each environment's GitHub values and its `.env` must agree, or sign-in breaks.
+- **GitHub Actions** pushes images with the org-level `DOCKER_HUB_USERNAME` and `DOCKER_HUB_TOKEN` secrets.
 
 # How to deploy it
 
-Both environments are deployed by GitHub Actions in [openmrs-contrib-atlas](https://github.com/openmrs/openmrs-contrib-atlas/actions). There is nothing to deploy by hand.
+GitHub Actions in [openmrs-contrib-atlas](https://github.com/openmrs/openmrs-contrib-atlas/actions) builds the image and pushes it to Docker Hub.
+
+> **For now, new images aren't picked up automatically.** The automatic redeploy isn't working on `gode` or `goba`. After a new image is pushed, update the stack by hand (see [How to start, stop and restart it](#how-to-start-stop-and-restart-it)) and check that `/health` reports the new commit.
 
 ## Staging: every push to `main`
-
 1. The `check` job runs formatting, type checks, lint, unit tests and a build. The `e2e` job runs the Playwright browser tests.
-2. If both pass, `deploy-staging` builds the service image, deploys it to Cloud Run, builds the map site and deploys it to Firebase Hosting.
+2. If both pass, `deploy-staging` builds the staging image and pushes `openmrsinfra/atlas:staging`, plus `staging-<short sha>`.
+3. On `gode`, pull and restart the stack.
 
 ## Production: a release tag, approved by a maintainer
-
 1. Tag a commit on `main` with a `<major>.<minor>` version and push the tag:
    ```sh
-   git tag -a 3.2 -m "Atlas 3.2" && git push origin 3.2
+   git tag -a 4.1 -m "Atlas 4.1" && git push origin 4.1
    ```
 2. `check` and `e2e` run on the tagged commit. `release-guard` then confirms the tag is a release and the commit is on `main`.
-3. `deploy-production` waits for a required reviewer. Approve it in the run: _Review deployments_.
-4. After the deploy, a GitHub Release is created with generated notes. Rewrite them for humans.
+3. `deploy-production` waits for a required reviewer. Approve it in the run: _Review deployments_. It pushes `openmrsinfra/atlas:production`, `latest` and the release number (`4.1`).
+4. On `goba`, pull and restart the stack.
+5. A GitHub Release is created with generated notes. Rewrite them for humans.
 
-Release tags can be created only by admins and maintainers, and they can't be moved or deleted. Other tags, such as `3.2.1` or `v3.2`, run the tests but deploy nothing.
+Release tags can be created only by admins and maintainers, and they can't be moved or deleted. Other tags, such as `4.1.1` or `v4.1`, run the tests but push nothing.
 
-**Rolling back:** Actions › CI › _Run workflow_, choosing the older tag. It runs the same checks and needs the same approval. Rolling back doesn't touch the sheet or the published data.
+**Rolling back:**
+- **Through CI:** Actions › CI › _Run workflow_, choosing the older tag. It runs the same checks, needs the same approval, and pushes that release as `production` again. Then pull and restart on `goba`.
+- **In a hurry:** point the stack's image at a release's own tag, such as `openmrsinfra/atlas:4.0`, and run `docker compose up -d`. Put it back to `:production` afterwards.
 
-**Infrastructure** (buckets, service accounts, secrets, scheduler jobs) is created by [`infra/setup.sh`](https://github.com/openmrs/openmrs-contrib-atlas/blob/main/infra/setup.sh), which is safe to run again. `infra/README.md` has the full checklist for setting up an environment.
+Rolling back doesn't touch the sheet or the published data.
+
+**Setting up the stack** (compose file, vault-encrypted `.env`, nginx and certificates, `docker_deployment`) follows [How to deploy new docker-compose application](How-to-deploy-new-docker-compose-application). `infra/README.md` has an example compose service and the Atlas-specific checklist.
+
+# How to start, stop and restart it
+On the host, in the stack's folder (`/root/docker/atlas` on `goba`, `/root/docker/atlas-stg` on `gode`):
+
+```sh
+docker compose ps                                  # state and health of atlas and backup
+docker compose logs --tail 100 --follow atlas      # the service's logs
+docker compose restart atlas                       # restart, same image
+docker compose pull && docker compose up -d        # update to the newest image and restart
+docker compose stop atlas                          # stop (the site answers 502 until started)
+docker compose start atlas                         # start again
+```
+
+`deploy-compose atlas` (or `atlas-stg`) also recreates the containers. It keeps the data volume, because the stack's `deploy.env` sets `DESTROY_VOLUMES=false`. See also [How to debug docker-compose application](How-to-debug-docker-compose-application).
+
+- **Run exactly one atlas container per environment.** Never scale it up or run a second copy against the same sheet. Sheet writes and publishes are queued in memory, so two containers would overwrite each other's changes.
+- **Never delete the data volume.** Logos are kept only there and in the backups.
+- **A restart is safe.** The site comes back within a few seconds, and nothing is lost: the sheet holds the data, and the volume holds the files. A restart doesn't publish. The first publish happens on the next edit, on _Publish now_, or at 03:00 UTC.
 
 # Troubleshooting
 
-Start with the Cloud Run logs: Cloud console › Cloud Run › the service › Logs. The service logs one JSON line per publish (`"event":"publish"`), per email and per error. Email addresses are never logged.
+Start with the logs, `docker compose logs --tail 200 atlas`. The service logs one JSON line per event. Email addresses are never logged. Useful events:
 
-```sh
-gcloud logging read 'resource.type="cloud_run_revision" AND severity>=WARNING' --project=openmrs-atlas --limit=20 --freshness=1d
-```
+| Event | Meaning |
+|---|---|
+| `publish` | A publish ran. `caller` is `apps-script` (the sheet) or `scheduler` (the nightly run), followed by the result. |
+| `job-scheduled`, `job-failed`, `job-skipped` | The daily jobs: when each runs next, a failure, or a run skipped because the last one was still going. |
+| `jobs-off` | The daily jobs are turned off (`SCHEDULED_JOBS=off`). It should never appear on `goba` or `gode`. |
+| `logos-swept`, `history-pruned` | The nightly clean-up of unused logos and old snapshots. |
+| `email-off`, `accounts-off` | No Mandrill key, or no working Keycloak service client. Email or account lookups are off. |
+
+**The site shows "The Atlas data could not be loaded."**
+- `/data/atlas.json` hasn't been published into this volume yet, for example on a new or restored volume. Use **Atlas › Publish now** in the sheet. If the sheet can't reach the service, publish from the host instead:
+  ```sh
+  cd /root/docker/atlas
+  (set -a && . ./.env && curl -s -X POST -H "Authorization: Bearer $PUBLISH_SECRET" http://127.0.0.1:8548/publish)
+  ```
+  It should answer `{"status":"published","markers":…,"problems":0}`.
+
+**The site is down (502) or the container keeps restarting**
+- `docker compose ps`: is `atlas` up and `healthy`? Then check `curl -s localhost:8548/health` on the host.
+- If it keeps restarting, the last log lines say why, usually a missing or bad setting. For example, `SHEET_ID is not set`, or a `GOOGLE_SERVICE_ACCOUNT_KEY` that isn't valid JSON or base64. A staging image refuses to start with `EMAIL_ALLOWLIST=*`.
+- If the container is healthy but the site isn't, check nginx: `/var/log/nginx/atlas_error.log`, and that the vhost still proxies to `127.0.0.1:8548`.
+- Certificate errors: the host's Let's Encrypt certificate must list the site (`letsencrypt_cert_domains` in the host's Ansible vars).
 
 **The map is up but a change isn't showing**
 - A change saved on the site is published straight away. A direct sheet edit is published by the Apps Script about a minute later. If a trigger was missed, the nightly publish catches up.
 - Check the sheet's `problems` tab. Rows that fail validation are left off the map, with the reason given.
-- Browsers and Firebase cache the data files for up to 5 minutes.
-- To publish now, use the sheet's **Atlas › Publish now** menu, or:
-  ```sh
-  gcloud scheduler jobs run atlas-nightly-publish --location=us-central1 --project=openmrs-atlas
-  ```
+- Browsers cache the data files for up to 5 minutes.
+- Check that the Apps Script's `SERVICE_URL` is the site's address, and that its `PUBLISH_SECRET` matches `.env`. A mismatch shows in the Apps Script's executions as a `401`.
 
 **"Publish refused" in `problems`**
 - The safety check refuses to publish if the number of markers would drop below 80% of what is currently published. This guards against an accidental mass delete or a broken sheet.
 - Fix the sheet. If the drop is intended, use **Atlas › Force publish (skip safety check)**.
 
+**Publishing fails with "The caller does not have permission"**
+- The sheet isn't shared, as an Editor, with the service account whose key is in `.env`. Share it, or check that `.env` has the right environment's key.
+
 **Bad data was published**
-- Every publish is kept in `history/` for 90 days. Copy a good snapshot back over `atlas.json`, as described in [`service/README.md`, Rolling back a bad publish](https://github.com/openmrs/openmrs-contrib-atlas/blob/main/service/README.md#rolling-back-a-bad-publish).
+- Every publish is kept in `history/` for 90 days. To put an earlier snapshot back:
+  ```sh
+  docker compose exec atlas ls /atlas_data/history | tail -5
+  docker compose exec atlas cp /atlas_data/history/atlas-<time>.json /atlas_data/atlas.json
+  ```
 - Fix the sheet first, or the next publish will put the bad data back.
 
-**The site is down or shows a certificate error**
-- Check the service with `curl https://<cloud run url>/health`, which should return `{"ok":true}`. `gcloud run services list --project=openmrs-atlas` shows the URL.
-- Check Firebase Hosting in the Firebase console. Its custom domain status shows certificate problems.
-- Check that DNS is still a CNAME to `openmrs-atlas.web.app` with the Cloudflare proxy **off**: `dig atlas.openmrs.org`. If someone turns the proxy on, Firebase can't renew the certificate.
+**A logo is missing, or a file was deleted**
+- Restore it from the most recent backup that has it (in the host's `BACKUP_DIR`), then copy it back under the same name:
+  ```sh
+  docker cp <restored>/logos/<name>.webp $(docker compose ps -q atlas):/atlas_data/logos/<name>.webp
+  ```
+- Files copied into the volume some other way must be owned by uid 1000, or the service can't replace or delete them.
+
+**Logo uploads fail with "413 Request Entity Too Large"**
+- nginx is refusing the request before Atlas sees it. The vhost needs `client_max_body_size 3m`.
 
 **People can't sign in**
 - In Keycloak's `atlas` client, `https://atlas.openmrs.org/` must be in **Valid redirect URIs** and **Valid post logout redirect URIs**, and `https://atlas.openmrs.org` in **Web origins**.
+- The site's built-in Keycloak settings (GitHub environment variables) and the stack's `.env` must name the same issuer and client. If they don't match, sign-in fails, or the browser console shows the sign-in frame blocked by the content security policy.
 - If the site says the session has ended, that is Keycloak's session length, which other OpenMRS services share.
-- A `503` from `/api` means the service is missing its Keycloak settings. Check the GitHub environment variables and redeploy.
+- A `503` from `/api` means the service is missing its Keycloak settings. Check `.env`.
 
 **Adding an editor says an OpenMRS ID doesn't exist, or reminders aren't sent**
-- The `atlas-service` Keycloak client's secret may have changed or expired. Compare it with `atlas-keycloak-service-secret`, add a new version if needed, and redeploy.
+- The `atlas-service` Keycloak client's secret may have changed. Look for `accounts-off` in the logs, compare the secret with `KEYCLOAK_SERVICE_CLIENT_SECRET` in `.env`, and redeploy.
 
 **Reminder emails aren't arriving**
-- Check that `atlas-daily-reminders` is enabled: `gcloud scheduler jobs describe atlas-daily-reminders --location=us-central1 --project=openmrs-atlas`.
+- Look for the reminder job in the logs: `job-scheduled` for `reminders`, and no `job-failed`.
 - The `reminders` tab records the outcome of each reminder.
-- If `EMAIL_ALLOWLIST` is set in the GitHub environment, only those addresses get email. Staging always has one.
-- Check Mandrill's activity log for rejections or bounces, and check that the API key is still valid.
+- Production must have no `EMAIL_ALLOWLIST` line at all. Staging emails only its allowlist.
+- Check Mandrill's activity log for rejections or bounces, and that the API key is still valid (`email-off` in the logs means there is none).
 - A person who used the unsubscribe link is listed in `unsubscribed`. They can turn reminders back on in My markers.
 
 **Link previews show the generic world image**
-- Each marker's card is drawn when it is published. Publishes after edits draw at most 10 cards, and the nightly publish draws the rest. Run the nightly job to draw them now.
+- Each marker's card is drawn when it is published. Publishes after edits draw at most 10 cards, and the nightly publish draws the rest. A new or restored volume has all its cards after the first night.
 - LinkedIn and Facebook keep the first preview they see for days. Their own tools can refresh it: [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/), [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/).
 
-**A deploy failed**
-- Open the failed run in GitHub Actions. A deploy fails straight away if a required GitHub environment variable is empty.
+**A deploy failed in GitHub Actions**
+- Open the failed run. A deploy fails straight away if a required GitHub environment variable is empty.
 - Tests failing on a tag mean the commit needs fixing. Fix it on `main` and tag a new version. Tags can't be moved.
+
+# Leftovers on Google Cloud
+The Google Cloud projects "OpenMRS Atlas" (`openmrs-atlas`) and "atlas-stg" (`atlas-stg-513316`) are kept, because each environment's Sheets service account lives there. Until a later change removes them, they also still hold the 3.x hosting: Cloud Run, Firebase Hosting, the `gs://openmrs-atlas` and `gs://openmrs-atlas-stg` buckets, and Secret Manager. Its Cloud Scheduler jobs are paused. None of this is used any more, and the copies of the data in the buckets are no longer updated.
 
 # Support and logs
 - Code, issues and docs: <https://github.com/openmrs/openmrs-contrib-atlas>
-- Logs: Cloud Run service logs in the project's Cloud console (see Troubleshooting above).
+- Logs: `docker compose logs atlas` in the stack's folder on the host; nginx logs in `/var/log/nginx/atlas_access.log` and `atlas_error.log`.
