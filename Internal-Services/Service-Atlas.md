@@ -208,8 +208,15 @@ Start with the logs, `docker compose logs --tail 200 atlas`. The service logs on
 - Open the failed run. A deploy fails straight away if a required GitHub environment variable is empty.
 - Tests failing on a tag mean the commit needs fixing. Fix it on `main` and tag a new version. Tags can't be moved.
 
-# Leftovers on Google Cloud
-The Google Cloud projects "OpenMRS Atlas" (`openmrs-atlas`) and "atlas-stg" (`atlas-stg-513316`) are kept, because each environment's Sheets service account lives there. Until a later change removes them, they also still hold the 3.x hosting: Cloud Run, Firebase Hosting, the `gs://openmrs-atlas` and `gs://openmrs-atlas-stg` buckets, and Secret Manager. Its Cloud Scheduler jobs are paused. None of this is used any more, and the copies of the data in the buckets are no longer updated.
+# Google Cloud
+Atlas uses Google Cloud only to reach its sheet. Each environment's project holds just that environment's Sheets service account, with the Sheets API turned on:
+
+| | Production | Staging |
+|---|---|---|
+| Project | "OpenMRS Atlas" (`openmrs-atlas`) | "atlas-stg" (`atlas-stg-513316`) |
+| Service account | `atlas-sheets-access@openmrs-atlas.iam.gserviceaccount.com` | `atlas-stg-sheets-access@atlas-stg-513316.iam.gserviceaccount.com` |
+
+Keep both projects: deleting one, or its service account or key, stops that environment from publishing. The 3.x hosting (Cloud Run, Firebase Hosting, the `gs://openmrs-atlas` and `gs://openmrs-atlas-stg` buckets, Secret Manager and Cloud Scheduler) was deleted in November 2026. Its snapshot history from before 4.0 was copied into each environment's `/atlas_data/history/`, where it is pruned after 90 days like any other snapshot.
 
 # Support and logs
 - Code, issues and docs: <https://github.com/openmrs/openmrs-contrib-atlas>
