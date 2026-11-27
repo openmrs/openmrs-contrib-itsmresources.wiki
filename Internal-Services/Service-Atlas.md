@@ -89,20 +89,20 @@ GitHub Actions in [openmrs-contrib-atlas](https://github.com/openmrs/openmrs-con
 2. If both pass, `deploy-staging` builds the staging image and pushes `openmrsinfra/atlas:staging`, plus `staging-<short sha>`.
 3. On `gode`, pull and restart the stack.
 
-## Production: a release tag, approved by a maintainer
+## Production: a release tag
 1. Tag a commit on `main` with a `<major>.<minor>` version and push the tag:
    ```sh
    git tag -a 4.1 -m "Atlas 4.1" && git push origin 4.1
    ```
-2. `check` and `e2e` run on the tagged commit. `release-guard` then confirms the tag is a release and the commit is on `main`.
-3. `deploy-production` waits for a required reviewer. Approve it in the run: _Review deployments_. It pushes `openmrsinfra/atlas:production`, `latest` and the release number (`4.1`).
+2. `check` and `e2e` run on the tagged commit.
+3. It pushes `openmrsinfra/atlas:production`, `latest` and the release number (`4.1`).
 4. On `goba`, pull and restart the stack.
 5. A GitHub Release is created with generated notes. Rewrite them for humans.
 
 Release tags can be created only by admins and maintainers, and they can't be moved or deleted. Other tags, such as `4.1.1` or `v4.1`, run the tests but push nothing.
 
 **Rolling back:**
-- **Through CI:** Actions › CI › _Run workflow_, choosing the older tag. It runs the same checks, needs the same approval, and pushes that release as `production` again. Then pull and restart on `goba`.
+- **Through CI:** Actions › CI › _Run workflow_, choosing the older tag. It runs the same checks and pushes that release as `production` again. Then pull and restart on `goba`.
 - **In a hurry:** point the stack's image at a release's own tag, such as `openmrsinfra/atlas:4.0`, and run `docker compose up -d`. Put it back to `:production` afterwards.
 
 Rolling back doesn't touch the sheet or the published data.
