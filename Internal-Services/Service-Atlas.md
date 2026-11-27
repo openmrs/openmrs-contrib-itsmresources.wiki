@@ -22,8 +22,8 @@ The data still lives in a Google Sheet, and sign-in is still OpenMRS Keycloak.
 | Data volume | `atlas_atlas-data`, mounted at `/atlas_data` | `atlas-stg_atlas-data`, mounted at `/atlas_data` |
 | Keycloak | `id.openmrs.org`, realm `openmrs` | `id-stg.openmrs.org`, realm `openmrs` |
 | Data | "OpenMRS Atlas" sheet in the OpenMRS Google Drive | "OpenMRS Atlas (staging)" sheet |
-| Google Cloud project | "OpenMRS Atlas" (`openmrs-atlas`) | "atlas-stg" (`atlas-stg-513316`) |
-| Sheets service account | `atlas-sheets-access@openmrs-atlas.iam.gserviceaccount.com` | `atlas-stg-sheets-access@atlas-stg-513316.iam.gserviceaccount.com` |
+| Google Cloud project | "OpenMRS Atlas" (`openmrs-atlas`) | "OpenMRS Atlas Staging" (`openmrs-atlas-stg`) |
+| Sheets service account | `atlas-sheets-access@openmrs-atlas.iam.gserviceaccount.com` | `atlas-stg-sheets-access@openmrs-atlas-stg.iam.gserviceaccount.com` |
 
 - **Admins** are the members of the Keycloak group `atlas-administrators` in that environment's realm. Admins can edit any marker in the Atlas and review claims. They need edit access to the sheet to make direct edits.
 - **Health check:** `curl -s localhost:8548/health` on the host, or `https://atlas.openmrs.org/health`. It answers `{"ok":true,"environment":"production","commit":"…"}`. The commit tells you which build is running.
@@ -115,7 +115,8 @@ On the host, in the stack's folder (`/root/docker/atlas` on `goba`, `/root/docke
 ```sh
 docker compose ps                                  # state and health of atlas and backup
 docker compose logs -t --tail 100 --follow atlas   # the service's logs with timestamp (-t)
-docker compose restart atlas                       # restart, same image
+docker compose restart atlas                       # restart, same image and same settings
+docker compose up -d                               # recreate after editing .env (restart won't read it)
 docker compose pull && docker compose up -d        # update to the newest image and restart
 docker compose stop atlas                          # stop (the site answers 502 until started)
 docker compose start atlas                         # start again
@@ -213,8 +214,8 @@ Atlas uses Google Cloud only to reach its sheet. Each environment's project hold
 
 | | Production | Staging |
 |---|---|---|
-| Project | "OpenMRS Atlas" (`openmrs-atlas`) | "atlas-stg" (`atlas-stg-513316`) |
-| Service account | `atlas-sheets-access@openmrs-atlas.iam.gserviceaccount.com` | `atlas-stg-sheets-access@atlas-stg-513316.iam.gserviceaccount.com` |
+| Project | "OpenMRS Atlas" (`openmrs-atlas`) | "OpenMRS Atlas Staging" (`openmrs-atlas-stg`) |
+| Service account | `atlas-sheets-access@openmrs-atlas.iam.gserviceaccount.com` | `atlas-stg-sheets-access@openmrs-atlas-stg.iam.gserviceaccount.com` |
 
 Keep both projects: deleting one, or its service account or key, stops that environment from publishing. The 3.x hosting (Cloud Run, Firebase Hosting, the `gs://openmrs-atlas` and `gs://openmrs-atlas-stg` buckets, Secret Manager and Cloud Scheduler) was deleted in November 2026. Its snapshot history from before 4.0 was copied into each environment's `/atlas_data/history/`, where it is pruned after 90 days like any other snapshot.
 
